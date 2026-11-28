@@ -263,7 +263,7 @@ class WaPageTest
         assertEquals("navOpenVar", waPage.getAttributes()
                                          .get("[nav-open]"), "Nav open binding failed");
         assertEquals("disableStickyVar", waPage.getAttributes()
-                                               .get("[disable-sticky]"), "Disable sticky binding failed");
+                                               .get("[disableSticky]"), "Disable sticky binding failed");
         assertEquals("placementVar", waPage.getAttributes()
                                            .get("[navigation-placement]"), "Navigation placement binding failed");
 
@@ -285,7 +285,7 @@ class WaPageTest
         String html = waPage.toString(true);
         assertTrue(html.contains("[mobile-breakpoint]=\"breakpointVar\""), "HTML should contain the mobile-breakpoint binding");
         assertTrue(html.contains("[nav-open]=\"navOpenVar\""), "HTML should contain the nav-open binding");
-        assertTrue(html.contains("[disable-sticky]=\"disableStickyVar\""), "HTML should contain the disable-sticky binding");
+        assertTrue(html.contains("[disableSticky]=\"disableStickyVar\""), "HTML should contain the disable-sticky binding");
         assertTrue(html.contains("[navigation-placement]=\"placementVar\""), "HTML should contain the navigation-placement binding");
 
         // Verify style bindings in HTML

@@ -9,6 +9,7 @@ import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.webawesome.components.WaTemplate;
 import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
 import com.jwebmp.webawesome.components.button.WaButton;
 import com.jwebmp.webawesome.components.icon.WaIcon;
@@ -390,5 +391,17 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J> implements Bor
         component.asAttributeBase()
                  .addAttribute("data-dialog", "open " + getID() + "");
         return (J) this;
+    }
+
+    /** Sets the backdrop color, or clears the custom property with null. */
+    public J setBackdropColor(String color)
+    {
+        return WaTemplate.styleInput(this, "backdropColor", color);
+    }
+
+    /** Binds the directive's backdropColor input to an Angular expression. */
+    public J bindBackdropColor(String expression)
+    {
+        return WaTemplate.binding(this, "backdropColor", expression);
     }
 }

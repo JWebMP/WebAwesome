@@ -17,15 +17,25 @@ Add the plugin dependency inherited from the main JWebMP BOM and ship the assets
 </dependency>
 ```
 
-Configure the base and theme paths in your environment (see `.env.example`) to point at the WebAwesome static assets, then bind `WebAwesomePageConfigurator` to your page lifecycle. The configurator will add the necessary `<link>`/`<script>` tags and body classes so the wrapped components simply work.
+The configurator adds `angular-awesome@3.15.0` to generated Angular apps. Choose a Web Awesome 3.15.0 runtime for the browser.
+
+- **Public CDN** — call `WebAwesomePageConfigurator.setUseCdn(true)` to emit the versioned public loader and stylesheet.
+- **Self-hosted** — install or pack `@awesome.me/webawesome@3.15.0` and serve the full `dist-cdn/` contents. Set `WebAwesomePageConfigurator.setBasePath("/assets/webawesome/")`. Keep chunks, styles, and `assets/grammars/` with the loader. Set the theme and palette paths and body classes as needed, or link your app’s stylesheet separately.
+- **Web Awesome kit** — call `setWaKitCode` and select the runtime version in the kit configuration. Kits and explicit base paths take precedence over the public CDN. The default loader path remains relative to the page when no kit, base path, or public CDN is configured.
+
+Set application-wide Font Awesome defaults with `setFaFamily` and `setFaVariant`, or with `data-fa-family` and `data-fa-variant` on the page. [Web Awesome installation](https://webawesome.com/docs/)
+
+## Web Awesome 3.15 components
+
+Use `WaCodeHighlighter` for literal or model-bound source, `WaCounter` for elapsed time and countdowns, `WaLightbox` with `WaLightboxItem` for galleries, and `WaNumberTicker` for animated numbers. See the [Java examples](docs/webawesome-3.15-examples.md) and [migration rules](rules/generative/frontend/jwebmp/webawesome/webawesome-3.15.rules.md).
 
 ## Documentation
 - Architecture diagrams: `docs/architecture/README.md`
-- Change log: `CHANGELOG.md` (tracks Web Awesome **3.14.0**)
+- Change log: `CHANGELOG.md` (tracks Web Awesome **3.15.0**)
 
 ## Building & testing
 - Requires JDK 25+ and Maven.
-- Run `mvn test` to execute the test suite with JUnit 5.
+- Run `mvn verify` to compile the module, run JUnit regressions, and verify packaging.
 - BrowserStack is excluded from the default test classpath—provide credentials via environment variables if you need cross-browser validation.
 - Flatten plugin keeps the published POM tidy; dependency versions come from the shared GuicedEE BOMs.
 

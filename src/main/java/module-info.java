@@ -6,6 +6,10 @@ import com.jwebmp.webawesome.components.WebAwesomePageConfigurator;
 
 module com.jwebmp.webawesome {
 
+    exports com.jwebmp.webawesome.components.codehighlighter;
+    exports com.jwebmp.webawesome.components.counter;
+    exports com.jwebmp.webawesome.components.lightbox;
+    exports com.jwebmp.webawesome.components.numberticker;
     exports com.jwebmp.webawesome.components;
     exports com.jwebmp.webawesome.components.accordion;
     exports com.jwebmp.webawesome.components.knowndate;
@@ -85,6 +89,10 @@ module com.jwebmp.webawesome {
     provides IPageConfigurator with WebAwesomePageConfigurator;
     provides TypescriptIndexPageConfigurator with WebAwesomePageConfigurator;
 
+    opens com.jwebmp.webawesome.components.codehighlighter to com.google.guice, com.jwebmp.core, tools.jackson.databind, com.jwebmp.core.angular;
+    opens com.jwebmp.webawesome.components.counter to com.google.guice, com.jwebmp.core, tools.jackson.databind, com.jwebmp.core.angular;
+    opens com.jwebmp.webawesome.components.lightbox to com.google.guice, com.jwebmp.core, tools.jackson.databind, com.jwebmp.core.angular;
+    opens com.jwebmp.webawesome.components.numberticker to com.google.guice, com.jwebmp.core, tools.jackson.databind, com.jwebmp.core.angular;
     opens com.jwebmp.webawesome to web.awesome.test;
 
     opens com.jwebmp.webawesome.components.accordion to com.google.guice, com.jwebmp.core, tools.jackson.databind, com.jwebmp.core.angular;

@@ -138,7 +138,7 @@ public class WaRange<J extends WaRange<J>> extends DivSimple<J> implements Space
     private Number max;
 
     /**
-     * Step size for value changes
+     * Step size for value changes, measured from the minimum value.
      */
     private Number step;
 

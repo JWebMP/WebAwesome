@@ -9,6 +9,7 @@ import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.webawesome.components.WaTemplate;
 import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
 import com.jwebmp.webawesome.components.Placement;
 import com.jwebmp.webawesome.components.button.WaButton;
@@ -362,5 +363,17 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
+    }
+
+    /** Sets the backdrop color, or clears the custom property with null. */
+    public J setBackdropColor(String color)
+    {
+        return WaTemplate.styleInput(this, "backdropColor", color);
+    }
+
+    /** Binds the directive's backdropColor input to an Angular expression. */
+    public J bindBackdropColor(String expression)
+    {
+        return WaTemplate.binding(this, "backdropColor", expression);
     }
 }

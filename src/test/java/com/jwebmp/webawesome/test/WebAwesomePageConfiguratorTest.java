@@ -70,4 +70,31 @@ class WebAwesomePageConfiguratorTest {
         }
     }
 
+    @Test
+    void versionedCdnAndIconDefaultsPreservePageOverrides() {
+        WebAwesomePageConfigurator.setUseCdn(true);
+        WebAwesomePageConfigurator.setFaFamily("sharp");
+        WebAwesomePageConfigurator.setFaVariant("regular");
+        try {
+            var page = new com.jwebmp.core.Page<>();
+            page.addAttribute("data-fa-family", "classic");
+            var html = page.toString(true);
+            var base = "https://ka-f.webawesome.com/webawesome@3.15.0/";
+            Assertions.assertTrue(html.contains(base + "webawesome.loader.js\""), html);
+            Assertions.assertTrue(html.contains(base + "styles/webawesome.css"), html);
+            Assertions.assertTrue(html.contains("data-fa-family=\"classic\"") && html.contains("data-fa-variant=\"regular\""), html);
+            Assertions.assertFalse(html.contains("data-webawesome="), html);
+
+            WebAwesomePageConfigurator.setBasePath("/assets/wa");
+            var selfHosted = new com.jwebmp.core.Page<>().toString(true);
+            Assertions.assertTrue(selfHosted.contains("/assets/wa/webawesome.loader.js")
+                    && selfHosted.contains("data-webawesome=\"/assets/wa/\""), selfHosted);
+            Assertions.assertFalse(selfHosted.contains(base), selfHosted);
+        } finally {
+            WebAwesomePageConfigurator.setUseCdn(false);
+            WebAwesomePageConfigurator.setBasePath("");
+            WebAwesomePageConfigurator.setFaFamily("");
+            WebAwesomePageConfigurator.setFaVariant("");
+        }
+    }
 }

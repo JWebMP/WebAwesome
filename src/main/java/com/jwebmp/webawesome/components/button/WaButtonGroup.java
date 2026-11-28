@@ -50,7 +50,11 @@ public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J> impl
     public J setLabel(String label)
     {
         this.label = label;
-        return (J) this;
+        if (Strings.isNullOrEmpty(label))
+        {
+            return removeAttribute("label");
+        }
+        return addAttribute("label", label);
     }    @SuppressWarnings("unchecked")
     public J setOrientation(Orientation orientation)
     {

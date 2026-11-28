@@ -6,6 +6,7 @@ import com.jwebmp.webawesome.components.TypographyTokenCapable;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.webawesome.components.WaTemplate;
 import com.jwebmp.webawesome.components.BreakpointCapable;
 import lombok.Getter;
 import lombok.experimental.Accessors;
@@ -784,7 +785,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J> implements Breakpo
 
     /**
      * Sets the value of the disableSticky property.
-     * This is a space-separated list of sticky sections to disable.
+     * This is a space-separated list of banner, header, and subheader. Pass null to clear the override.
      *
      * @param disableSticky The new value for the disableSticky property.
      * @return This component for method chaining.
@@ -793,8 +794,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J> implements Breakpo
     public J setDisableSticky(String disableSticky)
     {
         this.disableSticky = disableSticky;
-        addAttribute("disable-sticky", disableSticky);
-        return (J) this;
+        return WaTemplate.attribute(this, "disable-sticky", disableSticky == null || disableSticky.isBlank() ? null : disableSticky);
     }
 
     /**
@@ -961,8 +961,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J> implements Breakpo
     @SuppressWarnings("unchecked")
     public J bindDisableSticky(String variableName)
     {
-        addAttribute("[disable-sticky]", variableName);
-        return (J) this;
+        return WaTemplate.binding(this, "disableSticky", variableName);
     }
 
     /**

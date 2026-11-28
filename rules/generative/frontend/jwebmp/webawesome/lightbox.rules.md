@@ -1,0 +1,9 @@
+# Lightbox and lightbox item
+
+Use `WaLightbox` (`wa-lightbox`) with `WaLightboxItem` (`wa-lightbox-item`). These import `WaLightboxDirective` and `WaLightboxItemDirective`.
+
+- Add items in gallery order in the default slot. Set a zero-based `index` before opening. Configure `open`, `label`, `loop`, `with-thumbnails`, `without-navigation`, `without-counter`, and `without-zoom`. An item's media settings are `type`, `src`, `srcset`, `sizes`, `alt`, `caption`, `thumbnail`, `width`, and `height`. Put a clickable thumbnail or native `<template>` for custom media in the item’s default slot. Use `addPlayIcon` for its `play-icon` slot.
+- `addAction` projects toolbar actions. The icon slots are `close-icon`, `previous-icon`, `next-icon`, `zoom-in-icon`, and `zoom-out-icon`.
+- `onShow` and `onHide` receive the original cancelable events. Call `$event.preventDefault()` to veto the operation. The hide detail exposes `source: Element`. `onItemChange` exposes `index`, `previousIndex`, `item`, and `previousItem` in `$event.detail`. Use `onAfterShow` and `onAfterHide` to wait for the animation to finish.
+- `next()`, `previous()`, `zoomIn()`, and `zoomOut()` produce Angular expressions for use in event bindings in the same template. Likewise, `items()` and `currentItem()` access the live item list and active item. The item’s `focus()` expression can receive a `FocusOptions` object.
+- Custom properties cover backdrop color and filter, media border radius, control color and background, animation durations, spacing, slide gap, and thumbnail size. The gallery exports `dialog`, `backdrop`, `scroll-container`, `slide`, `image`, `video`, `toolbar`, `counter`, `zoom-button`, `close-button`, `navigation-button`, `navigation-button-previous`, `navigation-button-next`, `caption`, `thumbnails`, `thumbnail`, and `thumbnail-active`. The item exports `trigger` and `play-button`.

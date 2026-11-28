@@ -6,6 +6,21 @@
 
 ---
 
+## [3.15.0]
+
+### Added
+
+- Added `WaCodeHighlighter`, `WaCounter`, `WaLightbox`, `WaLightboxItem`, and `WaNumberTicker` with their Angular directives, client bindings, events, and relevant commands.
+- Added DOM and virtual popover anchors, live show/hide/reposition expressions, dialog and drawer backdrop color, and textarea scroll offsets.
+- Added a pinned public CDN option and page-level Font Awesome family and variant defaults.
+
+### Changed
+
+- Generated Angular projects now request `angular-awesome@3.15.0`.
+- Clearing `WaPage.disableSticky` removes the override. The Angular binding uses `disableSticky`.
+- Use shorthand size tokens in new code. Existing long-form values remain accepted.
+- The checkbox-group gap defaults to `0.75em`. See the [3.15 rules](rules/generative/frontend/jwebmp/webawesome/webawesome-3.15.rules.md) for deprecated CSS parts and replacements.
+
 ## [3.14.0]
 
 ### Added

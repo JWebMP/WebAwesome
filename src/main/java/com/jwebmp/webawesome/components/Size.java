@@ -23,11 +23,17 @@ public enum Size
     /**
      * Inherit size from parent
      */
-    Inherit;
+    Inherit,
+
+    Xs,
+    S,
+    M,
+    L,
+    Xl;
 
     @Override
     public String toString()
     {
-        return name().toLowerCase();
+        return name().toLowerCase(java.util.Locale.ROOT);
     }
 }

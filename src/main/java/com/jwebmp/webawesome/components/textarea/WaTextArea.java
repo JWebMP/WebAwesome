@@ -10,6 +10,7 @@ import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.webawesome.components.WaTemplate;
 import com.jwebmp.webawesome.components.Size;
 import lombok.Getter;
 /**
@@ -646,5 +647,17 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
     {
         addAttribute("(invalid)", handlerScript);
         return (J) this;
+    }
+
+    /** Returns an Angular expression reading the textarea's current top and left offsets. */
+    public String scrollPosition()
+    {
+        return WaTemplate.call(this, "scrollPosition");
+    }
+
+    /** Returns an Angular expression setting either or both offsets from a position object. */
+    public String scrollPosition(String positionExpression)
+    {
+        return WaTemplate.call(this, "scrollPosition", positionExpression);
     }
 }

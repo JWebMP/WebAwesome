@@ -39,7 +39,7 @@ import lombok.Getter;
  * <p>
  * CSS custom properties:
  * <ul>
- *   <li>{@code --gap} – the gap between grouped checkboxes (default {@code 0.5em}); see {@link #setStyleGap(String)}.</li>
+ *   <li>{@code --gap} – the gap between grouped checkboxes (default {@code 0.75em}); see {@link #setStyleGap(String)}.</li>
  * </ul>
  * <p>
  * CSS parts: {@code form-control}, {@code form-control-label}, {@code form-control-input}, {@code hint}.

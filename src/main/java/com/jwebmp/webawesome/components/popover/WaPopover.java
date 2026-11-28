@@ -15,6 +15,7 @@ import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.angular.client.services.interfaces.INgComponent;
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.webawesome.components.WaTemplate;
 import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
 import lombok.Getter;
 import java.io.Serial;
@@ -111,7 +112,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     public J setForElement(String forElement)
     {
         this.forElement = forElement;
-        return (J) this;
+        return WaTemplate.attribute(this, "for", Strings.emptyToNull(forElement));
     }
 
     /**
@@ -125,14 +126,13 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     {
         if (anchor != null)
         {
-            this.forElement = anchor.asBase()
-                                    .getID();
+            setForElement(anchor.asBase().getID());
             anchor.setRenderIDAttribute(true);
             setRenderIDAttribute(true);
         }
         else
         {
-            this.forElement = null;
+            setForElement((String) null);
         }
         return (J) this;
     }
@@ -147,7 +147,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     public J setOpen(Boolean open)
     {
         this.open = open;
-        return (J) this;
+        return Boolean.TRUE.equals(open) ? addAttribute("open", "") : removeAttribute("open");
     }
 
     /**
@@ -207,16 +207,6 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     {
         if (!isInitialized())
         {
-            if (!Strings.isNullOrEmpty(forElement))
-            {
-                addAttribute("for", forElement);
-            }
-
-            if (open != null && open)
-            {
-                addAttribute("open", "");
-            }
-
             if (placement != null)
             {
                 addAttribute("placement", placement.toString());
@@ -249,8 +239,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     @SuppressWarnings("unchecked")
     public J show()
     {
-        this.open = true;
-        return (J) this;
+        return setOpen(true);
     }
 
     /**
@@ -261,8 +250,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     @SuppressWarnings("unchecked")
     public J hide()
     {
-        this.open = false;
-        return (J) this;
+        return setOpen(false);
     }
 
     /**
@@ -457,5 +445,30 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
                      .addAttribute("autofocus", "");
         }
         return component;
+    }
+
+    /** Binds an Element, virtual anchor, trigger ID, or null to the Angular anchor input. */
+    public J bindAnchor(String expression)
+    {
+        return WaTemplate.binding(this, "anchor", expression);
+    }
+
+    /** Returns an Angular expression that opens the live popover. */
+    public String showExpression()
+    {
+        return WaTemplate.call(this, "show");
+    }
+
+    /** Returns an Angular expression that closes the live popover. */
+    public String hideExpression()
+    {
+        return WaTemplate.call(this, "hide");
+    }
+
+    /** Returns an Angular event expression that repositions the live popover. */
+    public String repositionExpression()
+    {
+        var popover = WaTemplate.reference(this);
+        return popover + ".reposition ? " + popover + ".reposition() : " + popover + ".popup?.reposition()";
     }
 }
