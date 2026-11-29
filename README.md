@@ -37,7 +37,7 @@ Use `WaCodeHighlighter` for literal or model-bound source, `WaCounter` for elaps
 - Requires JDK 25+ and Maven.
 - Run `mvn verify` to compile the module, run JUnit regressions, and verify packaging.
 - BrowserStack is excluded from the default test classpath—provide credentials via environment variables if you need cross-browser validation.
-- Flatten plugin keeps the published POM tidy; dependency versions come from the shared GuicedEE BOMs.
+- Flatten plugin keeps the published POM tidy; dependency versions come from the shared Guiced BOMs.
 
 ## Contribution notes
 - Use the shared GitHub Actions workflow (`.github/workflows/maven-package.yml`) for CI builds.
