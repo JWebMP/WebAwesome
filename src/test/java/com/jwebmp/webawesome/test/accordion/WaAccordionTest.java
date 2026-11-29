@@ -10,11 +10,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaAccordionTest
-{
+class WaAccordionTest {
     @Test
-    void rendersAccordionWithAttributes()
-    {
+    void rendersAccordionWithAttributes() {
         Page<?> p = new Page<>();
         WaAccordion<?> accordion = new WaAccordion<>()
                 .setMode(AccordionMode.SingleCollapsible)
@@ -37,8 +35,7 @@ class WaAccordionTest
     }
 
     @Test
-    void rendersAccordionItemsWithBooleansAndSlots()
-    {
+    void rendersAccordionItemsWithBooleansAndSlots() {
         Page<?> p = new Page<>();
         WaAccordionItem<?> item = new WaAccordionItem<>("Section 1")
                 .setExpanded(true)
@@ -62,14 +59,12 @@ class WaAccordionTest
      * Checks for the presence of a boolean attribute regardless of whether the engine renders it
      * bare ({@code expanded}) or with an empty value ({@code expanded=""}).
      */
-    private static boolean hasAttr(String html, String name)
-    {
+    private static boolean hasAttr(String html, String name) {
         return html.matches("(?s).*\\s" + java.util.regex.Pattern.quote(name) + "(\\s|>|=).*");
     }
 
     @Test
-    void supportsStringAppearanceAndIconPlacement()
-    {
+    void supportsStringAppearanceAndIconPlacement() {
         String html = new WaAccordion<>()
                 .setAppearance("filled outlined")
                 .setIconPlacement("end")
@@ -80,5 +75,3 @@ class WaAccordionTest
         assertTrue(html.contains("icon-placement=\"end\""));
     }
 }
-
-

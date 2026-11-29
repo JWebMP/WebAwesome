@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaTreeTest
-{
+public class WaTreeTest {
     @Test
-    public void testRenderBasicTreeHtml()
-    {
+    public void testRenderBasicTreeHtml() {
         var rootItem1 = new WaTreeItem<>()
                 .setText("Root Item")
                 .add(new WaTreeItem<>().setText("Child Item 1"))
@@ -23,10 +21,7 @@ public class WaTreeTest
                 .add(new WaTreeItem<>().setText("Child Item 3"))
                 .add(new WaTreeItem<>().setText("Child Item 4"));
 
-        var s = new WaTree<>()
-                .add(rootItem1)
-                .add(rootItem2)
-                .toString(true);
+        var s = new WaTree<>().add(rootItem1).add(rootItem2).toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("<wa-tree>"));
@@ -36,8 +31,7 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithSelectionModeHtml()
-    {
+    public void testRenderTreeWithSelectionModeHtml() {
         // Single selection mode
         var s1 = new WaTree<>()
                 .setSelection(TreeSelectionMode.Single)
@@ -76,8 +70,7 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithExpandedAndSelectedItemsHtml()
-    {
+    public void testRenderTreeWithExpandedAndSelectedItemsHtml() {
         var s = new WaTree<>()
                 .add(new WaTreeItem<>()
                         .setText("Expanded Root Item")
@@ -104,14 +97,14 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithDisabledItemsHtml()
-    {
+    public void testRenderTreeWithDisabledItemsHtml() {
         var s = new WaTree<>()
                 .add(new WaTreeItem<>()
                         .setText("Root Item 1")
                         .add(new WaTreeItem<>().setText("Child Item 1.1"))
-                        .add(new WaTreeItem<>().setText("Disabled Child Item 1.2")
-                                               .setDisabled(true)))
+                        .add(new WaTreeItem<>()
+                                .setText("Disabled Child Item 1.2")
+                                .setDisabled(true)))
                 .add(new WaTreeItem<>()
                         .setText("Disabled Root Item 2")
                         .setDisabled(true)
@@ -126,8 +119,7 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithCustomStylingHtml()
-    {
+    public void testRenderTreeWithCustomStylingHtml() {
         // Custom indent size and guide style
         var s1 = new WaTree<>()
                 .setIndentSize("32px")
@@ -169,7 +161,9 @@ public class WaTreeTest
                 .toString(true);
         System.out.println(s3);
 
-        assertTrue(s3.contains("style=\"--expand-button-color:#1976d2;--selection-background-color:#e3f2fd;--selection-indicator-color:#2196F3;\""));
+        assertTrue(
+                s3.contains(
+                        "style=\"--expand-button-color:#1976d2;--selection-background-color:#e3f2fd;--selection-indicator-color:#2196F3;\""));
 
         // Custom animation durations
         var s4 = new WaTree<>()
@@ -186,8 +180,7 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithCustomIconsHtml()
-    {
+    public void testRenderTreeWithCustomIconsHtml() {
         var expandIcon = new WaIcon<>().setName("folder-open");
         var collapseIcon = new WaIcon<>().setName("folder");
 
@@ -196,10 +189,12 @@ public class WaTreeTest
                         .setText("Folder with Custom Icons")
                         .setExpandIcon(expandIcon)
                         .setCollapseIcon(collapseIcon)
-                        .add(new WaTreeItem<>().add(new WaIcon<>().setName("document"))
-                                               .setText(" Document 1"))
-                        .add(new WaTreeItem<>().add(new WaIcon<>().setName("document"))
-                                               .setText(" Document 2")))
+                        .add(new WaTreeItem<>()
+                                .add(new WaIcon<>().setName("document"))
+                                .setText(" Document 1"))
+                        .add(new WaTreeItem<>()
+                                .add(new WaIcon<>().setName("document"))
+                                .setText(" Document 2")))
                 .toString(true);
         System.out.println(s);
 
@@ -209,8 +204,7 @@ public class WaTreeTest
     }
 
     @Test
-    public void testRenderTreeWithBindingsHtml()
-    {
+    public void testRenderTreeWithBindingsHtml() {
         var s = new WaTree<>()
                 .bindSelection("selectionMode")
                 .bindIndentSize("indentSizeValue")

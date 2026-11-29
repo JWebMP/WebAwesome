@@ -5,11 +5,12 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class WaStepperTest
-{
-    @Test void rendersCancelableEvent()
-    {
-        assertTrue(new WaStepper<>().setBeforeStepChangeEvent("guard($event)").toString(true)
+class WaStepperTest {
+    @Test
+    void rendersCancelableEvent() {
+        assertTrue(new WaStepper<>()
+                .setBeforeStepChangeEvent("guard($event)")
+                .toString(true)
                 .contains("(wa-before-step-change)=\"guard($event)\""));
     }
 }

@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.markdown;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TypographyTokenCapable;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
@@ -26,8 +25,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaMarkdownDirective", reference = "angular-awesome")
 @NgImportModule("WaMarkdownDirective")
-public class WaMarkdown<J extends WaMarkdown<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaMarkdown<J extends WaMarkdown<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     /**
      * Tab size for code blocks
      */
@@ -37,22 +36,19 @@ public class WaMarkdown<J extends WaMarkdown<J>> extends DivSimple<J> implements
      * Creates a new WaMarkdown component.
      */
     @SuppressWarnings("unchecked")
-    public J setTabSize(Integer tabSize)
-    {
+    public J setTabSize(Integer tabSize) {
         this.tabSize = tabSize;
         return (J) this;
-    }    public WaMarkdown()
-    {
+    }
+
+    public WaMarkdown() {
         setTag("wa-markdown");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (tabSize != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (tabSize != null) {
                 addAttribute("tab-size", tabSize.toString());
             }
         }

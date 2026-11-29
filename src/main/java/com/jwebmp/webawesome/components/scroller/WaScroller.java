@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.scroller;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
@@ -15,8 +14,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaScrollerDirective", reference = "angular-awesome")
 @NgImportModule("WaScrollerDirective")
-public class WaScroller<J extends WaScroller<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, BorderTokenCapable<J>
-{
+public class WaScroller<J extends WaScroller<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, BorderTokenCapable<J> {
     /**
      * Orientation of scrolling: "vertical" or "horizontal".
      */
@@ -41,60 +40,57 @@ public class WaScroller<J extends WaScroller<J>> extends DivSimple<J> implements
      * Optional inline width style, e.g., "100%".
      */
     private String width;
+
     @SuppressWarnings("unchecked")
-    public J setOrientation(String orientation)
-    {
+    public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithoutScrollbar(Boolean withoutScrollbar)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithoutScrollbar(Boolean withoutScrollbar) {
         this.withoutScrollbar = withoutScrollbar;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithoutShadow(Boolean withoutShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithoutShadow(Boolean withoutShadow) {
         this.withoutShadow = withoutShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHeight(String height)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHeight(String height) {
         this.height = height;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWidth(String width)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWidth(String width) {
         this.width = width;
         return (J) this;
     }
-    public WaScroller()
-    {
+
+    public WaScroller() {
         setTag("wa-scroller");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (orientation != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (orientation != null) {
                 addAttribute("orientation", orientation);
             }
-            if (Boolean.TRUE.equals(withoutScrollbar))
-            {
+            if (Boolean.TRUE.equals(withoutScrollbar)) {
                 addAttribute("without-scrollbar", "");
             }
-            if (Boolean.TRUE.equals(withoutShadow))
-            {
+            if (Boolean.TRUE.equals(withoutShadow)) {
                 addAttribute("without-shadow", "");
             }
-            if (height != null)
-            {
+            if (height != null) {
                 addStyle("height", height);
             }
-            if (width != null)
-            {
+            if (width != null) {
                 addStyle("width", width);
             }
         }
@@ -103,36 +99,31 @@ public class WaScroller<J extends WaScroller<J>> extends DivSimple<J> implements
 
     // Binding helpers
     @SuppressWarnings("unchecked")
-    public J bindOrientation(String variable)
-    {
+    public J bindOrientation(String variable) {
         addAttribute("[orientation]", variable);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindWithoutScrollbar(String variable)
-    {
+    public J bindWithoutScrollbar(String variable) {
         addAttribute("[withoutScrollbar]", variable);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindWithoutShadow(String variable)
-    {
+    public J bindWithoutShadow(String variable) {
         addAttribute("[withoutShadow]", variable);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindHeight(String variable)
-    {
+    public J bindHeight(String variable) {
         addAttribute("[style.height]", variable);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindWidth(String variable)
-    {
+    public J bindWidth(String variable) {
         addAttribute("[style.width]", variable);
         return (J) this;
     }

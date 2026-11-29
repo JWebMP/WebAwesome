@@ -6,13 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaProgressBarTest
-{
+public class WaProgressBarTest {
     @Test
-    public void testRenderBasicProgressBarHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .setValue(50);
+    public void testRenderBasicProgressBarHtml() {
+        var progressBar = new WaProgressBar<>().setValue(50);
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -22,11 +19,8 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithLabelHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .setValue(75)
-                .setLabel("Loading...");
+    public void testRenderProgressBarWithLabelHtml() {
+        var progressBar = new WaProgressBar<>().setValue(75).setLabel("Loading...");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -37,11 +31,8 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderIndeterminateProgressBarHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .setIndeterminate(true)
-                .setLabel("Processing...");
+    public void testRenderIndeterminateProgressBarHtml() {
+        var progressBar = new WaProgressBar<>().setIndeterminate(true).setLabel("Processing...");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -52,12 +43,9 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithCustomStylingHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .setValue(60)
-                .setIndicatorColor("#4caf50")
-                .setDisplay("inline-block");
+    public void testRenderProgressBarWithCustomStylingHtml() {
+        var progressBar =
+                new WaProgressBar<>().setValue(60).setIndicatorColor("#4caf50").setDisplay("inline-block");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -69,14 +57,10 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithPrefixSlotHtml()
-    {
+    public void testRenderProgressBarWithPrefixSlotHtml() {
         var icon = new WaIcon<>().setName("download");
 
-        var progressBar = new WaProgressBar<>()
-                .setValue(65)
-                .setPrefix(icon)
-                .add("Downloading 65%");
+        var progressBar = new WaProgressBar<>().setValue(65).setPrefix(icon).add("Downloading 65%");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -88,12 +72,9 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithEventsHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .setValue(80)
-                .setFocusEvent("onFocus()")
-                .setBlurEvent("onBlur()");
+    public void testRenderProgressBarWithEventsHtml() {
+        var progressBar =
+                new WaProgressBar<>().setValue(80).setFocusEvent("onFocus()").setBlurEvent("onBlur()");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -105,10 +86,8 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithBindingHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .bind("progressValue");
+    public void testRenderProgressBarWithBindingHtml() {
+        var progressBar = new WaProgressBar<>().bind("progressValue");
 
         var html = progressBar.toString(true);
         System.out.println(html);
@@ -118,10 +97,8 @@ public class WaProgressBarTest
     }
 
     @Test
-    public void testRenderProgressBarWithTwoWayBindingHtml()
-    {
-        var progressBar = new WaProgressBar<>()
-                .bind("progressValue");
+    public void testRenderProgressBarWithTwoWayBindingHtml() {
+        var progressBar = new WaProgressBar<>().bind("progressValue");
 
         var html = progressBar.toString(true);
         System.out.println(html);

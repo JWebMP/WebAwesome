@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.otpinput;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum OtpCase
-{
+public enum OtpCase {
     /**
      * Keep whatever the user typed
      */
@@ -23,9 +22,7 @@ public enum OtpCase
     Lower;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

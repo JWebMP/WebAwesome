@@ -16,7 +16,10 @@ class WaFrameTest {
         System.out.println(html);
         Assertions.assertTrue(html.contains("wa-frame"), "Frame should have wa-frame class");
         Assertions.assertTrue(
-                html.contains("aspect-ratio: 16 / 9") || html.contains("aspect-ratio:16/9") || html.contains("aspect-ratio:16 / 9") || html.contains("aspect-ratio: 16/9"),
+                html.contains("aspect-ratio: 16 / 9")
+                        || html.contains("aspect-ratio:16/9")
+                        || html.contains("aspect-ratio:16 / 9")
+                        || html.contains("aspect-ratio: 16/9"),
                 "Frame should set aspect-ratio to 16 / 9");
     }
 }

@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.components.tree;
  * Represents the selection mode options for the WaTree component.
  * Possible values are: 'single', 'multiple', 'leaf', 'leaf-multiple'.
  */
-public enum TreeSelectionMode
-{
+public enum TreeSelectionMode {
     /**
      * Single selection mode - only one item can be selected at a time
      */
@@ -30,8 +29,7 @@ public enum TreeSelectionMode
      */
     private final String value;
 
-    TreeSelectionMode(String value)
-    {
+    TreeSelectionMode(String value) {
         this.value = value;
     }
 
@@ -42,8 +40,7 @@ public enum TreeSelectionMode
      * @return The attribute string representation
      */
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }

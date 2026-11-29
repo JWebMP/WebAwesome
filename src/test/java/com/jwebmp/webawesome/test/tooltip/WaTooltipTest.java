@@ -7,11 +7,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaTooltipTest
-{
+public class WaTooltipTest {
     @Test
-    public void testRenderBasicTooltipHtml()
-    {
+    public void testRenderBasicTooltipHtml() {
         var button = new Button<>().setID("tooltip-target").setText("Hover me");
         var tooltip = new WaTooltip<>(button).setText("This is a tooltip");
 
@@ -22,12 +20,9 @@ public class WaTooltipTest
     }
 
     @Test
-    public void testRenderTooltipWithPlacementHtml()
-    {
+    public void testRenderTooltipWithPlacementHtml() {
         var button = new Button<>().setID("tooltip-bottom").setText("Bottom");
-        var tooltip = new WaTooltip<>(button)
-                .setText("Tooltip on bottom")
-                .setPlacement(TooltipPlacement.Bottom);
+        var tooltip = new WaTooltip<>(button).setText("Tooltip on bottom").setPlacement(TooltipPlacement.Bottom);
 
         var s = tooltip.toString(true);
         System.out.println(s);
@@ -36,8 +31,7 @@ public class WaTooltipTest
     }
 
     @Test
-    public void testRenderTooltipWithDistanceAndSkiddingHtml()
-    {
+    public void testRenderTooltipWithDistanceAndSkiddingHtml() {
         var button = new Button<>().setID("tooltip-combined").setText("Combined");
         var tooltip = new WaTooltip<>(button)
                 .setText("Custom positioning")
@@ -47,16 +41,15 @@ public class WaTooltipTest
         var s = tooltip.toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-tooltip distance=\"20\" for=\"tooltip-combined\" skidding=\"-15\">Custom positioning</wa-tooltip>", s);
+        assertEquals(
+                "<wa-tooltip distance=\"20\" for=\"tooltip-combined\" skidding=\"-15\">Custom positioning</wa-tooltip>",
+                s);
     }
 
     @Test
-    public void testRenderDisabledTooltipHtml()
-    {
+    public void testRenderDisabledTooltipHtml() {
         var button = new Button<>().setID("tooltip-disabled").setText("No tooltip");
-        var tooltip = new WaTooltip<>(button)
-                .setText("This tooltip won't show")
-                .setDisabled(true);
+        var tooltip = new WaTooltip<>(button).setText("This tooltip won't show").setDisabled(true);
 
         var s = tooltip.toString(true);
         System.out.println(s);
@@ -65,8 +58,7 @@ public class WaTooltipTest
     }
 
     @Test
-    public void testRenderOpenTooltipHtml()
-    {
+    public void testRenderOpenTooltipHtml() {
         var button = new Button<>().setID("tooltip-open").setText("Always visible");
         var tooltip = new WaTooltip<>(button)
                 .setText("This tooltip is always visible")
@@ -79,8 +71,7 @@ public class WaTooltipTest
     }
 
     @Test
-    public void testRenderTooltipWithDelaysHtml()
-    {
+    public void testRenderTooltipWithDelaysHtml() {
         var button = new Button<>().setID("tooltip-delays").setText("Custom delays");
         var tooltip = new WaTooltip<>(button)
                 .setText("Custom show and hide delays")
@@ -90,16 +81,15 @@ public class WaTooltipTest
         var s = tooltip.toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-tooltip for=\"tooltip-delays\" hide-delay=\"1000\" show-delay=\"500\">Custom show and hide delays</wa-tooltip>", s);
+        assertEquals(
+                "<wa-tooltip for=\"tooltip-delays\" hide-delay=\"1000\" show-delay=\"500\">Custom show and hide delays</wa-tooltip>",
+                s);
     }
 
     @Test
-    public void testRenderTooltipWithTriggerHtml()
-    {
+    public void testRenderTooltipWithTriggerHtml() {
         var button = new Button<>().setID("tooltip-click").setText("Click me");
-        var tooltip = new WaTooltip<>(button)
-                .setText("Shows on click")
-                .setTrigger("click");
+        var tooltip = new WaTooltip<>(button).setText("Shows on click").setTrigger("click");
 
         var s = tooltip.toString(true);
         System.out.println(s);
@@ -108,8 +98,7 @@ public class WaTooltipTest
     }
 
     @Test
-    public void testRenderTooltipWithCustomStylingHtml()
-    {
+    public void testRenderTooltipWithCustomStylingHtml() {
         var button = new Button<>().setID("tooltip-custom").setText("Fully customized");
         var tooltip = new WaTooltip<>(button)
                 .setText("A fully customized tooltip")
@@ -121,12 +110,13 @@ public class WaTooltipTest
         var s = tooltip.toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-tooltip for=\"tooltip-custom\" style=\"--background-color:#212121;--border-radius:8px;--max-width:250px;--padding:12px;\">A fully customized tooltip</wa-tooltip>", s);
+        assertEquals(
+                "<wa-tooltip for=\"tooltip-custom\" style=\"--background-color:#212121;--border-radius:8px;--max-width:250px;--padding:12px;\">A fully customized tooltip</wa-tooltip>",
+                s);
     }
 
     @Test
-    public void testRenderTooltipWithBindingsHtml()
-    {
+    public void testRenderTooltipWithBindingsHtml() {
         var tooltip = new WaTooltip<>()
                 .setText("Tooltip with bindings")
                 .bindForId("targetId")
@@ -150,6 +140,8 @@ public class WaTooltipTest
         var s = tooltip.toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-tooltip (waAfterHide)=\"handleAfterHide($event)\" (waAfterShow)=\"handleAfterShow($event)\" (waHide)=\"handleHide($event)\" (waShow)=\"handleShow($event)\" [disabled]=\"isDisabled\" [distance]=\"tooltipDistance\" [for]=\"targetId\" [hide-delay]=\"hideDelayValue\" [open]=\"isTooltipOpen\" [placement]=\"tooltipPlacement\" [show-delay]=\"showDelayValue\" [skidding]=\"tooltipSkidding\" [style.--background-color]=\"bgColor\" [style.--border-radius]=\"borderRadius\" [style.--max-width]=\"maxWidth\" [style.--padding]=\"padding\" [trigger]=\"triggerMethod\">Tooltip with bindings</wa-tooltip>", s);
+        assertEquals(
+                "<wa-tooltip (waAfterHide)=\"handleAfterHide($event)\" (waAfterShow)=\"handleAfterShow($event)\" (waHide)=\"handleHide($event)\" (waShow)=\"handleShow($event)\" [disabled]=\"isDisabled\" [distance]=\"tooltipDistance\" [for]=\"targetId\" [hide-delay]=\"hideDelayValue\" [open]=\"isTooltipOpen\" [placement]=\"tooltipPlacement\" [show-delay]=\"showDelayValue\" [skidding]=\"tooltipSkidding\" [style.--background-color]=\"bgColor\" [style.--border-radius]=\"borderRadius\" [style.--max-width]=\"maxWidth\" [style.--padding]=\"padding\" [trigger]=\"triggerMethod\">Tooltip with bindings</wa-tooltip>",
+                s);
     }
 }

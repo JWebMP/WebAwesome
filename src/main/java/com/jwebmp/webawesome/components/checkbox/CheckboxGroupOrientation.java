@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.components.checkbox;
  * Orientation options for the {@link WaCheckboxGroup} component.
  * Matches Web Awesome checkbox group orientation values.
  */
-public enum CheckboxGroupOrientation
-{
+public enum CheckboxGroupOrientation {
     /**
      * Lay the grouped checkboxes/switches out horizontally.
      */
@@ -16,9 +15,7 @@ public enum CheckboxGroupOrientation
     Vertical;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

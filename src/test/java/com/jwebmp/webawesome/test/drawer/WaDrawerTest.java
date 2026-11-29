@@ -12,11 +12,9 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaDrawerTest
-{
+public class WaDrawerTest {
     @Test
-    public void testRenderBasicDrawerHtml()
-    {
+    public void testRenderBasicDrawerHtml() {
         var s = new WaDrawer<>()
                 .setLabel("Basic Drawer")
                 .setText("This is a basic drawer with default styling.")
@@ -29,8 +27,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithOpenStateHtml()
-    {
+    public void testRenderDrawerWithOpenStateHtml() {
         var s = new WaDrawer<>()
                 .setLabel("Open Drawer")
                 .setOpen(true)
@@ -44,8 +41,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithPlacementHtml()
-    {
+    public void testRenderDrawerWithPlacementHtml() {
         var s = new WaDrawer<>()
                 .setLabel("Placement Drawer")
                 .setPlacement(Placement.Start)
@@ -59,8 +55,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithoutHeaderHtml()
-    {
+    public void testRenderDrawerWithoutHeaderHtml() {
         var s = new WaDrawer<>()
                 .setLabel("No Header Drawer")
                 .setWithoutHeader(true)
@@ -74,8 +69,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithLightDismissHtml()
-    {
+    public void testRenderDrawerWithLightDismissHtml() {
         var s = new WaDrawer<>()
                 .setLabel("Light Dismiss Drawer")
                 .setLightDismiss(true)
@@ -89,8 +83,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithHeaderHtml()
-    {
+    public void testRenderDrawerWithHeaderHtml() {
         var header = new DivSimple<>();
         header.setText("Drawer Header");
 
@@ -108,8 +101,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithHeaderActionsHtml()
-    {
+    public void testRenderDrawerWithHeaderActionsHtml() {
         var button = new WaButton<>();
         var icon = new WaIcon<>("settings");
         button.setPrefix(icon);
@@ -125,15 +117,15 @@ public class WaDrawerTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-drawer class=\"drawer-header-actions\" label=\"With Header Actions Drawer\" with-header>"));
+        assertTrue(s.contains(
+                "<wa-drawer class=\"drawer-header-actions\" label=\"With Header Actions Drawer\" with-header>"));
         assertTrue(s.contains("<wa-button slot=\"header-actions\">"));
         assertTrue(s.contains("<wa-icon name=\"settings\" slot=\"start\"></wa-icon>"));
         assertTrue(s.contains("This drawer has header actions."));
     }
 
     @Test
-    public void testRenderDrawerWithFooterHtml()
-    {
+    public void testRenderDrawerWithFooterHtml() {
         var footer = new DivSimple<>();
         footer.setText("Drawer Footer");
 
@@ -151,8 +143,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithCloseButtonHtml()
-    {
+    public void testRenderDrawerWithCloseButtonHtml() {
         var footer = new DivSimple<>();
 
         var drawer = new WaDrawer<>()
@@ -186,8 +177,7 @@ public class WaDrawerTest
     }
 
     @Test
-    public void testRenderDrawerWithCustomStylingHtml()
-    {
+    public void testRenderDrawerWithCustomStylingHtml() {
         var s = new WaDrawer<>()
                 .setLabel("Styled Drawer")
                 .setBackgroundColor("#f8f9fa")
@@ -201,7 +191,9 @@ public class WaDrawerTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-drawer label=\"Styled Drawer\" style=\"--background-color:#f8f9fa;--box-shadow:0 0 20px rgba(0,0,0,0.15);--hide-duration:300ms;--show-duration:500ms;--size:400px;--spacing:24px;\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-drawer label=\"Styled Drawer\" style=\"--background-color:#f8f9fa;--box-shadow:0 0 20px rgba(0,0,0,0.15);--hide-duration:300ms;--show-duration:500ms;--size:400px;--spacing:24px;\">"));
         assertTrue(s.contains("This drawer has custom styling."));
     }
 }

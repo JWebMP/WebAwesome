@@ -6,13 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCheckboxTest
-{
+public class WaCheckboxTest {
     @Test
-    public void testRenderBasicCheckboxHtml()
-    {
-        var s = new WaCheckbox("Accept terms and conditions")
-                .toString(true);
+    public void testRenderBasicCheckboxHtml() {
+        var s = new WaCheckbox("Accept terms and conditions").toString(true);
 
         System.out.println(s);
 
@@ -21,11 +18,8 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithCheckedStateHtml()
-    {
-        var s = new WaCheckbox("I agree to the terms")
-                .setChecked(true)
-                .toString(true);
+    public void testRenderCheckboxWithCheckedStateHtml() {
+        var s = new WaCheckbox("I agree to the terms").setChecked(true).toString(true);
 
         System.out.println(s);
 
@@ -34,11 +28,8 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithDisabledStateHtml()
-    {
-        var s = new WaCheckbox("Disabled option")
-                .setDisabled(true)
-                .toString(true);
+    public void testRenderCheckboxWithDisabledStateHtml() {
+        var s = new WaCheckbox("Disabled option").setDisabled(true).toString(true);
 
         System.out.println(s);
 
@@ -47,11 +38,8 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithRequiredStateHtml()
-    {
-        var s = new WaCheckbox("Required field")
-                .setRequired(true)
-                .toString(true);
+    public void testRenderCheckboxWithRequiredStateHtml() {
+        var s = new WaCheckbox("Required field").setRequired(true).toString(true);
 
         System.out.println(s);
 
@@ -60,11 +48,8 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithIndeterminateStateHtml()
-    {
-        var s = new WaCheckbox("Select all items")
-                .setIndeterminate(true)
-                .toString(true);
+    public void testRenderCheckboxWithIndeterminateStateHtml() {
+        var s = new WaCheckbox("Select all items").setIndeterminate(true).toString(true);
 
         System.out.println(s);
 
@@ -73,11 +58,8 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithSizeHtml()
-    {
-        var s = new WaCheckbox("Medium checkbox")
-                .setSize(Size.Medium)
-                .toString(true);
+    public void testRenderCheckboxWithSizeHtml() {
+        var s = new WaCheckbox("Medium checkbox").setSize(Size.Medium).toString(true);
 
         System.out.println(s);
 
@@ -86,8 +68,7 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithHintHtml()
-    {
+    public void testRenderCheckboxWithHintHtml() {
         var s = new WaCheckbox("Checkbox with hint")
                 .setHint("This is additional information")
                 .toString(true);
@@ -99,8 +80,7 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithFormAttributesHtml()
-    {
+    public void testRenderCheckboxWithFormAttributesHtml() {
         var s = new WaCheckbox<>("Accept terms")
                 .setName("terms")
                 .setValue("accepted")
@@ -114,8 +94,7 @@ public class WaCheckboxTest
     }
 
     @Test
-    public void testRenderCheckboxWithCustomStylingHtml()
-    {
+    public void testRenderCheckboxWithCustomStylingHtml() {
         var s = new WaCheckbox<>("Custom styled checkbox")
                 .setBackgroundColor("#f0f0f0")
                 .setBackgroundColorChecked("#4a90e2")
@@ -131,13 +110,14 @@ public class WaCheckboxTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-checkbox style=\"--background-color:#f0f0f0;--background-color-checked:#4a90e2;--border-color:#cccccc;--border-color-checked:#2a70c2;--border-radius:4px;--border-style:solid;--border-width:2px;--box-shadow:0 0 5px rgba(0,0,0,0.2);--checked-icon-color:white;--toggle-size:24px;\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-checkbox style=\"--background-color:#f0f0f0;--background-color-checked:#4a90e2;--border-color:#cccccc;--border-color-checked:#2a70c2;--border-radius:4px;--border-style:solid;--border-width:2px;--box-shadow:0 0 5px rgba(0,0,0,0.2);--checked-icon-color:white;--toggle-size:24px;\">"));
         assertTrue(s.contains("Custom styled checkbox"));
     }
 
     @Test
-    public void testRenderCheckboxWithMultipleAttributesHtml()
-    {
+    public void testRenderCheckboxWithMultipleAttributesHtml() {
         var s = new WaCheckbox<>("Complete checkbox")
                 .setChecked(true)
                 .setRequired(true)
@@ -149,7 +129,9 @@ public class WaCheckboxTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-checkbox checked hint=\"This is a complete checkbox example\" name=\"complete\" required size=\"small\" value=\"yes\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-checkbox checked hint=\"This is a complete checkbox example\" name=\"complete\" required size=\"small\" value=\"yes\">"));
         assertTrue(s.contains("Complete checkbox"));
     }
 }

@@ -10,10 +10,8 @@ import com.jwebmp.core.base.html.DivSimple;
  * wa-align-items-*, wa-gap-*).
  */
 public class WaSplit<J extends WaSplit<J>> extends DivSimple<J>
-        implements GapCapable<J>, SpaceTokenCapable<J>,AlignVerticalCapable<J>,JustifyContentCapable<J>
-{
-    public WaSplit()
-    {
+        implements GapCapable<J>, SpaceTokenCapable<J>, AlignVerticalCapable<J>, JustifyContentCapable<J> {
+    public WaSplit() {
         addClass("wa-split");
     }
 
@@ -22,8 +20,7 @@ public class WaSplit<J extends WaSplit<J>> extends DivSimple<J>
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J row()
-    {
+    public J row() {
         addClass("wa-split:row");
         return (J) this;
     }
@@ -33,10 +30,8 @@ public class WaSplit<J extends WaSplit<J>> extends DivSimple<J>
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J column()
-    {
+    public J column() {
         addClass("wa-split:column");
-        return (J)this;
+        return (J) this;
     }
-
 }

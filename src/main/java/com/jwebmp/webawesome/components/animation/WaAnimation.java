@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.animation;
 
-
 import com.jwebmp.webawesome.components.TransitionTokenCapable;
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
@@ -14,8 +13,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaAnimationDirective", reference = "angular-awesome")
 @NgImportModule("WaAnimationDirective")
-public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implements TransitionTokenCapable<J>
-{
+public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implements TransitionTokenCapable<J> {
     /**
      * The easing effect to use for the animation.
      */
@@ -90,77 +88,90 @@ public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implemen
      * Creates a new WaAnimation component.
      */
     @SuppressWarnings("unchecked")
-    public J setEasingEffect(JQEasingEffects easingEffect)
-    {
+    public J setEasingEffect(JQEasingEffects easingEffect) {
         this.easingEffect = easingEffect;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlay(boolean play)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlay(boolean play) {
         this.play = play;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDelay(int delay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDelay(int delay) {
         this.delay = delay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDirection(PlaybackDirection direction)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDirection(PlaybackDirection direction) {
         this.direction = direction;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDuration(int duration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDuration(int duration) {
         this.duration = duration;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEndDelay(int endDelay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEndDelay(int endDelay) {
         this.endDelay = endDelay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFill(FillMode fill)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFill(FillMode fill) {
         this.fill = fill;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIterations(String iterations)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIterations(String iterations) {
         this.iterations = iterations;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIterationStart(double iterationStart)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIterationStart(double iterationStart) {
         this.iterationStart = iterationStart;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setKeyframes(Object keyframes)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setKeyframes(Object keyframes) {
         this.keyframes = keyframes;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlaybackRate(double playbackRate)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlaybackRate(double playbackRate) {
         this.playbackRate = playbackRate;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCurrentTime(Object currentTime)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCurrentTime(Object currentTime) {
         this.currentTime = currentTime;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIconSize(String iconSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIconSize(String iconSize) {
         this.iconSize = iconSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setControlBoxSize(String controlBoxSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setControlBoxSize(String controlBoxSize) {
         this.controlBoxSize = controlBoxSize;
         return (J) this;
-    }    public WaAnimation()
-    {
+    }
+
+    public WaAnimation() {
         setTag("wa-animation");
     }
 
@@ -169,8 +180,7 @@ public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implemen
      *
      * @param animationName The name of the animation to use
      */
-    public WaAnimation(Animation animationName)
-    {
+    public WaAnimation(Animation animationName) {
         this();
         setName(animationName.toString());
     }
@@ -181,67 +191,51 @@ public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implemen
      * @param animationName The name of the animation to use
      * @param play          Whether the animation should play
      */
-    public WaAnimation(Animation animationName, boolean play)
-    {
+    public WaAnimation(Animation animationName, boolean play) {
         this(animationName);
         this.play = play;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (play)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (play) {
                 addAttribute("play", "");
             }
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 addAttribute("name", getName());
             }
-            if (easingEffect != null)
-            {
+            if (easingEffect != null) {
                 addAttribute("easing", easingEffect.toString());
             }
-            if (delay > 0)
-            {
+            if (delay > 0) {
                 addAttribute("delay", String.valueOf(delay));
             }
-            if (duration > 0)
-            {
+            if (duration > 0) {
                 addAttribute("duration", String.valueOf(duration));
             }
-            if (direction != null)
-            {
+            if (direction != null) {
                 addAttribute("direction", direction.toString());
             }
-            if (endDelay > 0)
-            {
+            if (endDelay > 0) {
                 addAttribute("end-delay", String.valueOf(endDelay));
             }
-            if (fill != null)
-            {
+            if (fill != null) {
                 addAttribute("fill", fill.toString());
             }
-            if (iterations != null)
-            {
+            if (iterations != null) {
                 addAttribute("iterations", iterations);
             }
-            if (iterationStart > 0)
-            {
+            if (iterationStart > 0) {
                 addAttribute("iteration-start", String.valueOf(iterationStart));
             }
-            if (playbackRate > 0)
-            {
+            if (playbackRate > 0) {
                 addAttribute("playback-rate", String.valueOf(playbackRate));
             }
-            if (iconSize != null)
-            {
+            if (iconSize != null) {
                 addStyle("--icon-size", iconSize);
             }
-            if (controlBoxSize != null)
-            {
+            if (controlBoxSize != null) {
                 addStyle("--control-box-size", controlBoxSize);
             }
         }

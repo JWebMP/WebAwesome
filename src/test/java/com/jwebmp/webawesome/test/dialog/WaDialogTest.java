@@ -11,11 +11,9 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaDialogTest
-{
+public class WaDialogTest {
     @Test
-    public void testRenderBasicDialogHtml()
-    {
+    public void testRenderBasicDialogHtml() {
         var s = new WaDialog<>("dialog-test")
                 .setLabel("Basic Dialog")
                 .setText("This is a basic dialog with default styling.")
@@ -29,8 +27,7 @@ public class WaDialogTest
     }
 
     @Test
-    public void testRenderDialogWithOpenStateHtml()
-    {
+    public void testRenderDialogWithOpenStateHtml() {
         var s = new WaDialog<>("dialog-test")
                 .setLabel("Open Dialog")
                 .setOpen(true)
@@ -46,8 +43,7 @@ public class WaDialogTest
     }
 
     @Test
-    public void testRenderDialogWithLightDismissHtml()
-    {
+    public void testRenderDialogWithLightDismissHtml() {
         var s = new WaDialog<>("dialog-test")
                 .setLabel("Light Dismiss Dialog")
                 .setLightDismiss(true)
@@ -58,13 +54,13 @@ public class WaDialogTest
 
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
         assertTrue(s.contains("label=\"Light Dismiss Dialog\""), "Label attribute should be present");
-        assertTrue(s.contains(" light-dismiss") || s.contains(" light-dismiss="), "light-dismiss boolean should render");
+        assertTrue(
+                s.contains(" light-dismiss") || s.contains(" light-dismiss="), "light-dismiss boolean should render");
         assertTrue(s.contains("This dialog can be closed by clicking outside."));
     }
 
     @Test
-    public void testRenderDialogWithoutHeaderHtml()
-    {
+    public void testRenderDialogWithoutHeaderHtml() {
         var s = new WaDialog<>("dialog-test")
                 .setLabel("No Header Dialog")
                 .setWithoutHeader(true)
@@ -75,13 +71,14 @@ public class WaDialogTest
 
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
         assertTrue(s.contains("label=\"No Header Dialog\""), "Label attribute should be present");
-        assertTrue(s.contains(" without-header") || s.contains(" without-header="), "without-header boolean should render");
+        assertTrue(
+                s.contains(" without-header") || s.contains(" without-header="),
+                "without-header boolean should render");
         assertTrue(s.contains("This dialog has no header."));
     }
 
     @Test
-    public void testRenderDialogWithHeaderHtml()
-    {
+    public void testRenderDialogWithHeaderHtml() {
         var header = new DivSimple<>();
         header.setText("Dialog Header");
 
@@ -96,17 +93,19 @@ public class WaDialogTest
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
         assertTrue(s.contains("label=\"With Header Dialog\""), "Label attribute should be present");
         // Some builds may not include with-header attribute; accept presence of header class or attribute
-        assertTrue(s.contains("with-header") || s.contains("dialog-header"), "Should include header indicator (attr or class)");
+        assertTrue(
+                s.contains("with-header") || s.contains("dialog-header"),
+                "Should include header indicator (attr or class)");
         assertTrue(s.contains("dialog-header"), "Should include dialog-header class");
         // Header text may be projected via slot="header" or slot="label" depending on implementation
-        boolean headerSlot = (s.contains("slot=\"header\"") || s.contains("slot=\"label\"")) && s.contains("Dialog Header");
+        boolean headerSlot =
+                (s.contains("slot=\"header\"") || s.contains("slot=\"label\"")) && s.contains("Dialog Header");
         assertTrue(headerSlot, "Header or label slot content should render");
         assertTrue(s.contains("This dialog has a custom header."));
     }
 
     @Test
-    public void testRenderDialogWithHeaderActionsHtml()
-    {
+    public void testRenderDialogWithHeaderActionsHtml() {
         var button = new WaButton<>();
         var icon = new WaIcon<>("settings");
         button.setPrefix(icon);
@@ -126,15 +125,17 @@ public class WaDialogTest
         assertTrue(s.contains("label=\"With Header Actions Dialog\""), "Label attribute should be present");
         assertTrue(s.contains("with-header"), "with-header flag should render");
         assertTrue(s.contains("dialog-header-actions"), "Should include dialog-header-actions class");
-        assertTrue(s.contains("<wa-button slot=\"header-actions\">") || s.contains("<wa-button slot=\"header-actions\""), "Header actions button slot should render");
-        boolean hasIconPrefixOrStart = s.contains("<wa-icon name=\"settings\" slot=\"prefix\">") || s.contains("<wa-icon name=\"settings\" slot=\"start\">");
+        assertTrue(
+                s.contains("<wa-button slot=\"header-actions\">") || s.contains("<wa-button slot=\"header-actions\""),
+                "Header actions button slot should render");
+        boolean hasIconPrefixOrStart = s.contains("<wa-icon name=\"settings\" slot=\"prefix\">")
+                || s.contains("<wa-icon name=\"settings\" slot=\"start\">");
         assertTrue(hasIconPrefixOrStart, "Icon slot should be prefix or start");
         assertTrue(s.contains("This dialog has header actions."));
     }
 
     @Test
-    public void testRenderDialogWithFooterHtml()
-    {
+    public void testRenderDialogWithFooterHtml() {
         var footer = new DivSimple<>();
         footer.setText("Dialog Footer");
 
@@ -147,17 +148,18 @@ public class WaDialogTest
         System.out.println(s);
 
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
-                assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
-                assertTrue(s.contains("class=\"dialog-footer\"") || s.contains("dialog-footer"), "Should include dialog-footer class");
-                assertTrue(s.contains("label=\"With Footer Dialog\""), "Label attribute should be present");
-                assertTrue(s.contains("with-footer"), "with-footer flag should render");
+        assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
+        assertTrue(
+                s.contains("class=\"dialog-footer\"") || s.contains("dialog-footer"),
+                "Should include dialog-footer class");
+        assertTrue(s.contains("label=\"With Footer Dialog\""), "Label attribute should be present");
+        assertTrue(s.contains("with-footer"), "with-footer flag should render");
         assertTrue(s.contains("<div slot=\"footer\">Dialog Footer</div>"));
         assertTrue(s.contains("This dialog has a footer."));
     }
 
     @Test
-    public void testRenderDialogWithCloseButtonHtml()
-    {
+    public void testRenderDialogWithCloseButtonHtml() {
         var footer = new DivSimple<>();
 
         var dialog = new WaDialog<>("dialog-test")
@@ -171,7 +173,8 @@ public class WaDialogTest
 
         System.out.println("[DEBUG_LOG] Rendered HTML: " + s);
 
-        boolean containsDialogTag = s.contains("<wa-dialog") && (s.contains("class=\"dialog-footer\"") || s.contains("dialog-footer"));
+        boolean containsDialogTag =
+                s.contains("<wa-dialog") && (s.contains("class=\"dialog-footer\"") || s.contains("dialog-footer"));
         boolean containsLabel = s.contains("label=\"With Close Button Dialog\"");
         boolean containsWithFooter = s.contains("with-footer");
         System.out.println("[DEBUG_LOG] Contains dialog tag: " + containsDialogTag);
@@ -191,8 +194,7 @@ public class WaDialogTest
     }
 
     @Test
-    public void testRenderDialogWithInitialFocusHtml()
-    {
+    public void testRenderDialogWithInitialFocusHtml() {
         var button = new WaButton("Focused Button");
 
         var s = new WaDialog<>("dialog-test")
@@ -205,15 +207,14 @@ public class WaDialogTest
         System.out.println(s);
 
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
-                assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
-                assertTrue(s.contains("label=\"With Initial Focus Dialog\""), "Label attribute should be present");
+        assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
+        assertTrue(s.contains("label=\"With Initial Focus Dialog\""), "Label attribute should be present");
         assertTrue(s.contains("<wa-button autofocus") && s.contains("Focused Button"));
         assertTrue(s.contains("This dialog has a button with initial focus."));
     }
 
     @Test
-    public void testRenderDialogWithCustomStylingHtml()
-    {
+    public void testRenderDialogWithCustomStylingHtml() {
         var s = new WaDialog<>("dialog-test")
                 .setLabel("Styled Dialog")
                 .setBackgroundColor("#f8f9fa")
@@ -229,21 +230,20 @@ public class WaDialogTest
         System.out.println(s);
 
         assertTrue(s.contains("<wa-dialog"), "Should render wa-dialog tag");
-                assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
-                assertTrue(s.contains("label=\"Styled Dialog\""), "Label attribute should be present");
-                assertTrue(s.contains("--background-color:#f8f9fa"));
-                assertTrue(s.contains("--border-radius:12px"));
-                assertTrue(s.contains("--box-shadow:0 4px 6px rgba(0, 0, 0, 0.1)"));
-                assertTrue(s.contains("--hide-duration:200ms"));
-                assertTrue(s.contains("--show-duration:300ms"));
-                assertTrue(s.contains("--spacing:16px"));
-                assertTrue(s.contains("--width:500px"));
+        assertTrue(s.contains("id=\"dialog-test\""), "Should include dialog id");
+        assertTrue(s.contains("label=\"Styled Dialog\""), "Label attribute should be present");
+        assertTrue(s.contains("--background-color:#f8f9fa"));
+        assertTrue(s.contains("--border-radius:12px"));
+        assertTrue(s.contains("--box-shadow:0 4px 6px rgba(0, 0, 0, 0.1)"));
+        assertTrue(s.contains("--hide-duration:200ms"));
+        assertTrue(s.contains("--show-duration:300ms"));
+        assertTrue(s.contains("--spacing:16px"));
+        assertTrue(s.contains("--width:500px"));
         assertTrue(s.contains("This dialog has custom styling."));
     }
 
     @Test
-    public void testRenderDialogWithAllFeaturesHtml()
-    {
+    public void testRenderDialogWithAllFeaturesHtml() {
         var header = new DivSimple<>();
         header.setText("Complete Dialog");
 
@@ -284,14 +284,22 @@ public class WaDialogTest
         boolean containsLabel = s.contains("label=\"Complete Dialog\"");
         boolean containsOpen = s.contains("open");
         boolean containsLightDismiss = s.contains("light-dismiss");
-        boolean containsClasses = s.contains("class=\"") && s.contains("dialog-header") && s.contains("dialog-header-actions") && s.contains("dialog-footer");
+        boolean containsClasses = s.contains("class=\"")
+                && s.contains("dialog-header")
+                && s.contains("dialog-header-actions")
+                && s.contains("dialog-footer");
         boolean containsWithHeader = s.contains("with-header");
         boolean containsWithFooter = s.contains("with-footer");
-        boolean containsStyles = s.contains("style=\"") && s.contains("--background-color:#ffffff") && s.contains("--border-radius:8px") && s.contains("--width:600px");
+        boolean containsStyles = s.contains("style=\"")
+                && s.contains("--background-color:#ffffff")
+                && s.contains("--border-radius:8px")
+                && s.contains("--width:600px");
         boolean containsHeaderSlot = s.contains("<div slot=\"label\"") && s.contains("Complete Dialog");
-        boolean containsIconButton = s.contains("<wa-button slot=\"header-actions\"") && s.contains("<wa-icon name=\"settings\" slot=\"start\"></wa-icon>");
+        boolean containsIconButton = s.contains("<wa-button slot=\"header-actions\"")
+                && s.contains("<wa-icon name=\"settings\" slot=\"start\"></wa-icon>");
         boolean containsFooterSlot = s.contains("<div slot=\"footer\"") && s.contains("Dialog Actions");
-        boolean containsCloseButton = s.contains("<wa-button data-dialog=\"close\"") && s.contains("Close") && s.contains("</wa-button>");
+        boolean containsCloseButton =
+                s.contains("<wa-button data-dialog=\"close\"") && s.contains("Close") && s.contains("</wa-button>");
         boolean containsSaveButton = s.contains("<wa-button autofocus") && s.contains("Save");
         boolean containsText = s.contains("This is a complete dialog with all features.");
 

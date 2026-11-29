@@ -8,8 +8,7 @@ package com.jwebmp.webawesome.components.otpinput;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum OtpAppearance
-{
+public enum OtpAppearance {
     /**
      * Outlined segments
      */
@@ -31,11 +30,7 @@ public enum OtpAppearance
     Contained;
 
     @Override
-    public String toString()
-    {
-        return name().toLowerCase()
-                     .replace('_', ' ');
+    public String toString() {
+        return name().toLowerCase().replace('_', ' ');
     }
 }
-
-

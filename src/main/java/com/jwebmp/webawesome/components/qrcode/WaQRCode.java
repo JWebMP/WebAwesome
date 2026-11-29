@@ -13,8 +13,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaQrCodeDirective", reference = "angular-awesome")
 @NgImportModule("WaQrCodeDirective")
-public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J>
-{
+public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J> {
     /**
      * The value to encode in the QR code.
      * This can be null if not set.
@@ -78,126 +77,102 @@ public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J>
      * Default constructor for the WaQRCode class.
      * Initializes the component with a default tag of `wa-qr-code`.
      */
-    public WaQRCode()
-    {
+    public WaQRCode() {
         setTag("wa-qr-code");
     }
 
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFill(String fill)
-    {
+    public J setFill(String fill) {
         this.fill = fill;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBackground(String background)
-    {
+    public J setBackground(String background) {
         this.background = background;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(String size)
-    {
+    public J setSize(String size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRadius(Double radius)
-    {
+    public J setRadius(Double radius) {
         this.radius = radius;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setErrorCorrection(String errorCorrection)
-    {
+    public J setErrorCorrection(String errorCorrection) {
         this.errorCorrection = errorCorrection;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPrefix(IComponentHierarchyBase<?, ?> prefix)
-    {
+    public J setPrefix(IComponentHierarchyBase<?, ?> prefix) {
         this.prefix = prefix;
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(value))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (!Strings.isNullOrEmpty(fill))
-            {
+            if (!Strings.isNullOrEmpty(fill)) {
                 addAttribute("fill", fill);
             }
-            if (!Strings.isNullOrEmpty(background))
-            {
+            if (!Strings.isNullOrEmpty(background)) {
                 addAttribute("background", background);
             }
-            if (!Strings.isNullOrEmpty(size))
-            {
+            if (!Strings.isNullOrEmpty(size)) {
                 addAttribute("size", size);
             }
-            if (radius != null)
-            {
+            if (radius != null) {
                 addAttribute("radius", radius.toString());
             }
-            if (!Strings.isNullOrEmpty(errorCorrection))
-            {
+            if (!Strings.isNullOrEmpty(errorCorrection)) {
                 addAttribute("error-correction", errorCorrection);
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("focus", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("blur", blurEvent);
             }
-            if (prefix != null)
-            {
-                prefix.asAttributeBase()
-                      .addAttribute("slot", "prefix");
+            if (prefix != null) {
+                prefix.asAttributeBase().addAttribute("slot", "prefix");
                 add(prefix);
             }
         }
@@ -206,8 +181,7 @@ public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J>
 
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[value]", variableName);
         addAttribute("(valueChange)", variableName + " = $event");
         return (J) this;

@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components;
 
-public enum Variant
-{
+public enum Variant {
     Brand,
     Success,
     Neutral,
@@ -10,8 +9,7 @@ public enum Variant
     Inherit;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

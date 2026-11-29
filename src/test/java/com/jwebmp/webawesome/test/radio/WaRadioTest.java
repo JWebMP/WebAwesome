@@ -8,13 +8,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaRadioTest
-{
+public class WaRadioTest {
     @Test
-    public void testRenderBasicRadioHtml()
-    {
-        var radio = new WaRadio<>()
-                .setValue("option1");
+    public void testRenderBasicRadioHtml() {
+        var radio = new WaRadio<>().setValue("option1");
 
         var html = radio.toString(true);
         System.out.println(html);
@@ -24,11 +21,8 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderDisabledRadioHtml()
-    {
-        var radio = new WaRadio<>()
-                .setValue("option1")
-                .setDisabled(true);
+    public void testRenderDisabledRadioHtml() {
+        var radio = new WaRadio<>().setValue("option1").setDisabled(true);
 
         var html = radio.toString(true);
         System.out.println(html);
@@ -39,11 +33,8 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioWithSizeHtml()
-    {
-        var radio = new WaRadio<>()
-                .setValue("option1")
-                .setSize(Size.Large);
+    public void testRenderRadioWithSizeHtml() {
+        var radio = new WaRadio<>().setValue("option1").setSize(Size.Large);
 
         var html = radio.toString(true);
         System.out.println(html);
@@ -54,11 +45,8 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioWithFormIdHtml()
-    {
-        var radio = new WaRadio<>()
-                .setValue("option1")
-                .setFormId("myForm");
+    public void testRenderRadioWithFormIdHtml() {
+        var radio = new WaRadio<>().setValue("option1").setFormId("myForm");
 
         var html = radio.toString(true);
         System.out.println(html);
@@ -69,11 +57,8 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderBasicRadioButtonHtml()
-    {
-        var radioButton = new WaRadio<>()
-                .setValue("option1")
-                .setAppearance("button");
+    public void testRenderBasicRadioButtonHtml() {
+        var radioButton = new WaRadio<>().setValue("option1").setAppearance("button");
         radioButton.setText("Option 1");
 
         var html = radioButton.toString(true);
@@ -86,8 +71,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioButtonWithPillHtml()
-    {
+    public void testRenderRadioButtonWithPillHtml() {
         var radioButton = new WaRadio<>()
                 .setValue("option1")
                 .setText("Option 1")
@@ -105,8 +89,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioButtonWithPrefixAndSuffixHtml()
-    {
+    public void testRenderRadioButtonWithPrefixAndSuffixHtml() {
         var start = new WaIcon<>().setName("check");
         var end = new WaIcon<>().setName("arrow-right");
 
@@ -129,8 +112,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderBasicRadioGroupHtml()
-    {
+    public void testRenderBasicRadioGroupHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
@@ -150,8 +132,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioGroupWithHintHtml()
-    {
+    public void testRenderRadioGroupWithHintHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
@@ -173,20 +154,13 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioGroupWithRadioButtonsHtml()
-    {
+    public void testRenderRadioGroupWithRadioButtonsHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
-                .add(new WaRadio<>().setValue("option1")
-                                    .setText("Option 1")
-                                    .setAppearance("button"))
-                .add(new WaRadio<>().setValue("option2")
-                                    .setText("Option 2")
-                                    .setAppearance("button"))
-                .add(new WaRadio<>().setValue("option3")
-                                    .setText("Option 3")
-                                    .setAppearance("button"));
+                .add(new WaRadio<>().setValue("option1").setText("Option 1").setAppearance("button"))
+                .add(new WaRadio<>().setValue("option2").setText("Option 2").setAppearance("button"))
+                .add(new WaRadio<>().setValue("option3").setText("Option 3").setAppearance("button"));
 
         var html = radioGroup.toString(true);
         System.out.println(html);
@@ -194,17 +168,22 @@ public class WaRadioTest
         assertTrue(html.contains("<wa-radio-group"));
         assertTrue(html.contains("value=\"option1\""));
         assertTrue(html.contains("name=\"options\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option1\"") && html.contains("appearance=\"button\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option2\"") && html.contains("appearance=\"button\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option3\"") && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option1\"")
+                && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option2\"")
+                && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option3\"")
+                && html.contains("appearance=\"button\""));
         assertTrue(html.contains("Option 1"));
         assertTrue(html.contains("Option 2"));
         assertTrue(html.contains("Option 3"));
     }
 
     @Test
-    public void testRenderRadioWithStylingPropertiesHtml()
-    {
+    public void testRenderRadioWithStylingPropertiesHtml() {
         var radio = new WaRadio<>()
                 .setValue("option1")
                 .setStyleBackgroundColor("#f8f9fa")
@@ -236,8 +215,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioButtonWithSSRFlagsHtml()
-    {
+    public void testRenderRadioButtonWithSSRFlagsHtml() {
         var start = new WaIcon<>().setName("check");
         var end = new WaIcon<>().setName("arrow-right");
 
@@ -264,8 +242,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioButtonWithStylingPropertiesHtml()
-    {
+    public void testRenderRadioButtonWithStylingPropertiesHtml() {
         var radioButton = new WaRadio<>()
                 .setValue("option1")
                 .setText("Option 1")
@@ -287,8 +264,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioGroupWithNewPropertiesHtml()
-    {
+    public void testRenderRadioGroupWithNewPropertiesHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
@@ -325,8 +301,7 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioGroupWithEventHandlersHtml()
-    {
+    public void testRenderRadioGroupWithEventHandlersHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
@@ -356,10 +331,8 @@ public class WaRadioTest
     }
 
     @Test
-    public void testRenderRadioGroupWithBindingHtml()
-    {
-        var radioGroup = new WaRadioGroup<>()
-                .bind("selectedValue");
+    public void testRenderRadioGroupWithBindingHtml() {
+        var radioGroup = new WaRadioGroup<>().bind("selectedValue");
 
         var html = radioGroup.toString(true);
         System.out.println(html);
@@ -368,14 +341,10 @@ public class WaRadioTest
         // Check for Angular ngModel binding syntax
         assertTrue(html.contains("[(ngModel)]=\"selectedValue\""));
     }
-    
+
     @Test
-    public void testRenderRadioWithAppearanceButtonHtml()
-    {
-        var radio = new WaRadio<>()
-                .setValue("option1")
-                .setText("Option 1")
-                .setAppearance("button");
+    public void testRenderRadioWithAppearanceButtonHtml() {
+        var radio = new WaRadio<>().setValue("option1").setText("Option 1").setAppearance("button");
 
         var html = radio.toString(true);
         System.out.println(html);
@@ -385,10 +354,9 @@ public class WaRadioTest
         assertTrue(html.contains("appearance=\"button\""));
         assertTrue(html.contains("Option 1"));
     }
-    
+
     @Test
-    public void testRenderRadioWithAppearanceButtonAndPillHtml()
-    {
+    public void testRenderRadioWithAppearanceButtonAndPillHtml() {
         var radio = new WaRadio<>()
                 .setValue("option1")
                 .setText("Option 1")
@@ -404,10 +372,9 @@ public class WaRadioTest
         assertTrue(html.contains("as-pill"));
         assertTrue(html.contains("Option 1"));
     }
-    
+
     @Test
-    public void testRenderRadioWithStartAndEndIconsHtml()
-    {
+    public void testRenderRadioWithStartAndEndIconsHtml() {
         var start = new WaIcon<>().setName("check");
         var end = new WaIcon<>().setName("arrow-right");
 
@@ -428,10 +395,9 @@ public class WaRadioTest
         assertTrue(html.contains("<wa-icon name=\"arrow-right\" slot=\"end\"></wa-icon>"));
         assertTrue(html.contains("Option 1"));
     }
-    
+
     @Test
-    public void testRenderRadioWithSSRFlagsHtml()
-    {
+    public void testRenderRadioWithSSRFlagsHtml() {
         var start = new WaIcon<>().setName("check");
         var end = new WaIcon<>().setName("arrow-right");
 
@@ -456,10 +422,9 @@ public class WaRadioTest
         assertTrue(html.contains("<wa-icon name=\"arrow-right\" slot=\"end\"></wa-icon>"));
         assertTrue(html.contains("Option 1"));
     }
-    
+
     @Test
-    public void testRenderRadioWithButtonStylingPropertiesHtml()
-    {
+    public void testRenderRadioWithButtonStylingPropertiesHtml() {
         var radio = new WaRadio<>()
                 .setValue("option1")
                 .setText("Option 1")
@@ -479,22 +444,15 @@ public class WaRadioTest
         assertTrue(html.contains("--display:inline-block"));
         assertTrue(html.contains("Option 1"));
     }
-    
+
     @Test
-    public void testRenderRadioGroupWithRadioButtonAppearanceHtml()
-    {
+    public void testRenderRadioGroupWithRadioButtonAppearanceHtml() {
         var radioGroup = new WaRadioGroup<>()
                 .setInitialValue("option1")
                 .setName("options")
-                .add(new WaRadio<>().setValue("option1")
-                                    .setText("Option 1")
-                                    .setAppearance("button"))
-                .add(new WaRadio<>().setValue("option2")
-                                    .setText("Option 2")
-                                    .setAppearance("button"))
-                .add(new WaRadio<>().setValue("option3")
-                                    .setText("Option 3")
-                                    .setAppearance("button"));
+                .add(new WaRadio<>().setValue("option1").setText("Option 1").setAppearance("button"))
+                .add(new WaRadio<>().setValue("option2").setText("Option 2").setAppearance("button"))
+                .add(new WaRadio<>().setValue("option3").setText("Option 3").setAppearance("button"));
 
         var html = radioGroup.toString(true);
         System.out.println(html);
@@ -502,9 +460,15 @@ public class WaRadioTest
         assertTrue(html.contains("<wa-radio-group"));
         assertTrue(html.contains("value=\"option1\""));
         assertTrue(html.contains("name=\"options\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option1\"") && html.contains("appearance=\"button\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option2\"") && html.contains("appearance=\"button\""));
-        assertTrue(html.contains("<wa-radio") && html.contains("value=\"option3\"") && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option1\"")
+                && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option2\"")
+                && html.contains("appearance=\"button\""));
+        assertTrue(html.contains("<wa-radio")
+                && html.contains("value=\"option3\"")
+                && html.contains("appearance=\"button\""));
         assertTrue(html.contains("Option 1"));
         assertTrue(html.contains("Option 2"));
         assertTrue(html.contains("Option 3"));

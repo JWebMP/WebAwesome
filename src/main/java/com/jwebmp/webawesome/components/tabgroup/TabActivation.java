@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.tabgroup;
 /**
  * Defines the possible activation modes for tabs in a WaTabGroup component.
  */
-public enum TabActivation
-{
+public enum TabActivation {
     /**
      * Tabs activate on click (default)
      */
@@ -16,8 +15,7 @@ public enum TabActivation
     Manual;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

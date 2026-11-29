@@ -13,8 +13,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaComparisonDirective", reference = "angular-awesome")
 @NgImportModule("WaComparisonDirective")
-public class WaComparison<J extends WaComparison<J>> extends DivSimple<J>
-{
+public class WaComparison<J extends WaComparison<J>> extends DivSimple<J> {
     /**
      * The image to display in the "before" slot (left or top side).
      */
@@ -54,101 +53,94 @@ public class WaComparison<J extends WaComparison<J>> extends DivSimple<J>
      * Size of the handle element.
      */
     private String handleSize;
+
     @SuppressWarnings("unchecked")
-    public J setImage1(Image<?> image1)
-    {
+    public J setImage1(Image<?> image1) {
         this.image1 = image1;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setImage2(Image<?> image2)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setImage2(Image<?> image2) {
         this.image2 = image2;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIcon(WaIcon<?> icon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIcon(WaIcon<?> icon) {
         this.icon = icon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPosition(Integer position)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPosition(Integer position) {
         this.position = position;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDividerColor(String dividerColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDividerColor(String dividerColor) {
         this.dividerColor = dividerColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDividerWidth(String dividerWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDividerWidth(String dividerWidth) {
         this.dividerWidth = dividerWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHandleColor(String handleColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHandleColor(String handleColor) {
         this.handleColor = handleColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHandleSize(String handleSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHandleSize(String handleSize) {
         this.handleSize = handleSize;
         return (J) this;
     }
-    public WaComparison()
-    {
+
+    public WaComparison() {
         setTag("wa-comparison");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (image1 != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (image1 != null) {
                 add(image1);
-                image1.asAttributeBase()
-                      .addAttribute("slot", "before");
+                image1.asAttributeBase().addAttribute("slot", "before");
             }
-            if (image2 != null)
-            {
+            if (image2 != null) {
                 add(image2);
-                image2.asAttributeBase()
-                      .addAttribute("slot", "after");
+                image2.asAttributeBase().addAttribute("slot", "after");
             }
 
-            if (position != null)
-            {
-                addAttribute("position", position.toString()
-                                                 .toLowerCase());
+            if (position != null) {
+                addAttribute("position", position.toString().toLowerCase());
             }
 
-            if (icon != null)
-            {
-                icon.asAttributeBase()
-                    .addAttribute("slot", "handle");
+            if (icon != null) {
+                icon.asAttributeBase().addAttribute("slot", "handle");
                 add(icon);
             }
 
             // Add CSS custom properties if specified
-            if (dividerColor != null)
-            {
+            if (dividerColor != null) {
                 addStyle("--divider-color", dividerColor);
             }
 
-            if (dividerWidth != null)
-            {
+            if (dividerWidth != null) {
                 addStyle("--divider-width", dividerWidth);
             }
 
-            if (handleColor != null)
-            {
+            if (handleColor != null) {
                 addStyle("--handle-color", handleColor);
             }
 
-            if (handleSize != null)
-            {
+            if (handleSize != null) {
                 addStyle("--handle-size", handleSize);
             }
         }

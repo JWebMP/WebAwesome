@@ -63,8 +63,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaPaginationDirective", reference = "angular-awesome")
 @NgImportModule("WaPaginationDirective")
 public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
-        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     /**
      * The total number of items being paged.
      */
@@ -176,8 +175,7 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
     /**
      * Creates a new pagination control rendering {@code <wa-pagination>}.
      */
-    public WaPagination()
-    {
+    public WaPagination() {
         setTag("wa-pagination");
     }
 
@@ -187,23 +185,20 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @param total    The total number of items
      * @param pageSize The number of items per page
      */
-    public WaPagination(Integer total, Integer pageSize)
-    {
+    public WaPagination(Integer total, Integer pageSize) {
         this();
         this.total = total;
         this.pageSize = pageSize;
     }
 
     @SuppressWarnings("unchecked")
-    public J setTotal(Integer total)
-    {
+    public J setTotal(Integer total) {
         this.total = total;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPageSize(Integer pageSize)
-    {
+    public J setPageSize(Integer pageSize) {
         this.pageSize = pageSize;
         return (J) this;
     }
@@ -215,8 +210,7 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J setPage(Integer page)
-    {
+    public J setPage(Integer page) {
         this.currentPage = page;
         return (J) this;
     }
@@ -227,133 +221,114 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @param currentPage The active page
      * @return This component
      */
-    public J setCurrentPage(Integer currentPage)
-    {
+    public J setCurrentPage(Integer currentPage) {
         return setPage(currentPage);
     }
 
     @SuppressWarnings("unchecked")
-    public J setSiblingCount(Integer siblingCount)
-    {
+    public J setSiblingCount(Integer siblingCount) {
         this.siblingCount = siblingCount;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBoundaryCount(Integer boundaryCount)
-    {
+    public J setBoundaryCount(Integer boundaryCount) {
         this.boundaryCount = boundaryCount;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFormat(PaginationFormat format)
-    {
+    public J setFormat(PaginationFormat format) {
         this.format = format;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAppearance(PaginationAppearance appearance)
-    {
+    public J setAppearance(PaginationAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHrefTemplate(String hrefTemplate)
-    {
+    public J setHrefTemplate(String hrefTemplate) {
         this.hrefTemplate = hrefTemplate;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithoutNav(Boolean withoutNav)
-    {
+    public J setWithoutNav(Boolean withoutNav) {
         this.withoutNav = withoutNav;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithEdges(Boolean withEdges)
-    {
+    public J setWithEdges(Boolean withEdges) {
         this.withEdges = withEdges;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithSummary(Boolean withSummary)
-    {
+    public J setWithSummary(Boolean withSummary) {
         this.withSummary = withSummary;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHideSinglePage(Boolean hideSinglePage)
-    {
+    public J setHideSinglePage(Boolean hideSinglePage) {
         this.hideSinglePage = hideSinglePage;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon)
-    {
+    public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon) {
         this.previousIcon = previousIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon)
-    {
+    public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon) {
         this.nextIcon = nextIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFirstIcon(IComponentHierarchyBase<?, ?> firstIcon)
-    {
+    public J setFirstIcon(IComponentHierarchyBase<?, ?> firstIcon) {
         this.firstIcon = firstIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLastIcon(IComponentHierarchyBase<?, ?> lastIcon)
-    {
+    public J setLastIcon(IComponentHierarchyBase<?, ?> lastIcon) {
         this.lastIcon = lastIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPageChangeEvent(String pageChangeEvent)
-    {
+    public J setPageChangeEvent(String pageChangeEvent) {
         this.pageChangeEvent = pageChangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBeforePageChangeEvent(String beforePageChangeEvent)
-    {
+    public J setBeforePageChangeEvent(String beforePageChangeEvent) {
         this.beforePageChangeEvent = beforePageChangeEvent;
         return (J) this;
     }
@@ -369,8 +344,7 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTotal(String variableName)
-    {
+    public J bindTotal(String variableName) {
         addAttribute("[total]", variableName);
         return (J) this;
     }
@@ -382,8 +356,7 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPageSize(String variableName)
-    {
+    public J bindPageSize(String variableName) {
         addAttribute("[pageSize]", variableName);
         return (J) this;
     }
@@ -395,8 +368,7 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPage(String variableName)
-    {
+    public J bindPage(String variableName) {
         addAttribute("[page]", variableName);
         return (J) this;
     }
@@ -409,114 +381,82 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHrefTemplate(String variableName)
-    {
+    public J bindHrefTemplate(String variableName) {
         addAttribute("[hrefTemplate]", variableName);
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (total != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (total != null) {
                 addAttribute("total", total.toString());
             }
-            if (pageSize != null)
-            {
+            if (pageSize != null) {
                 addAttribute("page-size", pageSize.toString());
             }
-            if (currentPage != null)
-            {
+            if (currentPage != null) {
                 addAttribute("page", currentPage.toString());
             }
-            if (siblingCount != null)
-            {
+            if (siblingCount != null) {
                 addAttribute("sibling-count", siblingCount.toString());
             }
-            if (boundaryCount != null)
-            {
+            if (boundaryCount != null) {
                 addAttribute("boundary-count", boundaryCount.toString());
             }
-            if (format != null)
-            {
+            if (format != null) {
                 addAttribute("format", format.toString());
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(hrefTemplate))
-            {
+            if (!Strings.isNullOrEmpty(hrefTemplate)) {
                 addAttribute("href-template", hrefTemplate);
             }
-            if (withoutNav != null && withoutNav)
-            {
+            if (withoutNav != null && withoutNav) {
                 addAttribute("without-nav", "");
             }
-            if (withEdges != null && withEdges)
-            {
+            if (withEdges != null && withEdges) {
                 addAttribute("with-edges", "");
             }
-            if (withSummary != null && withSummary)
-            {
+            if (withSummary != null && withSummary) {
                 addAttribute("with-summary", "");
             }
-            if (hideSinglePage != null && hideSinglePage)
-            {
+            if (hideSinglePage != null && hideSinglePage) {
                 addAttribute("hide-single-page", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (previousIcon != null)
-            {
-                previousIcon.asAttributeBase()
-                            .addAttribute("slot", "previous-icon");
+            if (previousIcon != null) {
+                previousIcon.asAttributeBase().addAttribute("slot", "previous-icon");
                 add(previousIcon);
             }
-            if (nextIcon != null)
-            {
-                nextIcon.asAttributeBase()
-                        .addAttribute("slot", "next-icon");
+            if (nextIcon != null) {
+                nextIcon.asAttributeBase().addAttribute("slot", "next-icon");
                 add(nextIcon);
             }
-            if (firstIcon != null)
-            {
-                firstIcon.asAttributeBase()
-                         .addAttribute("slot", "first-icon");
+            if (firstIcon != null) {
+                firstIcon.asAttributeBase().addAttribute("slot", "first-icon");
                 add(firstIcon);
             }
-            if (lastIcon != null)
-            {
-                lastIcon.asAttributeBase()
-                        .addAttribute("slot", "last-icon");
+            if (lastIcon != null) {
+                lastIcon.asAttributeBase().addAttribute("slot", "last-icon");
                 add(lastIcon);
             }
-            if (!Strings.isNullOrEmpty(pageChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(pageChangeEvent)) {
                 addAttribute("(wa-page-change)", pageChangeEvent);
             }
-            if (!Strings.isNullOrEmpty(beforePageChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(beforePageChangeEvent)) {
                 addAttribute("(wa-before-page-change)", beforePageChangeEvent);
             }
         }
         super.init();
     }
 }
-
-
-
-

@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCardTest
-{
+public class WaCardTest {
     @Test
-    public void testRenderBasicCardHtml()
-    {
+    public void testRenderBasicCardHtml() {
         var s = new WaCard<>()
                 .withText("This is a basic card with default styling.")
                 .toString(true);
@@ -25,8 +23,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithAppearanceHtml()
-    {
+    public void testRenderCardWithAppearanceHtml() {
         var s = new WaCard<>()
                 .setAppearance(Appearance.Outlined)
                 .withText("This card has an outlined appearance.")
@@ -39,8 +36,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithSizeHtml()
-    {
+    public void testRenderCardWithSizeHtml() {
         var s = new WaCard<>()
                 .setSize(Size.Medium)
                 .withText("This is a medium card.")
@@ -53,8 +49,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithHeaderHtml()
-    {
+    public void testRenderCardWithHeaderHtml() {
         var s = new WaCard<>()
                 .withHeader("Card Header")
                 .withText("This is the main content of the card.")
@@ -68,8 +63,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithFooterHtml()
-    {
+    public void testRenderCardWithFooterHtml() {
         var footer = new DivSimple<>();
         footer.setText("Card Footer");
 
@@ -86,8 +80,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithImageHtml()
-    {
+    public void testRenderCardWithImageHtml() {
         var image = new Image<>();
         image.addAttribute("src", "https://example.com/image.jpg");
         image.addAttribute("alt", "Example Image");
@@ -110,8 +103,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithAllSlotsHtml()
-    {
+    public void testRenderCardWithAllSlotsHtml() {
         var image = new Image<>();
         image.addAttribute("src", "https://example.com/cat.jpg");
         image.addAttribute("alt", "Cat image");
@@ -150,8 +142,7 @@ public class WaCardTest
     }
 
     @Test
-    public void testRenderCardWithStylingHtml()
-    {
+    public void testRenderCardWithStylingHtml() {
         var s = new WaCard<>()
                 .setColor("#333333")
                 .setBackgroundColor("#f8f9fa")
@@ -166,7 +157,9 @@ public class WaCardTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("style=\"--border-color:#6200ee;--border-radius:12px;--border-width:2px;--inner-border-color:#e0e0e0;--spacing:16px;background-color:#f8f9fa;color:#333333;font-size:1rem;\""));
+        assertTrue(
+                s.contains(
+                        "style=\"--border-color:#6200ee;--border-radius:12px;--border-width:2px;--inner-border-color:#e0e0e0;--spacing:16px;background-color:#f8f9fa;color:#333333;font-size:1rem;\""));
         assertTrue(s.contains("This card has custom styling applied."));
     }
 }

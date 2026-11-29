@@ -9,14 +9,12 @@ import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
  * It follows the pattern of VariantCapable and is designed for fluent use on components.
  */
 @SuppressWarnings("unchecked")
-public interface ColourCapable<J extends IComponentHierarchyBase<?, J> & ColourCapable<J>>
-{
+public interface ColourCapable<J extends IComponentHierarchyBase<?, J> & ColourCapable<J>> {
     /**
      * Sets the background/fill color using Web Awesome color tokens.
      * Example produces: background-color: var(--wa-color-brand-fill-normal)
      */
-    default J setFillColour(Variant variant, ColourIntensity intensity)
-    {
+    default J setFillColour(Variant variant, ColourIntensity intensity) {
         J me = (J) this;
         String v = variant.name().toLowerCase();
         String i = intensity.toToken();
@@ -28,8 +26,7 @@ public interface ColourCapable<J extends IComponentHierarchyBase<?, J> & ColourC
      * Sets the text color using Web Awesome color tokens for the foreground (on-*)
      * Example produces: color: var(--wa-color-brand-on-normal)
      */
-    default J setOnColour(Variant variant, ColourIntensity intensity)
-    {
+    default J setOnColour(Variant variant, ColourIntensity intensity) {
         J me = (J) this;
         String v = variant.name().toLowerCase();
         String i = intensity.toToken();
@@ -38,13 +35,11 @@ public interface ColourCapable<J extends IComponentHierarchyBase<?, J> & ColourC
     }
 
     // Convenience helpers defaulting to Normal intensity
-    default J setFillColour(Variant variant)
-    {
+    default J setFillColour(Variant variant) {
         return setFillColour(variant, ColourIntensity.Normal);
     }
 
-    default J setOnColour(Variant variant)
-    {
+    default J setOnColour(Variant variant) {
         return setOnColour(variant, ColourIntensity.Normal);
     }
 }

@@ -9,13 +9,15 @@ import com.jwebmp.core.base.servlets.enumarations.ComponentTypes;
  * for spacing, typography, borders, shadows, colours, and transitions.
  */
 public class WaDiv<J extends WaDiv<J>> extends DivSimple<J>
-        implements SpaceTokenCapable<J>, TypographyTokenCapable<J>, BorderTokenCapable<J>,
-        ShadowTokenCapable<J>, ColourCapable<J>, TransitionTokenCapable<J>,
-        AlignVerticalCapable<J>,JustifyContentCapable<J>
-{
-    public WaDiv()
-    {
-    }
+        implements SpaceTokenCapable<J>,
+                TypographyTokenCapable<J>,
+                BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                ColourCapable<J>,
+                TransitionTokenCapable<J>,
+                AlignVerticalCapable<J>,
+                JustifyContentCapable<J> {
+    public WaDiv() {}
 
     public WaDiv(ComponentTypes myComponent) {
         super(myComponent);
@@ -24,6 +26,4 @@ public class WaDiv<J extends WaDiv<J>> extends DivSimple<J>
     public WaDiv(String text) {
         super(text);
     }
-
 }
-

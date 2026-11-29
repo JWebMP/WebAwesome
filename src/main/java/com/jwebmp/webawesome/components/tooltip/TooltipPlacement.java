@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components.tooltip;
 
-public enum TooltipPlacement
-{
+public enum TooltipPlacement {
     Top,
     Top_Start,
     Top_End,
@@ -16,8 +15,7 @@ public enum TooltipPlacement
     Right_End;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return super.toString().replace("_", "-").toLowerCase();
     }
 }

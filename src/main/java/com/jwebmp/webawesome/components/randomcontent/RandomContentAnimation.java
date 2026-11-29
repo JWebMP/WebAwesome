@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.randomcontent;
  * <p>
  * The on-wire attribute value is preserved via {@link #toString()}.
  */
-public enum RandomContentAnimation
-{
+public enum RandomContentAnimation {
     /**
      * No entrance animation (default).
      */
@@ -39,8 +38,7 @@ public enum RandomContentAnimation
 
     private final String value;
 
-    RandomContentAnimation(String value)
-    {
+    RandomContentAnimation(String value) {
         this.value = value;
     }
 
@@ -48,8 +46,7 @@ public enum RandomContentAnimation
      * @return The on-wire attribute value.
      */
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }

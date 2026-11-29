@@ -7,11 +7,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaBreadcrumbsTest
-{
+public class WaBreadcrumbsTest {
     @Test
-    public void rendersBasicBreadcrumbs()
-    {
+    public void rendersBasicBreadcrumbs() {
         var breadcrumbs = new WaBreadcrumbs<>()
                 .setLabel("Site Navigation")
                 .add(new WaBreadcrumbItem<>("Home", "/home"))
@@ -28,12 +26,11 @@ public class WaBreadcrumbsTest
     }
 
     @Test
-    public void supportsSeparatorSlot()
-    {
-        //TODO add a field in breadcrumbs for separator
+    public void supportsSeparatorSlot() {
+        // TODO add a field in breadcrumbs for separator
         WaIcon<?> sep = new WaIcon<>("angle-right");
         var breadcrumbs = new WaBreadcrumbs<>()
-                .setSeparator(sep) //todo create this field and type as DivSimple with the slot attribute added
+                .setSeparator(sep) // todo create this field and type as DivSimple with the slot attribute added
                 .add(new WaBreadcrumbItem<>().setText("One"))
                 .add(new WaBreadcrumbItem<>().setText("Two"));
 

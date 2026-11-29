@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.spinner;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TransitionTokenCapable;
 import com.google.common.base.Strings;
@@ -18,8 +17,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaSpinnerDirective", reference = "angular-awesome")
 @NgImportModule("WaSpinnerDirective")
-public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * Sets the font-size style directly on the host element, controlling the overall size
      */
@@ -49,59 +48,56 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * Creates a new WaSpinner with the tag "wa-spinner"
      */
     @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackWidth(String trackWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackWidth(String trackWidth) {
         this.trackWidth = trackWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackColor(String trackColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackColor(String trackColor) {
         this.trackColor = trackColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIndicatorColor(String indicatorColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpeed(String speed)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpeed(String speed) {
         this.speed = speed;
         return (J) this;
-    }    public WaSpinner()
-    {
+    }
+
+    public WaSpinner() {
         setTag("wa-spinner");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(fontSize))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(fontSize)) {
                 addStyle("font-size", fontSize);
             }
 
-            if (!Strings.isNullOrEmpty(trackWidth))
-            {
+            if (!Strings.isNullOrEmpty(trackWidth)) {
                 addStyle("--track-width", trackWidth);
             }
-            if (!Strings.isNullOrEmpty(trackColor))
-            {
+            if (!Strings.isNullOrEmpty(trackColor)) {
                 addStyle("--track-color", trackColor);
             }
-            if (!Strings.isNullOrEmpty(indicatorColor))
-            {
+            if (!Strings.isNullOrEmpty(indicatorColor)) {
                 addStyle("--indicator-color", indicatorColor);
             }
-            if (!Strings.isNullOrEmpty(speed))
-            {
+            if (!Strings.isNullOrEmpty(speed)) {
                 addStyle("--speed", speed);
             }
         }
@@ -115,8 +111,7 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindFontSize(String variableName)
-    {
+    public J bindFontSize(String variableName) {
         addAttribute("[style.font-size]", variableName);
         return (J) this;
     }
@@ -128,8 +123,7 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTrackWidth(String variableName)
-    {
+    public J bindTrackWidth(String variableName) {
         addAttribute("[style.--track-width]", variableName);
         return (J) this;
     }
@@ -141,8 +135,7 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTrackColor(String variableName)
-    {
+    public J bindTrackColor(String variableName) {
         addAttribute("[style.--track-color]", variableName);
         return (J) this;
     }
@@ -154,8 +147,7 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndicatorColor(String variableName)
-    {
+    public J bindIndicatorColor(String variableName) {
         addAttribute("[style.--indicator-color]", variableName);
         return (J) this;
     }
@@ -167,8 +159,7 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J> implements S
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSpeed(String variableName)
-    {
+    public J bindSpeed(String variableName) {
         addAttribute("[style.--speed]", variableName);
         return (J) this;
     }

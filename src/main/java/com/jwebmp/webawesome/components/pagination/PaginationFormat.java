@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.pagination;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum PaginationFormat
-{
+public enum PaginationFormat {
     /**
      * Renders the full page-number list with sibling / boundary pages.
      */
@@ -18,9 +17,7 @@ public enum PaginationFormat
     Compact;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

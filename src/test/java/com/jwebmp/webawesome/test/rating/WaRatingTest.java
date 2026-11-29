@@ -8,27 +8,19 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaRatingTest
-{
+public class WaRatingTest {
     @Test
-    public void testRenderBasicRatingHtml()
-    {
-        var s = new WaRating<>()
-                .setLabel("Rate this item")
-                .toString(true);
+    public void testRenderBasicRatingHtml() {
+        var s = new WaRating<>().setLabel("Rate this item").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-rating label=\"Rate this item\"></wa-rating>", s);
     }
 
     @Test
-    public void testRenderRatingWithDifferentValuesHtml()
-    {
+    public void testRenderRatingWithDifferentValuesHtml() {
         // Default rating (value 3)
-        var s1 = new WaRating<>()
-                .setLabel("Default Rating")
-                .setValue("3")
-                .toString(true);
+        var s1 = new WaRating<>().setLabel("Default Rating").setValue("3").toString(true);
         System.out.println(s1);
 
         assertTrue(s1.contains("label=\"Default Rating\""));
@@ -48,39 +40,28 @@ public class WaRatingTest
     }
 
     @Test
-    public void testRenderRatingWithDifferentSizesHtml()
-    {
+    public void testRenderRatingWithDifferentSizesHtml() {
         // Small rating
-        var s1 = new WaRating<>()
-                .setLabel("Small Rating")
-                .setSize(Size.Small)
-                .toString(true);
+        var s1 = new WaRating<>().setLabel("Small Rating").setSize(Size.Small).toString(true);
         System.out.println(s1);
 
         assertTrue(s1.contains("size=\"small\""));
 
         // Medium rating
-        var s2 = new WaRating<>()
-                .setLabel("Medium Rating")
-                .setSize(Size.Medium)
-                .toString(true);
+        var s2 = new WaRating<>().setLabel("Medium Rating").setSize(Size.Medium).toString(true);
         System.out.println(s2);
 
         assertTrue(s2.contains("size=\"medium\""));
 
         // Large rating
-        var s3 = new WaRating<>()
-                .setLabel("Large Rating")
-                .setSize(Size.Large)
-                .toString(true);
+        var s3 = new WaRating<>().setLabel("Large Rating").setSize(Size.Large).toString(true);
         System.out.println(s3);
 
         assertTrue(s3.contains("size=\"large\""));
     }
 
     @Test
-    public void testRenderReadonlyAndDisabledRatingHtml()
-    {
+    public void testRenderReadonlyAndDisabledRatingHtml() {
         // Readonly rating
         var s1 = new WaRating<>()
                 .setLabel("Readonly Rating")
@@ -105,8 +86,7 @@ public class WaRatingTest
     }
 
     @Test
-    public void testRenderRatingWithCustomMaxValueHtml()
-    {
+    public void testRenderRatingWithCustomMaxValueHtml() {
         var s = new WaRating<>()
                 .setLabel("Rate out of 10")
                 .setMax(10)
@@ -119,8 +99,7 @@ public class WaRatingTest
     }
 
     @Test
-    public void testRenderRatingWithCustomPrecisionHtml()
-    {
+    public void testRenderRatingWithCustomPrecisionHtml() {
         // Quarter-star precision
         var s1 = new WaRating<>()
                 .setLabel("Quarter-star Rating")
@@ -156,8 +135,7 @@ public class WaRatingTest
     }
 
     @Test
-    public void testRenderRatingWithCustomStylingHtml()
-    {
+    public void testRenderRatingWithCustomStylingHtml() {
         var s = new WaRating<>()
                 .setLabel("Custom Styled Rating")
                 .setSymbolColour("#d1d1d1")
@@ -187,12 +165,10 @@ public class WaRatingTest
     }
 
     @Test
-    public void testRenderRatingWithCustomSymbolHtml()
-    {
+    public void testRenderRatingWithCustomSymbolHtml() {
         var s = new WaRating<>()
                 .setLabel("Heart Rating")
-                .setSymbol(new WaIcon<>().setName("heart")
-                                         .setVariant(IconVariant.Solid))
+                .setSymbol(new WaIcon<>().setName("heart").setVariant(IconVariant.Solid))
                 .setID("heartRating")
                 .toString(true);
         System.out.println(s);

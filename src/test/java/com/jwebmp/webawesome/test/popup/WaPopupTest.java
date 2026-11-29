@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaPopupTest
-{
+public class WaPopupTest {
     @Test
-    public void testRenderPopupHtml()
-    {
+    public void testRenderPopupHtml() {
         var anchor = new Div<>().setID("testAnchor");
         var s = new WaPopup(anchor)
                 .setPlacement(WaPopupPlacements.Bottom)
@@ -35,8 +33,7 @@ public class WaPopupTest
     }
 
     @Test
-    public void testRenderPopupWithAutoSizeHtml()
-    {
+    public void testRenderPopupWithAutoSizeHtml() {
         var anchor = new Div<>().setID("testAnchor2");
         var s = new WaPopup(anchor)
                 .setPlacement(WaPopupPlacements.Top)
@@ -56,8 +53,7 @@ public class WaPopupTest
     }
 
     @Test
-    public void testRenderPopupWithShiftHtml()
-    {
+    public void testRenderPopupWithShiftHtml() {
         var anchor = new Div<>().setID("testAnchor3");
         var s = new WaPopup(anchor)
                 .setPlacement(WaPopupPlacements.Right)

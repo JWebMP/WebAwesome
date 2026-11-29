@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.accordion;
 /**
  * Visual appearance options for {@code <wa-accordion>}.
  */
-public enum AccordionAppearance
-{
+public enum AccordionAppearance {
     Filled("filled"),
     Outlined("outlined"),
     FilledOutlined("filled-outlined"),
@@ -12,15 +11,12 @@ public enum AccordionAppearance
 
     private final String value;
 
-    AccordionAppearance(String value)
-    {
+    AccordionAppearance(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-

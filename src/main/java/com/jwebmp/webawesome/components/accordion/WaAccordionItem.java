@@ -32,8 +32,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaAccordionItemDirective", reference = "angular-awesome")
 @NgImportModule("WaAccordionItemDirective")
 public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
-        implements SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+        implements SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * The text label shown in the item heading.
      */
@@ -89,8 +88,7 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      * <p>
      * No longer documented upstream as of Web Awesome 3.9.0; retained for backward compatibility.
      */
-    public WaAccordionItem()
-    {
+    public WaAccordionItem() {
         setTag("wa-accordion-item");
     }
 
@@ -99,78 +97,67 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      *
      * @param label The label text
      */
-    public WaAccordionItem(String label)
-    {
+    public WaAccordionItem(String label) {
         this();
         this.label = label;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLabel(String label)
-    {
+    public @org.jspecify.annotations.NonNull J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setExpanded(Boolean expanded)
-    {
+    public @org.jspecify.annotations.NonNull J setExpanded(Boolean expanded) {
         this.expanded = expanded;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot) {
         this.labelSlot = labelSlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setIconSlot(IComponentHierarchyBase<?, ?> iconSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setIconSlot(IComponentHierarchyBase<?, ?> iconSlot) {
         this.iconSlot = iconSlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setSpacing(String spacing)
-    {
+    public @org.jspecify.annotations.NonNull J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setShowDuration(String showDuration)
-    {
+    public @org.jspecify.annotations.NonNull J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHideDuration(String hideDuration)
-    {
+    public @org.jspecify.annotations.NonNull J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setEasing(String easing)
-    {
+    public @org.jspecify.annotations.NonNull J setEasing(String easing) {
         this.easing = easing;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDividerColor(String dividerColor)
-    {
+    public @org.jspecify.annotations.NonNull J setDividerColor(String dividerColor) {
         this.dividerColor = dividerColor;
         return (J) this;
     }
@@ -181,8 +168,7 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J expand()
-    {
+    public J expand() {
         return (J) this;
     }
 
@@ -192,8 +178,7 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J collapse()
-    {
+    public J collapse() {
         return (J) this;
     }
 
@@ -203,8 +188,7 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J toggle()
-    {
+    public J toggle() {
         return (J) this;
     }
 
@@ -214,62 +198,46 @@ public class WaAccordionItem<J extends WaAccordionItem<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J focus()
-    {
+    public J focus() {
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(label))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (expanded != null && expanded)
-            {
+            if (expanded != null && expanded) {
                 addAttribute("expanded", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (labelSlot != null)
-            {
-                labelSlot.asAttributeBase()
-                         .addAttribute("slot", "label");
+            if (labelSlot != null) {
+                labelSlot.asAttributeBase().addAttribute("slot", "label");
                 add(labelSlot);
             }
-            if (iconSlot != null)
-            {
-                iconSlot.asAttributeBase()
-                        .addAttribute("slot", "icon");
+            if (iconSlot != null) {
+                iconSlot.asAttributeBase().addAttribute("slot", "icon");
                 add(iconSlot);
             }
-            if (!Strings.isNullOrEmpty(spacing))
-            {
+            if (!Strings.isNullOrEmpty(spacing)) {
                 addStyle("--spacing", spacing);
             }
-            if (!Strings.isNullOrEmpty(showDuration))
-            {
+            if (!Strings.isNullOrEmpty(showDuration)) {
                 addStyle("--show-duration", showDuration);
             }
-            if (!Strings.isNullOrEmpty(hideDuration))
-            {
+            if (!Strings.isNullOrEmpty(hideDuration)) {
                 addStyle("--hide-duration", hideDuration);
             }
-            if (!Strings.isNullOrEmpty(easing))
-            {
+            if (!Strings.isNullOrEmpty(easing)) {
                 addStyle("--easing", easing);
             }
-            if (!Strings.isNullOrEmpty(dividerColor))
-            {
+            if (!Strings.isNullOrEmpty(dividerColor)) {
                 addStyle("--wa-accordion-divider-color", dividerColor);
             }
         }
         super.init();
     }
 }
-

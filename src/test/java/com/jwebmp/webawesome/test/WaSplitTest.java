@@ -6,21 +6,15 @@ import com.jwebmp.webawesome.components.WaSplit;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-class WaSplitTest
-{
+class WaSplitTest {
 
     @Test
-    void rendersWaSplitWithDirectionGapAndAlignment()
-    {
+    void rendersWaSplitWithDirectionGapAndAlignment() {
         Page<?> p = new Page<>();
 
-        WaSplit<?> split = new WaSplit<>()
-                .row()
-                .setGap(PageSize.Small)
-                .alignVerticalCenter();
+        WaSplit<?> split = new WaSplit<>().row().setGap(PageSize.Small).alignVerticalCenter();
 
-        p.getBody()
-         .add(split);
+        p.getBody().add(split);
 
         String html = p.toString(true);
         System.out.println(html);
@@ -32,12 +26,10 @@ class WaSplitTest
     }
 
     @Test
-    void rendersWaSplitColumnDirection()
-    {
+    void rendersWaSplitColumnDirection() {
         Page<?> p = new Page<>();
         WaSplit split = new WaSplit<>().column();
-        p.getBody()
-         .add(split);
+        p.getBody().add(split);
         String html = p.toString(true);
         Assertions.assertTrue(html.contains("wa-split:column"), "Split should have column directional class");
     }

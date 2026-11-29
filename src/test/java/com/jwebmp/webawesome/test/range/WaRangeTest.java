@@ -6,14 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaRangeTest
-{
+public class WaRangeTest {
     @Test
-    public void testRenderBasicRangeHtml()
-    {
-        var s = new WaRange<>()
-                .setLabel("Basic Slider")
-                .toString(true);
+    public void testRenderBasicRangeHtml() {
+        var s = new WaRange<>().setLabel("Basic Slider").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("<wa-slider"));
@@ -22,8 +18,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithMinMaxStepHtml()
-    {
+    public void testRenderRangeWithMinMaxStepHtml() {
         var s = new WaRange<>()
                 .setLabel("Custom Range")
                 .setMin(0)
@@ -39,8 +34,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithTooltipHtml()
-    {
+    public void testRenderRangeWithTooltipHtml() {
         var s = new WaRange<>()
                 .setLabel("Tooltip on Bottom")
                 .setTooltipPosition(RangeTooltipPosition.Bottom)
@@ -54,8 +48,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithNewTooltipHtml()
-    {
+    public void testRenderRangeWithNewTooltipHtml() {
         var s = new WaRange<>()
                 .setLabel("Tooltip on Right")
                 .setWithTooltip(true)
@@ -73,8 +66,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithHintHtml()
-    {
+    public void testRenderRangeWithHintHtml() {
         var s = new WaRange<>()
                 .setLabel("Volume")
                 .setHint("Adjust the volume level")
@@ -90,8 +82,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithDisabledHtml()
-    {
+    public void testRenderRangeWithDisabledHtml() {
         var s = new WaRange<>()
                 .setLabel("Disabled Slider")
                 .setDisabled(true)
@@ -109,8 +100,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithCustomStylingHtml()
-    {
+    public void testRenderRangeWithCustomStylingHtml() {
         var s = new WaRange<>()
                 .setLabel("Custom Styling")
                 .setTrackColourActive("#4caf50")
@@ -137,8 +127,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithNewCustomStylingHtml()
-    {
+    public void testRenderRangeWithNewCustomStylingHtml() {
         var s = new WaRange<>()
                 .setLabel("New Custom Styling")
                 .setTrackSize("0.75em")
@@ -159,8 +148,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeWithTooltipFormatterHtml()
-    {
+    public void testRenderRangeWithTooltipFormatterHtml() {
         var s = new WaRange<>()
                 .setLabel("With Tooltip Formatter")
                 .setTooltipFormatter("$${value}")
@@ -175,8 +163,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderRangeSliderHtml()
-    {
+    public void testRenderRangeSliderHtml() {
         var s = new WaRange<>()
                 .setLabel("Price Range")
                 .setRange(true)
@@ -200,8 +187,7 @@ public class WaRangeTest
     }
 
     @Test
-    public void testRenderVerticalSliderHtml()
-    {
+    public void testRenderVerticalSliderHtml() {
         var s = new WaRange<>()
                 .setLabel("Brightness")
                 .setOrientation("vertical")

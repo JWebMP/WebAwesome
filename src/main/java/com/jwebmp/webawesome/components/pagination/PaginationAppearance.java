@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.pagination;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum PaginationAppearance
-{
+public enum PaginationAppearance {
     /**
      * Outlined buttons
      */
@@ -23,9 +22,7 @@ public enum PaginationAppearance
     Plain;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

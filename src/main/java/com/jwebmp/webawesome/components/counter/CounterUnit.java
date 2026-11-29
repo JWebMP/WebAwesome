@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components.counter;
 
-public enum CounterUnit
-{
+public enum CounterUnit {
     Years("years"),
     Months("months"),
     Days("days"),
@@ -11,14 +10,12 @@ public enum CounterUnit
 
     private final String token;
 
-    CounterUnit(String token)
-    {
+    CounterUnit(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 }

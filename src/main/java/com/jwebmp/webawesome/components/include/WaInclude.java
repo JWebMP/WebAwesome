@@ -13,8 +13,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaIncludeDirective", reference = "angular-awesome")
 @NgImportModule("WaIncludeDirective")
-public class WaInclude<J extends WaInclude<J>> extends DivSimple<J>
-{
+public class WaInclude<J extends WaInclude<J>> extends DivSimple<J> {
     /**
      * The URL to fetch content from. Required.
      */
@@ -38,22 +37,24 @@ public class WaInclude<J extends WaInclude<J>> extends DivSimple<J>
      * Creates a new WaInclude component.
      */
     @SuppressWarnings("unchecked")
-    public J setSrc(String src)
-    {
+    public J setSrc(String src) {
         this.src = src;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMode(CorsMode mode)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMode(CorsMode mode) {
         this.mode = mode;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAllowScripts(Boolean allowScripts)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAllowScripts(Boolean allowScripts) {
         this.allowScripts = allowScripts;
         return (J) this;
-    }    public WaInclude()
-    {
+    }
+
+    public WaInclude() {
         setTag("wa-include");
     }
 
@@ -62,27 +63,21 @@ public class WaInclude<J extends WaInclude<J>> extends DivSimple<J>
      *
      * @param src The URL to fetch content from
      */
-    public WaInclude(String src)
-    {
+    public WaInclude(String src) {
         this();
         this.src = src;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(src))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(src)) {
                 addAttribute("src", src);
             }
-            if (mode != null)
-            {
+            if (mode != null) {
                 addAttribute("mode", mode.toString());
             }
-            if (allowScripts != null && allowScripts)
-            {
+            if (allowScripts != null && allowScripts) {
                 addAttribute("allow-scripts", "");
             }
         }

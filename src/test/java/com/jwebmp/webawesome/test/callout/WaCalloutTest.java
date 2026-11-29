@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCalloutTest
-{
+public class WaCalloutTest {
     @Test
-    public void testRenderBasicCalloutHtml()
-    {
+    public void testRenderBasicCalloutHtml() {
         var s = new WaCallout<>()
                 .setText("This is a basic callout with default styling.")
                 .toString(true);
@@ -25,8 +23,7 @@ public class WaCalloutTest
     }
 
     @Test
-    public void testRenderCalloutWithVariantHtml()
-    {
+    public void testRenderCalloutWithVariantHtml() {
         var s = new WaCallout<>()
                 .setVariant(Variant.Success)
                 .setText("This callout indicates a successful operation.")
@@ -39,8 +36,7 @@ public class WaCalloutTest
     }
 
     @Test
-    public void testRenderCalloutWithAppearanceHtml()
-    {
+    public void testRenderCalloutWithAppearanceHtml() {
         var s = new WaCallout<>()
                 .setAppearance(Appearance.Filled)
                 .setText("This callout has a filled background.")
@@ -53,8 +49,7 @@ public class WaCalloutTest
     }
 
     @Test
-    public void testRenderCalloutWithSizeHtml()
-    {
+    public void testRenderCalloutWithSizeHtml() {
         var s = new WaCallout<>()
                 .setSize(Size.Large)
                 .setText("This is a large callout.")
@@ -67,8 +62,7 @@ public class WaCalloutTest
     }
 
     @Test
-    public void testRenderCalloutWithIconHtml()
-    {
+    public void testRenderCalloutWithIconHtml() {
         var icon = new WaIcon<>().setName("circle-check");
         var s = new WaCallout<>()
                 .setIcon(icon)
@@ -82,8 +76,7 @@ public class WaCalloutTest
     }
 
     @Test
-    public void testRenderCalloutWithAllAttributesHtml()
-    {
+    public void testRenderCalloutWithAllAttributesHtml() {
         var icon = new WaIcon<>().setName("lightbulb");
         var s = new WaCallout<>()
                 .setVariant(Variant.Brand)

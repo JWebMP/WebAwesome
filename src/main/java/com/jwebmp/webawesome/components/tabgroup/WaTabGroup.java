@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tabgroup;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.ComponentGroupTokenCapable;
@@ -17,8 +16,8 @@ import lombok.Getter;
  * through properties and CSS custom properties.
  */
 @Getter
-public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * Name of the currently active tab panel
      */
@@ -58,42 +57,48 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * Creates a new WaTabGroup with the tag "wa-tab-group"
      */
     @SuppressWarnings("unchecked")
-    public J setActive(String active)
-    {
+    public J setActive(String active) {
         this.active = active;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlacement(TabPlacement placement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlacement(TabPlacement placement) {
         this.placement = placement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setActivation(TabActivation activation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setActivation(TabActivation activation) {
         this.activation = activation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNoScrollControls(Boolean noScrollControls)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoScrollControls(Boolean noScrollControls) {
         this.noScrollControls = noScrollControls;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIndicatorColor(String indicatorColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackColor(String trackColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackColor(String trackColor) {
         this.trackColor = trackColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackWidth(String trackWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackWidth(String trackWidth) {
         this.trackWidth = trackWidth;
         return (J) this;
-    }    public WaTabGroup()
-    {
+    }
+
+    public WaTabGroup() {
         setTag("wa-tab-group");
     }
 
@@ -106,8 +111,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J addTab(String panelId, String tabText, boolean active)
-    {
+    public J addTab(String panelId, String tabText, boolean active) {
         WaTab<?> tab = new WaTab<>();
         tab.setPanel(panelId);
         tab.setText(tabText);
@@ -115,8 +119,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
         WaTabPanel<?> panel = new WaTabPanel<>();
         panel.setName(panelId);
 
-        if (active)
-        {
+        if (active) {
             this.active = panelId;
         }
 
@@ -134,10 +137,8 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J addTab(WaTab<?> tab, WaTabPanel<?> panel, boolean active)
-    {
-        if (active)
-        {
+    public J addTab(WaTab<?> tab, WaTabPanel<?> panel, boolean active) {
+        if (active) {
             this.active = panel.getName();
         }
 
@@ -146,12 +147,9 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
         return (J) this;
     }
 
-
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
+    protected void init() {
+        if (!isInitialized()) {
 
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabGroupComponent"));
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabPanelComponent"));
@@ -160,32 +158,25 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabPanelComponent", "angular-awesome"));
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabComponent", "angular-awesome"));
 
-            if (!Strings.isNullOrEmpty(active))
-            {
+            if (!Strings.isNullOrEmpty(active)) {
                 addAttribute("active", active);
             }
-            if (placement != null)
-            {
+            if (placement != null) {
                 addAttribute("placement", placement.toString());
             }
-            if (activation != null)
-            {
+            if (activation != null) {
                 addAttribute("activation", activation.toString());
             }
-            if (noScrollControls != null && noScrollControls)
-            {
+            if (noScrollControls != null && noScrollControls) {
                 addAttribute("no-scroll-controls", "");
             }
-            if (!Strings.isNullOrEmpty(indicatorColor))
-            {
+            if (!Strings.isNullOrEmpty(indicatorColor)) {
                 addStyle("--indicator-color", indicatorColor);
             }
-            if (!Strings.isNullOrEmpty(trackColor))
-            {
+            if (!Strings.isNullOrEmpty(trackColor)) {
                 addStyle("--track-color", trackColor);
             }
-            if (!Strings.isNullOrEmpty(trackWidth))
-            {
+            if (!Strings.isNullOrEmpty(trackWidth)) {
                 addStyle("--track-width", trackWidth);
             }
         }
@@ -199,8 +190,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindActive(String variableName)
-    {
+    public J bindActive(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }
@@ -212,8 +202,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPlacement(String variableName)
-    {
+    public J bindPlacement(String variableName) {
         addAttribute("[placement]", variableName);
         return (J) this;
     }
@@ -225,8 +214,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindActivation(String variableName)
-    {
+    public J bindActivation(String variableName) {
         addAttribute("[activation]", variableName);
         return (J) this;
     }
@@ -238,8 +226,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindNoScrollControls(String variableName)
-    {
+    public J bindNoScrollControls(String variableName) {
         addAttribute("[no-scroll-controls]", variableName);
         return (J) this;
     }
@@ -251,8 +238,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndicatorColor(String variableName)
-    {
+    public J bindIndicatorColor(String variableName) {
         addAttribute("[style.--indicator-color]", variableName);
         return (J) this;
     }
@@ -264,8 +250,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTrackColor(String variableName)
-    {
+    public J bindTrackColor(String variableName) {
         addAttribute("[style.--track-color]", variableName);
         return (J) this;
     }
@@ -277,8 +262,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTrackWidth(String variableName)
-    {
+    public J bindTrackWidth(String variableName) {
         addAttribute("[style.--track-width]", variableName);
         return (J) this;
     }

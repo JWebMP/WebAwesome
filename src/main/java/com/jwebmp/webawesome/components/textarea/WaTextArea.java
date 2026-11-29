@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.textarea;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -23,8 +22,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaTextareaComponent", reference = "angular-awesome")
 @NgImportModule("WaTextareaComponent")
-public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TypographyTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                FocusTokenCapable<J>,
+                TypographyTokenCapable<J>,
+                ComponentGroupTokenCapable<J> {
     /**
      * The current value of the textarea
      */
@@ -164,264 +167,259 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * Creates a new WaTextArea with the tag "wa-textarea"
      */
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlaceholder(String placeholder)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlaceholder(String placeholder) {
         this.placeholder = placeholder;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRows(Integer rows)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRows(Integer rows) {
         this.rows = rows;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setResize(TextAreaResize resize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setResize(TextAreaResize resize) {
         this.resize = resize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(TextAreaAppearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(TextAreaAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setReadonly(Boolean readonly)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMinlength(Integer minlength)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMinlength(Integer minlength) {
         this.minlength = minlength;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMaxlength(Integer maxlength)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMaxlength(Integer maxlength) {
         this.maxlength = maxlength;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutocapitalize(String autocapitalize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutocapitalize(String autocapitalize) {
         this.autocapitalize = autocapitalize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutocorrect(String autocorrect)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutocorrect(String autocorrect) {
         this.autocorrect = autocorrect;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutocomplete(String autocomplete)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutocomplete(String autocomplete) {
         this.autocomplete = autocomplete;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutofocus(Boolean autofocus)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutofocus(Boolean autofocus) {
         this.autofocus = autofocus;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEnterkeyhint(String enterkeyhint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEnterkeyhint(String enterkeyhint) {
         this.enterkeyhint = enterkeyhint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpellcheck(Boolean spellcheck)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpellcheck(Boolean spellcheck) {
         this.spellcheck = spellcheck;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInputmode(String inputmode)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInputmode(String inputmode) {
         this.inputmode = inputmode;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithCount(Boolean withCount)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithCount(Boolean withCount) {
         this.withCount = withCount;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderColor(String borderColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderWidth(String borderWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBoxShadow(String boxShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
-    }    public WaTextArea()
-    {
+    }
+
+    public WaTextArea() {
         setTag("wa-textarea");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(value))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (!Strings.isNullOrEmpty(placeholder))
-            {
+            if (!Strings.isNullOrEmpty(placeholder)) {
                 addAttribute("placeholder", placeholder);
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(hint))
-            {
+            if (!Strings.isNullOrEmpty(hint)) {
                 addAttribute("hint", hint);
             }
-            if (rows != null)
-            {
+            if (rows != null) {
                 addAttribute("rows", rows.toString());
             }
-            if (resize != null)
-            {
+            if (resize != null) {
                 addAttribute("resize", resize.toString());
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 String defaultName = getClass().getName().replace('.', '_');
-                if (!getName().equals(defaultName))
-                {
+                if (!getName().equals(defaultName)) {
                     addAttribute("name", getName());
                 }
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (minlength != null)
-            {
+            if (minlength != null) {
                 addAttribute("minlength", minlength.toString());
             }
-            if (maxlength != null)
-            {
+            if (maxlength != null) {
                 addAttribute("maxlength", maxlength.toString());
             }
-            if (!Strings.isNullOrEmpty(autocapitalize))
-            {
+            if (!Strings.isNullOrEmpty(autocapitalize)) {
                 addAttribute("autocapitalize", autocapitalize);
             }
-            if (!Strings.isNullOrEmpty(autocorrect))
-            {
+            if (!Strings.isNullOrEmpty(autocorrect)) {
                 addAttribute("autocorrect", autocorrect);
             }
-            if (!Strings.isNullOrEmpty(autocomplete))
-            {
+            if (!Strings.isNullOrEmpty(autocomplete)) {
                 addAttribute("autocomplete", autocomplete);
             }
-            if (autofocus != null && autofocus)
-            {
+            if (autofocus != null && autofocus) {
                 addAttribute("autofocus", "");
             }
-            if (!Strings.isNullOrEmpty(enterkeyhint))
-            {
+            if (!Strings.isNullOrEmpty(enterkeyhint)) {
                 addAttribute("enterkeyhint", enterkeyhint);
             }
-            if (spellcheck != null)
-            {
+            if (spellcheck != null) {
                 addAttribute("spellcheck", spellcheck.toString());
             }
-            if (!Strings.isNullOrEmpty(inputmode))
-            {
+            if (!Strings.isNullOrEmpty(inputmode)) {
                 addAttribute("inputmode", inputmode);
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
-            if (withCount != null && withCount)
-            {
+            if (withCount != null && withCount) {
                 addAttribute("with-count", "");
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(borderColor))
-            {
+            if (!Strings.isNullOrEmpty(borderColor)) {
                 addStyle("--border-color", borderColor);
             }
-            if (!Strings.isNullOrEmpty(borderWidth))
-            {
+            if (!Strings.isNullOrEmpty(borderWidth)) {
                 addStyle("--border-width", borderWidth);
             }
-            if (!Strings.isNullOrEmpty(boxShadow))
-            {
+            if (!Strings.isNullOrEmpty(boxShadow)) {
                 addStyle("--box-shadow", boxShadow);
             }
         }
@@ -435,8 +433,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindValue(String variableName)
-    {
+    public J bindValue(String variableName) {
         addAttribute("[value]", variableName);
         return (J) this;
     }
@@ -448,8 +445,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPlaceholder(String variableName)
-    {
+    public J bindPlaceholder(String variableName) {
         addAttribute("[placeholder]", variableName);
         return (J) this;
     }
@@ -461,8 +457,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindLabel(String variableName)
-    {
+    public J bindLabel(String variableName) {
         addAttribute("[label]", variableName);
         return (J) this;
     }
@@ -474,8 +469,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHint(String variableName)
-    {
+    public J bindHint(String variableName) {
         addAttribute("[hint]", variableName);
         return (J) this;
     }
@@ -487,8 +481,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindRows(String variableName)
-    {
+    public J bindRows(String variableName) {
         addAttribute("[rows]", variableName);
         return (J) this;
     }
@@ -500,8 +493,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindResize(String variableName)
-    {
+    public J bindResize(String variableName) {
         addAttribute("[resize]", variableName);
         return (J) this;
     }
@@ -513,8 +505,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSize(String variableName)
-    {
+    public J bindSize(String variableName) {
         addAttribute("[size]", variableName);
         return (J) this;
     }
@@ -526,8 +517,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindAppearance(String variableName)
-    {
+    public J bindAppearance(String variableName) {
         addAttribute("[appearance]", variableName);
         return (J) this;
     }
@@ -539,8 +529,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[disabled]", variableName);
         return (J) this;
     }
@@ -552,8 +541,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindReadonly(String variableName)
-    {
+    public J bindReadonly(String variableName) {
         addAttribute("[readonly]", variableName);
         return (J) this;
     }
@@ -565,8 +553,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindFormName(String variableName)
-    {
+    public J bindFormName(String variableName) {
         addAttribute("[name]", variableName);
         return (J) this;
     }
@@ -578,8 +565,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindRequired(String variableName)
-    {
+    public J bindRequired(String variableName) {
         addAttribute("[required]", variableName);
         return (J) this;
     }
@@ -591,8 +577,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onFocus(String handlerScript)
-    {
+    public J onFocus(String handlerScript) {
         addAttribute("(focusEvent)", handlerScript);
         return (J) this;
     }
@@ -604,8 +589,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onBlur(String handlerScript)
-    {
+    public J onBlur(String handlerScript) {
         addAttribute("(blurEvent)", handlerScript);
         return (J) this;
     }
@@ -617,8 +601,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onInput(String handlerScript)
-    {
+    public J onInput(String handlerScript) {
         addAttribute("(inputEvent)", handlerScript);
         return (J) this;
     }
@@ -630,8 +613,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onChange(String handlerScript)
-    {
+    public J onChange(String handlerScript) {
         addAttribute("(changeEvent)", handlerScript);
         return (J) this;
     }
@@ -643,21 +625,18 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onInvalid(String handlerScript)
-    {
+    public J onInvalid(String handlerScript) {
         addAttribute("(invalid)", handlerScript);
         return (J) this;
     }
 
     /** Returns an Angular expression reading the textarea's current top and left offsets. */
-    public String scrollPosition()
-    {
+    public String scrollPosition() {
         return WaTemplate.call(this, "scrollPosition");
     }
 
     /** Returns an Angular expression setting either or both offsets from a position object. */
-    public String scrollPosition(String positionExpression)
-    {
+    public String scrollPosition(String positionExpression) {
         return WaTemplate.call(this, "scrollPosition", positionExpression);
     }
 }

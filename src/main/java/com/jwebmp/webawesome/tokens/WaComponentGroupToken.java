@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome component group design tokens.
  * Shared tokens for form controls, panels, and tooltips.
  */
-public enum WaComponentGroupToken
-{
+public enum WaComponentGroupToken {
     // ── Form Control ──
     /** Default background color for form controls. */
     FormControlBackgroundColor("--wa-form-control-background-color"),
@@ -84,22 +83,19 @@ public enum WaComponentGroupToken
 
     private final String token;
 
-    WaComponentGroupToken(String token)
-    {
+    WaComponentGroupToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

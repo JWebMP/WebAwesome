@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome transition design tokens.
  * Controls animation duration and easing for state changes.
  */
-public enum WaTransitionToken
-{
+public enum WaTransitionToken {
     /** Fast transition duration. */
     Fast("--wa-transition-fast"),
     /** Normal transition duration. */
@@ -17,22 +16,19 @@ public enum WaTransitionToken
 
     private final String token;
 
-    WaTransitionToken(String token)
-    {
+    WaTransitionToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

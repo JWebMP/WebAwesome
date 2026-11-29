@@ -19,70 +19,66 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaComparisonDirective", reference = "angular-awesome")
 @NgImportModule("WaComparisonDirective")
-public class WaImageCompare<J extends WaImageCompare<J>> extends DivSimple<J>
-{
+public class WaImageCompare<J extends WaImageCompare<J>> extends DivSimple<J> {
     private String position;
     private Boolean disabled;
 
     private IComponentHierarchyBase<?, ?> before;
     private IComponentHierarchyBase<?, ?> after;
     private IComponentHierarchyBase<?, ?> handle;
+
     @SuppressWarnings("unchecked")
-    public J setPosition(String position)
-    {
+    public J setPosition(String position) {
         this.position = position;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBefore(IComponentHierarchyBase<?, ?> before)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBefore(IComponentHierarchyBase<?, ?> before) {
         this.before = before;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAfter(IComponentHierarchyBase<?, ?> after)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAfter(IComponentHierarchyBase<?, ?> after) {
         this.after = after;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHandle(IComponentHierarchyBase<?, ?> handle)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHandle(IComponentHierarchyBase<?, ?> handle) {
         this.handle = handle;
         return (J) this;
     }
-    public WaImageCompare()
-    {
+
+    public WaImageCompare() {
         setTag("wa-comparison");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (position != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (position != null) {
                 addAttribute("position", position);
             }
-            if (Boolean.TRUE.equals(disabled))
-            {
+            if (Boolean.TRUE.equals(disabled)) {
                 addAttribute("disabled", "");
             }
-            if (before != null)
-            {
+            if (before != null) {
                 before.asAttributeBase().addAttribute("slot", "before");
                 add(before);
             }
-            if (after != null)
-            {
+            if (after != null) {
                 after.asAttributeBase().addAttribute("slot", "after");
                 add(after);
             }
-            if (handle != null)
-            {
+            if (handle != null) {
                 handle.asAttributeBase().addAttribute("slot", "handle");
                 add(handle);
             }
@@ -92,15 +88,13 @@ public class WaImageCompare<J extends WaImageCompare<J>> extends DivSimple<J>
 
     // Binding helpers
     @SuppressWarnings("unchecked")
-    public J bindPosition(String variable)
-    {
+    public J bindPosition(String variable) {
         addAttribute("[position]", variable);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variable)
-    {
+    public J bindDisabled(String variable) {
         addAttribute("[disabled]", variable);
         return (J) this;
     }

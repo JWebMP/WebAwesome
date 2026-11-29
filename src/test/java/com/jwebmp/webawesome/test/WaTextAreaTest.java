@@ -29,8 +29,10 @@ class WaTextAreaTest {
         Assertions.assertTrue(html.contains("label=\"Message\""), "Label expected");
         Assertions.assertTrue(html.contains("rows=\"5\""), "Rows should render as number converted to string");
         Assertions.assertTrue(html.toLowerCase().contains("appearance=\"filled\""), "Appearance filled expected");
-        Assertions.assertTrue(html.contains(" disabled=\"\"") || html.contains(" disabled "), "Disabled boolean should render");
+        Assertions.assertTrue(
+                html.contains(" disabled=\"\"") || html.contains(" disabled "), "Disabled boolean should render");
         Assertions.assertFalse(html.contains(" readonly=\"\""), "Readonly false should not render");
-        Assertions.assertTrue(html.contains(" required=\"\"") || html.contains(" required "), "Required boolean should render");
+        Assertions.assertTrue(
+                html.contains(" required=\"\"") || html.contains(" required "), "Required boolean should render");
     }
 }

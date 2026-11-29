@@ -10,11 +10,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaSelectTest
-{
+public class WaSelectTest {
     @Test
-    public void testRenderBasicSelectHtml()
-    {
+    public void testRenderBasicSelectHtml() {
         var s = new WaSelect<>()
                 .setLabel("Choose an option")
                 .add(new WaSelectOption<>().setValue("option1").setText("Option 1"))
@@ -30,8 +28,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderSelectWithAppearanceHtml()
-    {
+    public void testRenderSelectWithAppearanceHtml() {
         // Outlined appearance (default)
         var s1 = new WaSelect<>()
                 .setLabel("Outlined Select")
@@ -64,8 +61,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderSelectWithSizeHtml()
-    {
+    public void testRenderSelectWithSizeHtml() {
         // Small size
         var s1 = new WaSelect<>()
                 .setLabel("Small Select")
@@ -98,8 +94,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderSelectWithPlaceholderAndHintHtml()
-    {
+    public void testRenderSelectWithPlaceholderAndHintHtml() {
         var s = new WaSelect<>()
                 .setLabel("Choose an option")
                 .setPlaceholder("Select an option")
@@ -114,8 +109,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderClearableSelectHtml()
-    {
+    public void testRenderClearableSelectHtml() {
         var s = new WaSelect<>()
                 .setLabel("Clearable Select")
                 .setClearable(true)
@@ -128,8 +122,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderMultipleSelectHtml()
-    {
+    public void testRenderMultipleSelectHtml() {
         var s = new WaSelect<>()
                 .setLabel("Multiple Select")
                 .setMultiple(true)
@@ -156,8 +149,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderSelectWithPlacementHtml()
-    {
+    public void testRenderSelectWithPlacementHtml() {
         // Top placement
         var s1 = new WaSelect<>()
                 .setLabel("Dropdown on Top")
@@ -182,8 +174,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderDisabledSelectHtml()
-    {
+    public void testRenderDisabledSelectHtml() {
         // Disabled select
         var s1 = new WaSelect<>()
                 .setLabel("Disabled Select")
@@ -199,7 +190,10 @@ public class WaSelectTest
         var s2 = new WaSelect<>()
                 .setLabel("Select with Disabled Options")
                 .add(new WaSelectOption<>().setValue("option1").setText("Option 1"))
-                .add(new WaSelectOption<>().setValue("option2").setText("Option 2").setDisabled(true))
+                .add(new WaSelectOption<>()
+                        .setValue("option2")
+                        .setText("Option 2")
+                        .setDisabled(true))
                 .add(new WaSelectOption<>().setValue("option3").setText("Option 3"))
                 .toString(true);
         System.out.println(s2);
@@ -209,8 +203,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderRequiredSelectHtml()
-    {
+    public void testRenderRequiredSelectHtml() {
         var s = new WaSelect<>()
                 .setLabel("Required Select")
                 .setRequired(true)
@@ -223,8 +216,7 @@ public class WaSelectTest
     }
 
     @Test
-    public void testRenderSelectWithCustomStylingHtml()
-    {
+    public void testRenderSelectWithCustomStylingHtml() {
         var s = new WaSelect<>()
                 .setLabel("Custom Styled Select")
                 .setBackgroundColor("#f8f9fa")
@@ -262,13 +254,12 @@ public class WaSelectTest
         assertTrue(s2.contains("--background-color-current:#cfe2ff"));
         assertTrue(s2.contains("--text-color-current:#0d6efd"));
     }
-    
+
     @Test
-    public void testRenderSelectWithStartAndEndSlotsHtml()
-    {
+    public void testRenderSelectWithStartAndEndSlotsHtml() {
         var startIcon = new WaIcon<>().setName("search");
         var endIcon = new WaIcon<>().setName("chevron-down");
-        
+
         var s = new WaSelect<>()
                 .setLabel("Select with Icons")
                 .setStart(startIcon)
@@ -276,14 +267,13 @@ public class WaSelectTest
                 .add(new WaSelectOption<>().setValue("option1").setText("Option 1"))
                 .toString(true);
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-icon name=\"search\" slot=\"start\"></wa-icon>"));
         assertTrue(s.contains("<wa-icon name=\"chevron-down\" slot=\"end\"></wa-icon>"));
     }
-    
+
     @Test
-    public void testRenderSelectWithEventHandlersHtml()
-    {
+    public void testRenderSelectWithEventHandlersHtml() {
         var s = new WaSelect<>()
                 .setLabel("Select with Event Handlers")
                 .setInputEvent("onInput($event)")
@@ -299,7 +289,7 @@ public class WaSelectTest
                 .add(new WaSelectOption<>().setValue("option1").setText("Option 1"))
                 .toString(true);
         System.out.println(s);
-        
+
         assertTrue(s.contains("input=\"onInput($event)\""));
         assertTrue(s.contains("change=\"onChange($event)\""));
         assertTrue(s.contains("focus=\"onFocus()\""));
@@ -311,26 +301,24 @@ public class WaSelectTest
         assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
         assertTrue(s.contains("wa-invalid=\"onInvalid($event)\""));
     }
-    
+
     @Test
-    public void testRenderSelectWithNgModelBindingHtml()
-    {
+    public void testRenderSelectWithNgModelBindingHtml() {
         var s = new WaSelect<>()
                 .setLabel("Select with NgModel Binding")
                 .bind("selectedValue")
                 .add(new WaSelectOption<>().setValue("option1").setText("Option 1"))
                 .toString(true);
         System.out.println(s);
-        
+
         assertTrue(s.contains("[(ngModel)]=\"selectedValue\""));
     }
-    
+
     @Test
-    public void testRenderSelectOptionWithStartAndEndSlotsHtml()
-    {
+    public void testRenderSelectOptionWithStartAndEndSlotsHtml() {
         var startIcon = new WaIcon<>().setName("check");
         var endIcon = new WaIcon<>().setName("info-circle");
-        
+
         var s = new WaSelectOption<>()
                 .setValue("option1")
                 .setText("Option with Icons")
@@ -338,7 +326,7 @@ public class WaSelectTest
                 .setEnd(endIcon)
                 .toString(true);
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-icon name=\"check\" slot=\"start\"></wa-icon>"));
         assertTrue(s.contains("<wa-icon name=\"info-circle\" slot=\"end\"></wa-icon>"));
     }

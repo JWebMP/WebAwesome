@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.tabgroup;
 /**
  * Defines the possible placement options for tabs in a WaTabGroup component.
  */
-public enum TabPlacement
-{
+public enum TabPlacement {
     /**
      * Display tabs on top of the content (default)
      */
@@ -26,8 +25,7 @@ public enum TabPlacement
     Bottom;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

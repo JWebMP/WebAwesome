@@ -20,12 +20,8 @@ class WaSelectTest {
                 .setRequired(true)
                 .setValue("option2");
 
-        select.add(new WaSelectOption<>()
-                .setValue("option1")
-                .setText("Option 1"));
-        select.add(new WaSelectOption<>()
-                .setValue("option2")
-                .setText("Option 2"));
+        select.add(new WaSelectOption<>().setValue("option1").setText("Option 1"));
+        select.add(new WaSelectOption<>().setValue("option2").setText("Option 2"));
 
         p.getBody().add(select);
         String html = p.toString(true);
@@ -35,10 +31,15 @@ class WaSelectTest {
         Assertions.assertTrue(html.contains("placeholder=\"Choose...\""), "Placeholder expected");
         Assertions.assertTrue(html.contains("label=\"Pick one\""), "Label expected");
         // Boolean attributes may render as bare attributes or with empty value
-        Assertions.assertTrue(html.contains(" clearable=\"\"") || html.contains(" clearable "), "clearable boolean should render");
-        Assertions.assertTrue(html.contains(" multiple=\"\"") || html.contains(" multiple "), "multiple boolean should render");
-        Assertions.assertTrue(html.contains(" required=\"\"") || html.contains(" required "), "required boolean should render");
+        Assertions.assertTrue(
+                html.contains(" clearable=\"\"") || html.contains(" clearable "), "clearable boolean should render");
+        Assertions.assertTrue(
+                html.contains(" multiple=\"\"") || html.contains(" multiple "), "multiple boolean should render");
+        Assertions.assertTrue(
+                html.contains(" required=\"\"") || html.contains(" required "), "required boolean should render");
         Assertions.assertTrue(html.contains(" value=\"option2\""), "Selected value should be set");
-        Assertions.assertTrue(html.contains("<wa-option") && html.contains("value=\"option1\"") && html.contains("value=\"option2\""), "Options should render with values");
+        Assertions.assertTrue(
+                html.contains("<wa-option") && html.contains("value=\"option1\"") && html.contains("value=\"option2\""),
+                "Options should render with values");
     }
 }

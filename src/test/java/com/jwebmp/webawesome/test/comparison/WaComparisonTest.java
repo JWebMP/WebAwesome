@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaComparisonTest
-{
+public class WaComparisonTest {
     @Test
-    public void testBasicRender()
-    {
+    public void testBasicRender() {
         var image1 = new Image<>("/assets/image-before.jpg");
         var image2 = new Image<>("/assets/image-after.jpg");
 
@@ -31,8 +29,7 @@ public class WaComparisonTest
     }
 
     @Test
-    public void testWithPosition()
-    {
+    public void testWithPosition() {
         var image1 = new Image<>("/assets/image-before.jpg");
         var image2 = new Image<>("/assets/image-after.jpg");
 
@@ -48,8 +45,7 @@ public class WaComparisonTest
     }
 
     @Test
-    public void testWithCustomHandle()
-    {
+    public void testWithCustomHandle() {
         var image1 = new Image<>("/assets/image-before.jpg");
         var image2 = new Image<>("/assets/image-after.jpg");
         var icon = new WaIcon<>();
@@ -69,8 +65,7 @@ public class WaComparisonTest
     }
 
     @Test
-    public void testWithCustomStyles()
-    {
+    public void testWithCustomStyles() {
         var image1 = new Image<>("/assets/image-before.jpg");
         var image2 = new Image<>("/assets/image-after.jpg");
 

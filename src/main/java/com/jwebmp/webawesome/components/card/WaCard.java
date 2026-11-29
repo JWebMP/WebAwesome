@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.card;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -68,8 +67,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaCardDirective", reference = "angular-awesome")
 @NgImportModule("WaCardDirective")
-public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements VariantCapable<J>, BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaCard<J extends WaCard<J>> extends DivSimple<J>
+        implements VariantCapable<J>,
+                BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                TypographyTokenCapable<J> {
     /**
      * The appearance of the card (accent, filled, outlined, plain)
      */
@@ -149,82 +152,96 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * Creates a new WaCard component
      */
     @SuppressWarnings("unchecked")
-    public J setAppearance(Appearance appearance)
-    {
+    public J setAppearance(Appearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHeader(Boolean withHeader)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHeader(Boolean withHeader) {
         this.withHeader = withHeader;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithImage(Boolean withImage)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithImage(Boolean withImage) {
         this.withImage = withImage;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithFooter(Boolean withFooter)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithFooter(Boolean withFooter) {
         this.withFooter = withFooter;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithMedia(Boolean withMedia)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithMedia(Boolean withMedia) {
         this.withMedia = withMedia;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(CardOrientation orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(CardOrientation orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderRadius(String borderRadius)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderColor(String borderColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInnerBorderColor(String innerBorderColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInnerBorderColor(String innerBorderColor) {
         this.innerBorderColor = innerBorderColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderWidth(String borderWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpacing(String spacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
-    }    public WaCard()
-    {
+    }
+
+    public WaCard() {
         setTag("wa-card");
     }
 
@@ -235,8 +252,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withWidth(String width)
-    {
+    public J withWidth(String width) {
         addStyle("width", width);
         return (J) this;
     }
@@ -248,8 +264,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withImage(Image<?> image)
-    {
+    public J withImage(Image<?> image) {
         image.addAttribute("slot", "image");
         setWithImage(true);
         add(image);
@@ -262,8 +277,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @param header The header text
      * @return This object
      */
-    public J withHeader(String header)
-    {
+    public J withHeader(String header) {
         DivSimple<?> headerDiv = new DivSimple<>();
         headerDiv.setText(header);
         setWithHeader(true);
@@ -277,8 +291,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withText(String text)
-    {
+    public J withText(String text) {
         add(new Paragraph<>(text).setTextOnly(true));
         return (J) this;
     }
@@ -290,8 +303,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withBody(IComponentHierarchyBase<?, ?> body)
-    {
+    public J withBody(IComponentHierarchyBase<?, ?> body) {
         add(body);
         return (J) this;
     }
@@ -303,8 +315,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withSubText(String text)
-    {
+    public J withSubText(String text) {
         add(new SmallText<>(text));
         return (J) this;
     }
@@ -316,8 +327,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withHeader(DivSimple<?> header)
-    {
+    public J withHeader(DivSimple<?> header) {
         header.addAttribute("slot", "header");
         setWithHeader(true);
         add(header);
@@ -331,8 +341,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J withFooter(DivSimple<?> footer)
-    {
+    public J withFooter(DivSimple<?> footer) {
         footer.addAttribute("slot", "footer");
         setWithFooter(true);
         add(footer);
@@ -340,79 +349,60 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J> implements Variant
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (appearance != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (withHeader != null && withHeader)
-            {
+            if (withHeader != null && withHeader) {
                 addAttribute("with-header", "");
             }
-            if (withImage != null && withImage)
-            {
+            if (withImage != null && withImage) {
                 addAttribute("with-image", "");
             }
-            if (withFooter != null && withFooter)
-            {
+            if (withFooter != null && withFooter) {
                 addAttribute("with-footer", "");
             }
-            if (withMedia != null && withMedia)
-            {
+            if (withMedia != null && withMedia) {
                 addAttribute("with-media", "");
             }
-            if (orientation != null)
-            {
+            if (orientation != null) {
                 addAttribute("orientation", orientation.toString());
             }
-            if (color != null)
-            {
+            if (color != null) {
                 addStyle("color", color);
             }
-            if (backgroundColor != null)
-            {
+            if (backgroundColor != null) {
                 addStyle("background-color", backgroundColor);
             }
-            if (fontSize != null)
-            {
+            if (fontSize != null) {
                 addStyle("font-size", fontSize);
             }
-            if (borderRadius != null)
-            {
+            if (borderRadius != null) {
                 addStyle("--border-radius", borderRadius);
             }
-            if (borderColor != null)
-            {
+            if (borderColor != null) {
                 addStyle("--border-color", borderColor);
             }
-            if (innerBorderColor != null)
-            {
+            if (innerBorderColor != null) {
                 addStyle("--inner-border-color", innerBorderColor);
             }
-            if (borderWidth != null)
-            {
+            if (borderWidth != null) {
                 addStyle("--border-width", borderWidth);
             }
-            if (spacing != null)
-            {
+            if (spacing != null) {
                 addStyle("--spacing", spacing);
             }
         }
         super.init();
     }
-		
-		@Override
-		public @org.jspecify.annotations.NonNull J setDanger()
-		{
-				
-				return VariantCapable.super.setDanger();
-		}
+
+    @Override
+    public @org.jspecify.annotations.NonNull J setDanger() {
+
+        return VariantCapable.super.setDanger();
+    }
 }

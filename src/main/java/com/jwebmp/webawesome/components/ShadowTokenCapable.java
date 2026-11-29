@@ -8,27 +8,22 @@ import com.jwebmp.webawesome.tokens.WaShadowToken;
  * Controls elevation via box-shadow CSS custom properties.
  */
 @SuppressWarnings("unchecked")
-public interface ShadowTokenCapable<J extends IComponentHierarchyBase<?, J> & ShadowTokenCapable<J>>
-{
-    default J setShadow(WaShadowToken token)
-    {
+public interface ShadowTokenCapable<J extends IComponentHierarchyBase<?, J> & ShadowTokenCapable<J>> {
+    default J setShadow(WaShadowToken token) {
         J me = (J) this;
         me.addStyle("box-shadow", token.var());
         return me;
     }
 
-    default J setShadowSmall()
-    {
+    default J setShadowSmall() {
         return setShadow(WaShadowToken.ShadowS);
     }
 
-    default J setShadowMedium()
-    {
+    default J setShadowMedium() {
         return setShadow(WaShadowToken.ShadowM);
     }
 
-    default J setShadowLarge()
-    {
+    default J setShadowLarge() {
         return setShadow(WaShadowToken.ShadowL);
     }
 }

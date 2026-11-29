@@ -3,15 +3,12 @@ package com.jwebmp.webawesome.components.card;
 /**
  * Orientation options for WaCard layout.
  */
-public enum CardOrientation
-{
+public enum CardOrientation {
     Horizontal,
     Vertical;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

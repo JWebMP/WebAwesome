@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.popover;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ColourCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
@@ -45,10 +44,14 @@ import java.io.Serial;
 @Getter
 @NgImportReference(value = "WaPopoverDirective", reference = "angular-awesome")
 @NgImportModule("WaPopoverDirective")
-
-
-public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements INgComponent<J>, BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J>, ColourCapable<J>, TypographyTokenCapable<J>
-{
+public class WaPopover<J extends WaPopover<J>> extends DivSimple<J>
+        implements INgComponent<J>,
+                BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                TransitionTokenCapable<J>,
+                ColourCapable<J>,
+                TypographyTokenCapable<J> {
     @Serial
     private static final long serialVersionUID = 1L;
 
@@ -86,8 +89,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
     /**
      * Default constructor
      */
-    public WaPopover()
-    {
+    public WaPopover() {
         setTag("wa-popover");
     }
 
@@ -96,8 +98,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      *
      * @param anchor The element to anchor the popover to
      */
-    public WaPopover(IComponentHierarchyBase<?, ?> anchor)
-    {
+    public WaPopover(IComponentHierarchyBase<?, ?> anchor) {
         this();
         setForElement((ComponentHierarchyBase) anchor);
     }
@@ -109,8 +110,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setForElement(String forElement)
-    {
+    public J setForElement(String forElement) {
         this.forElement = forElement;
         return WaTemplate.attribute(this, "for", Strings.emptyToNull(forElement));
     }
@@ -122,16 +122,12 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setForElement(ComponentHierarchyBase anchor)
-    {
-        if (anchor != null)
-        {
+    public J setForElement(ComponentHierarchyBase anchor) {
+        if (anchor != null) {
             setForElement(anchor.asBase().getID());
             anchor.setRenderIDAttribute(true);
             setRenderIDAttribute(true);
-        }
-        else
-        {
+        } else {
             setForElement((String) null);
         }
         return (J) this;
@@ -144,8 +140,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    public J setOpen(Boolean open) {
         this.open = open;
         return Boolean.TRUE.equals(open) ? addAttribute("open", "") : removeAttribute("open");
     }
@@ -157,8 +152,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setPlacement(WaPopoverPlacements placement)
-    {
+    public J setPlacement(WaPopoverPlacements placement) {
         this.placement = placement;
         return (J) this;
     }
@@ -170,8 +164,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setDistance(Integer distance)
-    {
+    public J setDistance(Integer distance) {
         this.distance = distance;
         return (J) this;
     }
@@ -183,8 +176,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setSkidding(Integer skidding)
-    {
+    public J setSkidding(Integer skidding) {
         this.skidding = skidding;
         return (J) this;
     }
@@ -196,40 +188,32 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J setWithoutArrow(Boolean withoutArrow)
-    {
+    public J setWithoutArrow(Boolean withoutArrow) {
         this.withoutArrow = withoutArrow;
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (placement != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (placement != null) {
                 addAttribute("placement", placement.toString());
             }
 
-            if (distance != null)
-            {
+            if (distance != null) {
                 addAttribute("distance", distance + "");
             }
 
-            if (skidding != null)
-            {
+            if (skidding != null) {
                 addAttribute("skidding", skidding + "");
             }
 
-            if (withoutArrow != null && withoutArrow)
-            {
+            if (withoutArrow != null && withoutArrow) {
                 addAttribute("without-arrow", "");
             }
         }
         super.init();
     }
-
 
     /**
      * Shows the popover
@@ -237,8 +221,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J show()
-    {
+    public J show() {
         return setOpen(true);
     }
 
@@ -248,8 +231,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J hide()
-    {
+    public J hide() {
         return setOpen(false);
     }
 
@@ -260,8 +242,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J onShow(String handlerScript)
-    {
+    public J onShow(String handlerScript) {
         addAttribute("(wa-show)", handlerScript);
         return (J) this;
     }
@@ -273,8 +254,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J onAfterShow(String handlerScript)
-    {
+    public J onAfterShow(String handlerScript) {
         addAttribute("(wa-after-show)", handlerScript);
         return (J) this;
     }
@@ -286,8 +266,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J onHide(String handlerScript)
-    {
+    public J onHide(String handlerScript) {
         addAttribute("(wa-hide)", handlerScript);
         return (J) this;
     }
@@ -299,8 +278,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @return This object
      */
     @SuppressWarnings("unchecked")
-    public J onAfterHide(String handlerScript)
-    {
+    public J onAfterHide(String handlerScript) {
         addAttribute("(wa-after-hide)", handlerScript);
         return (J) this;
     }
@@ -309,8 +287,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --border-color CSS custom property using a variant token.
      */
     @SuppressWarnings("unchecked")
-    public J setPopoverBorderColor(Variant variant)
-    {
+    public J setPopoverBorderColor(Variant variant) {
         addStyle("--border-color", "var(--wa-color-" + variant.name().toLowerCase() + "-normal)");
         return (J) this;
     }
@@ -319,8 +296,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --border-color CSS custom property.
      */
     @SuppressWarnings("unchecked")
-    public J setPopoverBorderColor(String color)
-    {
+    public J setPopoverBorderColor(String color) {
         addStyle("--border-color", color);
         return (J) this;
     }
@@ -329,8 +305,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --border-width CSS custom property using a border token.
      */
     @SuppressWarnings("unchecked")
-    public J setPopoverBorderWidth(WaBorderToken token)
-    {
+    public J setPopoverBorderWidth(WaBorderToken token) {
         addStyle("--border-width", token.var());
         return (J) this;
     }
@@ -339,8 +314,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --border-radius CSS custom property using a border token.
      */
     @SuppressWarnings("unchecked")
-    public J setPopoverBorderRadius(WaBorderToken token)
-    {
+    public J setPopoverBorderRadius(WaBorderToken token) {
         addStyle("--border-radius", token.var());
         return (J) this;
     }
@@ -349,8 +323,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --arrow-color CSS custom property using a variant token.
      */
     @SuppressWarnings("unchecked")
-    public J setArrowColor(Variant variant)
-    {
+    public J setArrowColor(Variant variant) {
         addStyle("--arrow-color", "var(--wa-color-" + variant.name().toLowerCase() + "-normal)");
         return (J) this;
     }
@@ -359,8 +332,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * Sets the popover's --arrow-color CSS custom property.
      */
     @SuppressWarnings("unchecked")
-    public J setArrowColor(String color)
-    {
+    public J setArrowColor(String color) {
         addStyle("--arrow-color", color);
         return (J) this;
     }
@@ -371,8 +343,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param size The size value (e.g., "8px" or "0")
      * @return This object
      */
-    public @org.jspecify.annotations.NonNull J setArrowSize(String size)
-    {
+    public @org.jspecify.annotations.NonNull J setArrowSize(String size) {
         addStyle("--arrow-size", size);
         return (J) this;
     }
@@ -383,8 +354,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param width The width value (e.g., "160px")
      * @return This object
      */
-    public @org.jspecify.annotations.NonNull J setMaxWidth(String width)
-    {
+    public @org.jspecify.annotations.NonNull J setMaxWidth(String width) {
         addStyle("--max-width", width);
         return (J) this;
     }
@@ -395,8 +365,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param duration The duration value (e.g., "200ms")
      * @return This object
      */
-    public @org.jspecify.annotations.NonNull J setShowDuration(String duration)
-    {
+    public @org.jspecify.annotations.NonNull J setShowDuration(String duration) {
         addStyle("--show-duration", duration);
         return (J) this;
     }
@@ -407,8 +376,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param duration The duration value (e.g., "200ms")
      * @return This object
      */
-    public @org.jspecify.annotations.NonNull J setHideDuration(String duration)
-    {
+    public @org.jspecify.annotations.NonNull J setHideDuration(String duration) {
         addStyle("--hide-duration", duration);
         return (J) this;
     }
@@ -420,12 +388,9 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param component The component to add the close attribute to
      * @return The component with the close attribute added
      */
-    public static IComponentHierarchyBase<?, ?> addCloseAttribute(IComponentHierarchyBase<?, ?> component)
-    {
-        if (component != null)
-        {
-            component.asAttributeBase()
-                     .addAttribute("data-popover", "close");
+    public static IComponentHierarchyBase<?, ?> addCloseAttribute(IComponentHierarchyBase<?, ?> component) {
+        if (component != null) {
+            component.asAttributeBase().addAttribute("data-popover", "close");
         }
         return component;
     }
@@ -437,37 +402,30 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J> implements I
      * @param component The component to add the autofocus attribute to
      * @return The component with the autofocus attribute added
      */
-    public static IComponentHierarchyBase<?, ?> addAutofocusAttribute(IComponentHierarchyBase<?, ?> component)
-    {
-        if (component != null)
-        {
-            component.asAttributeBase()
-                     .addAttribute("autofocus", "");
+    public static IComponentHierarchyBase<?, ?> addAutofocusAttribute(IComponentHierarchyBase<?, ?> component) {
+        if (component != null) {
+            component.asAttributeBase().addAttribute("autofocus", "");
         }
         return component;
     }
 
     /** Binds an Element, virtual anchor, trigger ID, or null to the Angular anchor input. */
-    public J bindAnchor(String expression)
-    {
+    public J bindAnchor(String expression) {
         return WaTemplate.binding(this, "anchor", expression);
     }
 
     /** Returns an Angular expression that opens the live popover. */
-    public String showExpression()
-    {
+    public String showExpression() {
         return WaTemplate.call(this, "show");
     }
 
     /** Returns an Angular expression that closes the live popover. */
-    public String hideExpression()
-    {
+    public String hideExpression() {
         return WaTemplate.call(this, "hide");
     }
 
     /** Returns an Angular event expression that repositions the live popover. */
-    public String repositionExpression()
-    {
+    public String repositionExpression() {
         var popover = WaTemplate.reference(this);
         return popover + ".reposition ? " + popover + ".reposition() : " + popover + ".popup?.reposition()";
     }

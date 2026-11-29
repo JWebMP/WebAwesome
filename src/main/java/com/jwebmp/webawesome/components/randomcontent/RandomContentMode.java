@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.randomcontent;
  * <p>
  * The on-wire attribute value is preserved via {@link #toString()}.
  */
-public enum RandomContentMode
-{
+public enum RandomContentMode {
     /**
      * Selects children purely at random, allowing the same child (or set) to repeat across selections.
      */
@@ -25,8 +24,7 @@ public enum RandomContentMode
 
     private final String value;
 
-    RandomContentMode(String value)
-    {
+    RandomContentMode(String value) {
         this.value = value;
     }
 
@@ -34,8 +32,7 @@ public enum RandomContentMode
      * @return The on-wire attribute value.
      */
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }

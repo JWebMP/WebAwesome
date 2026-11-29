@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCheckboxGroupTest
-{
+public class WaCheckboxGroupTest {
     @Test
-    public void testRenderBasicCheckboxGroupHtml()
-    {
+    public void testRenderBasicCheckboxGroupHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Choose your toppings")
                 .add(new WaCheckbox<>().setValue("cheese"))
@@ -30,8 +28,7 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testRenderCheckboxGroupWithAttributesHtml()
-    {
+    public void testRenderCheckboxGroupWithAttributesHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Select options")
                 .setHint("Choose one or more")
@@ -51,8 +48,7 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testRenderCheckboxGroupWithStringOrientationHtml()
-    {
+    public void testRenderCheckboxGroupWithStringOrientationHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Select options")
                 .setOrientation("vertical")
@@ -65,8 +61,7 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testRenderCheckboxGroupBooleanFlagsPresentWhenTrueHtml()
-    {
+    public void testRenderCheckboxGroupBooleanFlagsPresentWhenTrueHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Select options")
                 .setRequired(true)
@@ -83,8 +78,7 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testRenderCheckboxGroupBooleanFlagsAbsentWhenFalseHtml()
-    {
+    public void testRenderCheckboxGroupBooleanFlagsAbsentWhenFalseHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Select options")
                 .setRequired(false)
@@ -101,8 +95,7 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testRenderCheckboxGroupWithGapStyleHtml()
-    {
+    public void testRenderCheckboxGroupWithGapStyleHtml() {
         var group = new WaCheckboxGroup<>()
                 .setLabel("Select options")
                 .setStyleGap("1.25em")
@@ -115,12 +108,9 @@ public class WaCheckboxGroupTest
     }
 
     @Test
-    public void testCheckboxGroupHasNoValueAttributeHtml()
-    {
+    public void testCheckboxGroupHasNoValueAttributeHtml() {
         // The group is a container only - it must not own a value attribute.
-        var group = new WaCheckboxGroup<>()
-                .setLabel("Select options")
-                .add(new WaCheckbox<>().setValue("a"));
+        var group = new WaCheckboxGroup<>().setLabel("Select options").add(new WaCheckbox<>().setValue("a"));
 
         var html = group.toString(true);
         System.out.println(html);
@@ -130,4 +120,3 @@ public class WaCheckboxGroupTest
         assertFalse(openingTag.contains("value="));
     }
 }
-

@@ -33,8 +33,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaAccordionDirective", reference = "angular-awesome")
 @NgImportModule("WaAccordionDirective")
 public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
-        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TransitionTokenCapable<J>
-{
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * How items open and close.
      */
@@ -83,21 +82,18 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
     /**
      * Creates a new WaAccordion component.
      */
-    public WaAccordion()
-    {
+    public WaAccordion() {
         setTag("wa-accordion");
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMode(AccordionMode mode)
-    {
+    public @org.jspecify.annotations.NonNull J setMode(AccordionMode mode) {
         this.mode = mode;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setIconPlacement(AccordionIconPlacement iconPlacement)
-    {
+    public @org.jspecify.annotations.NonNull J setIconPlacement(AccordionIconPlacement iconPlacement) {
         this.iconPlacement = iconPlacement;
         return (J) this;
     }
@@ -106,38 +102,30 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
      * Convenience setter accepting a string value for icon placement.
      */
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setIconPlacement(String iconPlacement)
-    {
-        if (iconPlacement == null)
-        {
+    public @org.jspecify.annotations.NonNull J setIconPlacement(String iconPlacement) {
+        if (iconPlacement == null) {
             this.iconPlacement = null;
-        }
-        else
-        {
-            var normalized = iconPlacement.trim()
-                                          .toLowerCase();
+        } else {
+            var normalized = iconPlacement.trim().toLowerCase();
             this.iconPlacement = "start".equals(normalized) ? AccordionIconPlacement.Start : AccordionIconPlacement.End;
         }
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHeadingLevel(String headingLevel)
-    {
+    public @org.jspecify.annotations.NonNull J setHeadingLevel(String headingLevel) {
         this.headingLevel = headingLevel;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHeadingLevel(int headingLevel)
-    {
+    public @org.jspecify.annotations.NonNull J setHeadingLevel(int headingLevel) {
         this.headingLevel = String.valueOf(headingLevel);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAppearance(AccordionAppearance appearance)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearance(AccordionAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
@@ -146,43 +134,37 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
      * Convenience setter accepting a string value for appearance; preserves raw input (supports multiple values).
      */
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAppearance(String appearance)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearance(String appearance) {
         this.appearanceRaw = appearance;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAppearanceRaw(String appearanceRaw)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearanceRaw(String appearanceRaw) {
         this.appearanceRaw = appearanceRaw;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setExpandEvent(String expandEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setExpandEvent(String expandEvent) {
         this.expandEvent = expandEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAfterExpandEvent(String afterExpandEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setAfterExpandEvent(String afterExpandEvent) {
         this.afterExpandEvent = afterExpandEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setCollapseEvent(String collapseEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setCollapseEvent(String collapseEvent) {
         this.collapseEvent = collapseEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAfterCollapseEvent(String afterCollapseEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setAfterCollapseEvent(String afterCollapseEvent) {
         this.afterCollapseEvent = afterCollapseEvent;
         return (J) this;
     }
@@ -193,8 +175,7 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J expandAll()
-    {
+    public J expandAll() {
         return (J) this;
     }
 
@@ -204,54 +185,40 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J collapseAll()
-    {
+    public J collapseAll() {
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (mode != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (mode != null) {
                 addAttribute("mode", mode.toString());
             }
-            if (iconPlacement != null)
-            {
+            if (iconPlacement != null) {
                 addAttribute("icon-placement", iconPlacement.toString());
             }
-            if (!Strings.isNullOrEmpty(headingLevel))
-            {
+            if (!Strings.isNullOrEmpty(headingLevel)) {
                 addAttribute("heading-level", headingLevel);
             }
-            if (!Strings.isNullOrEmpty(appearanceRaw))
-            {
+            if (!Strings.isNullOrEmpty(appearanceRaw)) {
                 addAttribute("appearance", appearanceRaw);
-            }
-            else if (appearance != null)
-            {
+            } else if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (!Strings.isNullOrEmpty(expandEvent))
-            {
+            if (!Strings.isNullOrEmpty(expandEvent)) {
                 addAttribute("wa-expand", expandEvent);
             }
-            if (!Strings.isNullOrEmpty(afterExpandEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterExpandEvent)) {
                 addAttribute("wa-after-expand", afterExpandEvent);
             }
-            if (!Strings.isNullOrEmpty(collapseEvent))
-            {
+            if (!Strings.isNullOrEmpty(collapseEvent)) {
                 addAttribute("wa-collapse", collapseEvent);
             }
-            if (!Strings.isNullOrEmpty(afterCollapseEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterCollapseEvent)) {
                 addAttribute("wa-after-collapse", afterCollapseEvent);
             }
         }
         super.init();
     }
 }
-

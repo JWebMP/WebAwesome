@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tree;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.google.common.base.Strings;
@@ -20,8 +19,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaTreeItemDirective", reference = "angular-awesome")
 @NgImportModule("WaTreeItemDirective")
-public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>
-{
+public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, FocusTokenCapable<J> {
     /**
      * Whether the item is initially selected
      */
@@ -80,85 +79,73 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
     /**
      * Creates a new WaTreeItem with the tag "wa-tree-item"
      */
-    public WaTreeItem()
-    {
+    public WaTreeItem() {
         setTag("wa-tree-item");
         setRenderTextBeforeChildren(true);
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelected(Boolean selected)
-    {
+    public J setSelected(Boolean selected) {
         this.selected = selected;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setExpanded(Boolean expanded)
-    {
+    public J setExpanded(Boolean expanded) {
         this.expanded = expanded;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLazyLoading(Boolean lazyLoading)
-    {
+    public J setLazyLoading(Boolean lazyLoading) {
         this.lazyLoading = lazyLoading;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setExpandIcon(WaIcon<?> expandIcon)
-    {
+    public J setExpandIcon(WaIcon<?> expandIcon) {
         this.expandIcon = expandIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCollapseIcon(WaIcon<?> collapseIcon)
-    {
+    public J setCollapseIcon(WaIcon<?> collapseIcon) {
         this.collapseIcon = collapseIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelectionBackgroundColor(String selectionBackgroundColor)
-    {
+    public J setSelectionBackgroundColor(String selectionBackgroundColor) {
         this.selectionBackgroundColor = selectionBackgroundColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelectionIndicatorColor(String selectionIndicatorColor)
-    {
+    public J setSelectionIndicatorColor(String selectionIndicatorColor) {
         this.selectionIndicatorColor = selectionIndicatorColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setExpandButtonColor(String expandButtonColor)
-    {
+    public J setExpandButtonColor(String expandButtonColor) {
         this.expandButtonColor = expandButtonColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setShowDuration(String showDuration)
-    {
+    public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHideDuration(String hideDuration)
-    {
+    public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;
         return (J) this;
     }
@@ -170,61 +157,47 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J add(WaTreeItem<?> child)
-    {
+    public J add(WaTreeItem<?> child) {
         super.add(child);
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (selected != null && selected)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (selected != null && selected) {
                 addAttribute("selected", "");
             }
-            if (expanded != null && expanded)
-            {
+            if (expanded != null && expanded) {
                 addAttribute("expanded", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (lazyLoading != null && lazyLoading)
-            {
+            if (lazyLoading != null && lazyLoading) {
                 addAttribute("lazy", "");
             }
-            if (expandIcon != null)
-            {
+            if (expandIcon != null) {
                 expandIcon.addAttribute("slot", "expand-icon");
                 add(expandIcon);
             }
-            if (collapseIcon != null)
-            {
+            if (collapseIcon != null) {
                 collapseIcon.addAttribute("slot", "collapse-icon");
                 add(collapseIcon);
             }
-            if (!Strings.isNullOrEmpty(selectionBackgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(selectionBackgroundColor)) {
                 addStyle("--selection-background-color", selectionBackgroundColor);
             }
-            if (!Strings.isNullOrEmpty(selectionIndicatorColor))
-            {
+            if (!Strings.isNullOrEmpty(selectionIndicatorColor)) {
                 addStyle("--selection-indicator-color", selectionIndicatorColor);
             }
-            if (!Strings.isNullOrEmpty(expandButtonColor))
-            {
+            if (!Strings.isNullOrEmpty(expandButtonColor)) {
                 addStyle("--expand-button-color", expandButtonColor);
             }
-            if (!Strings.isNullOrEmpty(showDuration))
-            {
+            if (!Strings.isNullOrEmpty(showDuration)) {
                 addStyle("--show-duration", showDuration);
             }
-            if (!Strings.isNullOrEmpty(hideDuration))
-            {
+            if (!Strings.isNullOrEmpty(hideDuration)) {
                 addStyle("--hide-duration", hideDuration);
             }
         }
@@ -238,8 +211,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSelected(String variableName)
-    {
+    public J bindSelected(String variableName) {
         addAttribute("[selected]", variableName);
         return (J) this;
     }
@@ -251,8 +223,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindExpanded(String variableName)
-    {
+    public J bindExpanded(String variableName) {
         addAttribute("[expanded]", variableName);
         return (J) this;
     }
@@ -264,8 +235,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[disabled]", variableName);
         return (J) this;
     }
@@ -277,8 +247,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindLazyLoading(String variableName)
-    {
+    public J bindLazyLoading(String variableName) {
         addAttribute("[lazy]", variableName);
         return (J) this;
     }
@@ -290,8 +259,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSelectionBackgroundColor(String variableName)
-    {
+    public J bindSelectionBackgroundColor(String variableName) {
         addAttribute("[style.--selection-background-color]", variableName);
         return (J) this;
     }
@@ -303,8 +271,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSelectionIndicatorColor(String variableName)
-    {
+    public J bindSelectionIndicatorColor(String variableName) {
         addAttribute("[style.--selection-indicator-color]", variableName);
         return (J) this;
     }
@@ -316,8 +283,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindExpandButtonColor(String variableName)
-    {
+    public J bindExpandButtonColor(String variableName) {
         addAttribute("[style.--expand-button-color]", variableName);
         return (J) this;
     }
@@ -329,8 +295,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindShowDuration(String variableName)
-    {
+    public J bindShowDuration(String variableName) {
         addAttribute("[style.--show-duration]", variableName);
         return (J) this;
     }
@@ -342,8 +307,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHideDuration(String variableName)
-    {
+    public J bindHideDuration(String variableName) {
         addAttribute("[style.--hide-duration]", variableName);
         return (J) this;
     }
@@ -355,8 +319,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onExpand(String handlerScript)
-    {
+    public J onExpand(String handlerScript) {
         addAttribute("(expand)", handlerScript);
         return (J) this;
     }
@@ -368,8 +331,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onAfterExpand(String handlerScript)
-    {
+    public J onAfterExpand(String handlerScript) {
         addAttribute("(afterExpand)", handlerScript);
         return (J) this;
     }
@@ -381,8 +343,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onCollapse(String handlerScript)
-    {
+    public J onCollapse(String handlerScript) {
         addAttribute("(collapse)", handlerScript);
         return (J) this;
     }
@@ -394,8 +355,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onAfterCollapse(String handlerScript)
-    {
+    public J onAfterCollapse(String handlerScript) {
         addAttribute("(afterCollapse)", handlerScript);
         return (J) this;
     }
@@ -407,8 +367,7 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onLazyChange(String handlerScript)
-    {
+    public J onLazyChange(String handlerScript) {
         addAttribute("(lazyChange)", handlerScript);
         return (J) this;
     }
@@ -420,11 +379,8 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onLazyLoad(String handlerScript)
-    {
+    public J onLazyLoad(String handlerScript) {
         addAttribute("(lazyLoad)", handlerScript);
         return (J) this;
     }
-
-
 }

@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.range;
 /**
  * Defines the possible positions for the tooltip in a WaRange (slider) component.
  */
-public enum RangeTooltipPosition
-{
+public enum RangeTooltipPosition {
     /**
      * Display the tooltip above the slider thumb
      */
@@ -31,8 +30,7 @@ public enum RangeTooltipPosition
     None;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

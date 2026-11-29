@@ -32,17 +32,23 @@ class WebAwesomePageConfiguratorTest {
             Assertions.assertTrue(o.contains("wa-brand-blue"), "Missing wa-brand-blue class");
 
             // Verify core stylesheet is injected with the correct href, and the palettes theme marker is present
-            Assertions.assertTrue(o.contains("data-wa-pallets-theme=\"true\""), "Missing palettes theme marker attribute");
+            Assertions.assertTrue(
+                    o.contains("data-wa-pallets-theme=\"true\""), "Missing palettes theme marker attribute");
             Assertions.assertTrue(o.contains("/webawesome/styles/webawesome.css"), "Missing core webawesome.css link");
 
             // Verify theme stylesheet
-            Assertions.assertTrue(o.contains("/webawesome/styles/themes/default.css"), "Missing default theme stylesheet link");
+            Assertions.assertTrue(
+                    o.contains("/webawesome/styles/themes/default.css"), "Missing default theme stylesheet link");
 
             // Verify module loader script
-            Assertions.assertTrue(o.contains("<script src=\"/webawesome/webawesome.loader.js?\""), "Missing webawesome.loader.js module script");
+            Assertions.assertTrue(
+                    o.contains("<script src=\"/webawesome/webawesome.loader.js?\""),
+                    "Missing webawesome.loader.js module script");
 
             // Verify that custom/extra CSS remains and is not removed by the configurator
-            Assertions.assertTrue(o.contains("/css/custom-extra.css"), "Custom extra CSS should be preserved alongside WebAwesome assets");
+            Assertions.assertTrue(
+                    o.contains("/css/custom-extra.css"),
+                    "Custom extra CSS should be preserved alongside WebAwesome assets");
         } finally {
             // Reset static configuration so other tests are not affected
             WebAwesomePageConfigurator.setBasePath("");
@@ -82,13 +88,16 @@ class WebAwesomePageConfiguratorTest {
             var base = "https://ka-f.webawesome.com/webawesome@3.15.0/";
             Assertions.assertTrue(html.contains(base + "webawesome.loader.js\""), html);
             Assertions.assertTrue(html.contains(base + "styles/webawesome.css"), html);
-            Assertions.assertTrue(html.contains("data-fa-family=\"classic\"") && html.contains("data-fa-variant=\"regular\""), html);
+            Assertions.assertTrue(
+                    html.contains("data-fa-family=\"classic\"") && html.contains("data-fa-variant=\"regular\""), html);
             Assertions.assertFalse(html.contains("data-webawesome="), html);
 
             WebAwesomePageConfigurator.setBasePath("/assets/wa");
             var selfHosted = new com.jwebmp.core.Page<>().toString(true);
-            Assertions.assertTrue(selfHosted.contains("/assets/wa/webawesome.loader.js")
-                    && selfHosted.contains("data-webawesome=\"/assets/wa/\""), selfHosted);
+            Assertions.assertTrue(
+                    selfHosted.contains("/assets/wa/webawesome.loader.js")
+                            && selfHosted.contains("data-webawesome=\"/assets/wa/\""),
+                    selfHosted);
             Assertions.assertFalse(selfHosted.contains(base), selfHosted);
         } finally {
             WebAwesomePageConfigurator.setUseCdn(false);

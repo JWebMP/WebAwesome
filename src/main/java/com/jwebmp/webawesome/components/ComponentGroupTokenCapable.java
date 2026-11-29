@@ -9,14 +9,12 @@ import com.jwebmp.webawesome.tokens.WaComponentGroupToken;
  * via CSS custom properties.
  */
 @SuppressWarnings("unchecked")
-public interface ComponentGroupTokenCapable<J extends IComponentHierarchyBase<?, J> & ComponentGroupTokenCapable<J>>
-{
+public interface ComponentGroupTokenCapable<J extends IComponentHierarchyBase<?, J> & ComponentGroupTokenCapable<J>> {
     /**
      * Applies any component group token as a CSS custom property override on this element.
      * The token name is used directly as the property (e.g. {@code --wa-form-control-border-radius}).
      */
-    default J setComponentGroupToken(WaComponentGroupToken token, String value)
-    {
+    default J setComponentGroupToken(WaComponentGroupToken token, String value) {
         J me = (J) this;
         me.addStyle(token.toString(), value);
         return me;
@@ -24,52 +22,43 @@ public interface ComponentGroupTokenCapable<J extends IComponentHierarchyBase<?,
 
     // ── Form Control shortcuts ──
 
-    default J setFormControlBackgroundColor(String value)
-    {
+    default J setFormControlBackgroundColor(String value) {
         return setComponentGroupToken(WaComponentGroupToken.FormControlBackgroundColor, value);
     }
 
-    default J setFormControlBorderColor(String value)
-    {
+    default J setFormControlBorderColor(String value) {
         return setComponentGroupToken(WaComponentGroupToken.FormControlBorderColor, value);
     }
 
-    default J setFormControlBorderRadius(String value)
-    {
+    default J setFormControlBorderRadius(String value) {
         return setComponentGroupToken(WaComponentGroupToken.FormControlBorderRadius, value);
     }
 
-    default J setFormControlHeight(String value)
-    {
+    default J setFormControlHeight(String value) {
         return setComponentGroupToken(WaComponentGroupToken.FormControlHeight, value);
     }
 
     // ── Panel shortcuts ──
 
-    default J setPanelBorderRadius(String value)
-    {
+    default J setPanelBorderRadius(String value) {
         return setComponentGroupToken(WaComponentGroupToken.PanelBorderRadius, value);
     }
 
-    default J setPanelBorderWidth(String value)
-    {
+    default J setPanelBorderWidth(String value) {
         return setComponentGroupToken(WaComponentGroupToken.PanelBorderWidth, value);
     }
 
     // ── Tooltip shortcuts ──
 
-    default J setTooltipBackgroundColor(String value)
-    {
+    default J setTooltipBackgroundColor(String value) {
         return setComponentGroupToken(WaComponentGroupToken.TooltipBackgroundColor, value);
     }
 
-    default J setTooltipBorderRadius(String value)
-    {
+    default J setTooltipBorderRadius(String value) {
         return setComponentGroupToken(WaComponentGroupToken.TooltipBorderRadius, value);
     }
 
-    default J setTooltipFontSize(String value)
-    {
+    default J setTooltipFontSize(String value) {
         return setComponentGroupToken(WaComponentGroupToken.TooltipFontSize, value);
     }
 }

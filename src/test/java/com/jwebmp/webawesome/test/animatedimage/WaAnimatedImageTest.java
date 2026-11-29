@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaAnimatedImageTest
-{
+public class WaAnimatedImageTest {
     @Test
-    public void testRenderAnimatedImageHtml()
-    {
+    public void testRenderAnimatedImageHtml() {
         var playIcon = new WaAnimatedImagePlayIconSlot<>().add(new WaIcon<>().setName("play"));
         var pauseIcon = new WaAnimatedImagePauseIconSlot<>().add(new WaIcon<>().setName("pause"));
 

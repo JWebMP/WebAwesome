@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.divider;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.google.common.base.Strings;
@@ -26,7 +25,7 @@ import lombok.Getter;
  * // Horizontal divider with custom width
  * WaDivider divider = new WaDivider();
  * divider.setWidth("4px");
- * 
+ *
  * // Vertical divider
  * WaDivider verticalDivider = new WaDivider();
  * verticalDivider.setOrientation("vertical");
@@ -36,26 +35,26 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaDividerDirective", reference = "angular-awesome")
 @NgImportModule("WaDividerDirective")
-public class WaDivider<J extends WaDivider<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>
-{
+public class WaDivider<J extends WaDivider<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J> {
     /**
      * The color of the divider.
      * Maps to --color CSS property.
      */
     private String color;
-    
+
     /**
      * The thickness/width of the divider.
      * Maps to --width CSS property.
      */
     private String width;
-    
+
     /**
      * Space around the divider.
      * Maps to --spacing CSS property.
      */
     private String spacing;
-    
+
     /**
      * Sets the orientation of the divider.
      * Options: 'vertical' or 'horizontal'. Default is 'horizontal'.
@@ -68,118 +67,111 @@ public class WaDivider<J extends WaDivider<J>> extends DivSimple<J> implements B
      */
     @Deprecated(since = "2025-08-09", forRemoval = true)
     private Boolean vertical;
+
     private Boolean withLabel;
     private String labelPlacement;
     private String labelSpacing;
     private String labelOffset;
     private IComponentHierarchyBase<?, ?> label;
+
     @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWidth(String width)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWidth(String width) {
         this.width = width;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpacing(String spacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(String orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setVertical(Boolean vertical)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVertical(Boolean vertical) {
         this.vertical = vertical;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setLabelPlacement(String labelPlacement)
-    {
+    public J setLabelPlacement(String labelPlacement) {
         this.labelPlacement = labelPlacement;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setLabelSpacing(String labelSpacing)
-    {
+    public J setLabelSpacing(String labelSpacing) {
         this.labelSpacing = labelSpacing;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setLabelOffset(String labelOffset)
-    {
+    public J setLabelOffset(String labelOffset) {
         this.labelOffset = labelOffset;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setLabel(IComponentHierarchyBase<?, ?> label)
-    {
+    public J setLabel(IComponentHierarchyBase<?, ?> label) {
         this.label = label;
         return (J) this;
     }
-    public WaDivider()
-    {
+
+    public WaDivider() {
         setTag("wa-divider");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(color))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(color)) {
                 addStyle("--color", color);
             }
-            if (!Strings.isNullOrEmpty(width))
-            {
+            if (!Strings.isNullOrEmpty(width)) {
                 addStyle("--width", width);
             }
-            if (!Strings.isNullOrEmpty(spacing))
-            {
+            if (!Strings.isNullOrEmpty(spacing)) {
                 addStyle("--spacing", spacing);
             }
-            if (!Strings.isNullOrEmpty(labelSpacing))
-            {
+            if (!Strings.isNullOrEmpty(labelSpacing)) {
                 addStyle("--label-spacing", labelSpacing);
             }
-            if (!Strings.isNullOrEmpty(labelOffset))
-            {
+            if (!Strings.isNullOrEmpty(labelOffset)) {
                 addStyle("--label-offset", labelOffset);
             }
-            
+
             // Apply orientation attribute if specified
-            if (!Strings.isNullOrEmpty(orientation))
-            {
+            if (!Strings.isNullOrEmpty(orientation)) {
                 addAttribute("orientation", orientation);
             }
             // Apply deprecated vertical attribute for backward compatibility
-            else if (vertical != null && vertical)
-            {
+            else if (vertical != null && vertical) {
                 addAttribute("vertical", "");
             }
-            if (Boolean.TRUE.equals(withLabel))
-            {
+            if (Boolean.TRUE.equals(withLabel)) {
                 addAttribute("with-label", "");
             }
-            if (!Strings.isNullOrEmpty(labelPlacement))
-            {
+            if (!Strings.isNullOrEmpty(labelPlacement)) {
                 addAttribute("label-placement", labelPlacement);
             }
-            if (label != null)
-            {
+            if (label != null) {
                 add(label);
             }
         }

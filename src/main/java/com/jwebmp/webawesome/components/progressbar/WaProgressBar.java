@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.progressbar;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TransitionTokenCapable;
@@ -56,8 +55,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaProgressBarDirective", reference = "angular-awesome")
 @NgImportModule("WaProgressBarDirective")
-public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     private Integer value;
     private Integer max;
     private String label;
@@ -73,8 +72,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * Default constructor for the WaProgressBar class.
      * Initializes the component with a default tag of `wa-progress-bar`.
      */
-    public WaProgressBar()
-    {
+    public WaProgressBar() {
         setTag("wa-progress-bar");
     }
 
@@ -85,8 +83,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setValue(Integer value)
-    {
+    public J setValue(Integer value) {
         this.value = value;
         return (J) this;
     }
@@ -98,8 +95,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setMax(Integer max)
-    {
+    public J setMax(Integer max) {
         this.max = max;
         return (J) this;
     }
@@ -111,8 +107,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
@@ -124,8 +119,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setIndeterminate(Boolean indeterminate)
-    {
+    public J setIndeterminate(Boolean indeterminate) {
         this.indeterminate = indeterminate;
         return (J) this;
     }
@@ -137,8 +131,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
@@ -150,8 +143,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
@@ -163,8 +155,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setIndicatorColor(String indicatorColor)
-    {
+    public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
     }
@@ -176,8 +167,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
@@ -189,8 +179,7 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setTrackHeight(String trackHeight)
-    {
+    public J setTrackHeight(String trackHeight) {
         this.trackHeight = trackHeight;
         return (J) this;
     }
@@ -202,66 +191,52 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      * @return The current instance of WaProgressBar for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setPrefix(IComponentHierarchyBase<?, ?> prefix)
-    {
+    public J setPrefix(IComponentHierarchyBase<?, ?> prefix) {
         this.prefix = prefix;
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", String.valueOf(value));
             }
 
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", String.valueOf(max));
             }
 
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
 
-            if (indeterminate != null && indeterminate)
-            {
+            if (indeterminate != null && indeterminate) {
                 addAttribute("indeterminate", "");
             }
 
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("focus", focusEvent);
             }
 
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("blur", blurEvent);
             }
 
-            if (!Strings.isNullOrEmpty(indicatorColor))
-            {
+            if (!Strings.isNullOrEmpty(indicatorColor)) {
                 addStyle("--indicator-color", indicatorColor);
             }
 
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addStyle("--display", display);
             }
 
-            if (!Strings.isNullOrEmpty(trackHeight))
-            {
+            if (!Strings.isNullOrEmpty(trackHeight)) {
                 addStyle("--track-height", trackHeight);
             }
 
-            if (prefix != null)
-            {
-                prefix.asAttributeBase()
-                      .addAttribute("slot", "prefix");
+            if (prefix != null) {
+                prefix.asAttributeBase().addAttribute("slot", "prefix");
                 add(prefix);
             }
         }
@@ -276,11 +251,9 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J> impl
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[value]", variableName);
         addAttribute("(valueChange)", variableName + " = $event");
         return (J) this;
     }
-
 }

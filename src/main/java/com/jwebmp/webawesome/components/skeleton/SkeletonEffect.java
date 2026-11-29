@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.skeleton;
 /**
  * Defines the possible animation effects for the WaSkeleton component.
  */
-public enum SkeletonEffect
-{
+public enum SkeletonEffect {
     /**
      * No animation effect
      */
@@ -21,8 +20,7 @@ public enum SkeletonEffect
     Pulse;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

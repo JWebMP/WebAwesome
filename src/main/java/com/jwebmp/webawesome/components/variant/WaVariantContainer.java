@@ -20,37 +20,31 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaVariantDirective", reference = "angular-awesome")
 @NgImportModule("WaVariantDirective")
-public class WaVariantContainer<J extends WaVariantContainer<J>> extends DivSimple<J>
-{
+public class WaVariantContainer<J extends WaVariantContainer<J>> extends DivSimple<J> {
     private Variant variant;
+
     @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
     }
-    public WaVariantContainer()
-    {
+
+    public WaVariantContainer() {
         setTag("wa-variant");
     }
 
-    public WaVariantContainer(Variant variant)
-    {
+    public WaVariantContainer(Variant variant) {
         this();
         this.variant = variant;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (variant != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (variant != null) {
                 addAttribute("variant", variant.toString());
             }
         }
         super.init();
     }
 }
-

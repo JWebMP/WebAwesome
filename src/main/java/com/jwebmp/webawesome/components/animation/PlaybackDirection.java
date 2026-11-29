@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.animation;
 /**
  * Defines the direction of the animation playback.
  */
-public enum PlaybackDirection
-{
+public enum PlaybackDirection {
     /**
      * The animation plays forwards from beginning to end.
      */

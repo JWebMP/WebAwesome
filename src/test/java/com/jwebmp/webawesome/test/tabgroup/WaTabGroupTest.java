@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaTabGroupTest
-{
+public class WaTabGroupTest {
     @Test
-    public void testRenderBasicTabGroupHtml()
-    {
+    public void testRenderBasicTabGroupHtml() {
         var s = new WaTabGroup<>()
                 .addTab("tab1", "Tab 1", true)
                 .addTab("tab2", "Tab 2", false)
@@ -36,8 +34,7 @@ public class WaTabGroupTest
     }
 
     @Test
-    public void testRenderTabGroupWithDifferentPlacementsHtml()
-    {
+    public void testRenderTabGroupWithDifferentPlacementsHtml() {
         // Top placement (default)
         var s1 = new WaTabGroup<>()
                 .setPlacement(TabPlacement.Top)
@@ -80,8 +77,7 @@ public class WaTabGroupTest
     }
 
     @Test
-    public void testRenderTabGroupWithActivationModesHtml()
-    {
+    public void testRenderTabGroupWithActivationModesHtml() {
         // Auto activation (default)
         var s1 = new WaTabGroup<>()
                 .setActivation(TabActivation.Auto)
@@ -104,8 +100,7 @@ public class WaTabGroupTest
     }
 
     @Test
-    public void testRenderTabGroupWithDisabledTabsHtml()
-    {
+    public void testRenderTabGroupWithDisabledTabsHtml() {
         var s = new WaTabGroup<>()
                 .addTab("tab1", "Tab 1", true)
                 .add(new WaTab<>().setPanel("tab2").setText("Tab 2 (Disabled)").setDisabled(true))
@@ -116,12 +111,12 @@ public class WaTabGroupTest
 
         boolean disabledAfterPanel = s.contains("<wa-tab panel=\"tab2\" disabled>Tab 2 (Disabled)</wa-tab>");
         boolean disabledBeforePanel = s.contains("<wa-tab disabled panel=\"tab2\">Tab 2 (Disabled)</wa-tab>");
-        assertTrue(disabledAfterPanel || disabledBeforePanel, "Disabled tab should render regardless of attribute order");
+        assertTrue(
+                disabledAfterPanel || disabledBeforePanel, "Disabled tab should render regardless of attribute order");
     }
 
     @Test
-    public void testRenderTabGroupWithCustomStylingHtml()
-    {
+    public void testRenderTabGroupWithCustomStylingHtml() {
         // Custom indicator and track colors
         var s1 = new WaTabGroup<>()
                 .setIndicatorColor("#2196F3")
@@ -163,8 +158,7 @@ public class WaTabGroupTest
     }
 
     @Test
-    public void testRenderTabGroupWithNoScrollControlsHtml()
-    {
+    public void testRenderTabGroupWithNoScrollControlsHtml() {
         var s = new WaTabGroup<>()
                 .setNoScrollControls(true)
                 .addTab("tab1", "Tab 1", true)
@@ -179,8 +173,7 @@ public class WaTabGroupTest
     }
 
     @Test
-    public void testRenderTabGroupWithBindingsHtml()
-    {
+    public void testRenderTabGroupWithBindingsHtml() {
         var s = new WaTabGroup<>()
                 .bindActive("activeTab")
                 .bindPlacement("tabPlacement")

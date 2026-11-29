@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.select;
 /**
  * Defines the possible dropdown placement positions for the WaSelect component.
  */
-public enum SelectPlacement
-{
+public enum SelectPlacement {
     /**
      * Display the dropdown above the select element
      */
@@ -16,8 +15,7 @@ public enum SelectPlacement
     Bottom;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

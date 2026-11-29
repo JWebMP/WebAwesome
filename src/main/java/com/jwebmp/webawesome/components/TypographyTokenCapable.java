@@ -34,10 +34,8 @@ public interface TypographyTokenCapable<J extends IComponentHierarchyBase<?, J> 
         return me;
     }
 
-    default J setTypography(WaTypographyToken family,
-                            WaTypographyToken size,
-                            WaTypographyToken weight,
-                            WaTypographyToken lineHeight) {
+    default J setTypography(
+            WaTypographyToken family, WaTypographyToken size, WaTypographyToken weight, WaTypographyToken lineHeight) {
         setFontFamily(family);
         setFontSize(size);
         setFontWeight(weight);
@@ -56,6 +54,7 @@ public interface TypographyTokenCapable<J extends IComponentHierarchyBase<?, J> 
         me.addClass("wa-heading-" + token.var());
         return me;
     }
+
     default J text(SizeToken token) {
         J me = (J) this;
         me.addClass("wa-text-" + token.var());
@@ -63,7 +62,11 @@ public interface TypographyTokenCapable<J extends IComponentHierarchyBase<?, J> 
     }
 
     enum SizeToken {
-        ExtraSmall("xs"), Small("s"), Medium("m"), Large("l"), ExtraLarge("xl"),
+        ExtraSmall("xs"),
+        Small("s"),
+        Medium("m"),
+        Large("l"),
+        ExtraLarge("xl"),
         ExtraLarge2("2xl"),
         ;
 

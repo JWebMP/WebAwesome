@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.details;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -47,8 +46,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaDetailsDirective", reference = "angular-awesome")
 @NgImportModule("WaDetailsDirective")
-public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaDetails<J extends WaDetails<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * The summary text displayed on the details container header.
      * If set, this becomes the attribute 'summary' on the container.
@@ -160,102 +159,120 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * Initializes this component with a default HTML tag name of 'wa-details'.
      */
     @SuppressWarnings("unchecked")
-    public J setSummary(String summary)
-    {
+    public J setSummary(String summary) {
         this.summary = summary;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSummarySlot(IComponentHierarchyBase<?, ?> summarySlot)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSummarySlot(IComponentHierarchyBase<?, ?> summarySlot) {
         this.summarySlot = summarySlot;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(DetailsAppearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(DetailsAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearanceRaw(String appearanceRaw)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearanceRaw(String appearanceRaw) {
         this.appearanceRaw = appearanceRaw;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setExpandIcon(WaIcon<?> expandIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setExpandIcon(WaIcon<?> expandIcon) {
         this.expandIcon = expandIcon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCollapseIcon(WaIcon<?> collapseIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCollapseIcon(WaIcon<?> collapseIcon) {
         this.collapseIcon = collapseIcon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIconColor(String iconColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIconColor(String iconColor) {
         this.iconColor = iconColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpacing(String spacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setShowDuration(String showDuration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHideDuration(String hideDuration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIconPosition(IconPosition iconPosition)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIconPosition(IconPosition iconPosition) {
         this.iconPosition = iconPosition;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIconPlacement(IconPlacement iconPlacement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIconPlacement(IconPlacement iconPlacement) {
         this.iconPlacement = iconPlacement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setShowEvent(String showEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAfterShowEvent(String afterShowEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAfterShowEvent(String afterShowEvent) {
         this.afterShowEvent = afterShowEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHideEvent(String hideEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAfterHideEvent(String afterHideEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAfterHideEvent(String afterHideEvent) {
         this.afterHideEvent = afterHideEvent;
         return (J) this;
-    }    public WaDetails()
-    {
+    }
+
+    public WaDetails() {
         setTag("wa-details");
     }
 
@@ -264,8 +281,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      *
      * @param summary The summary text to display
      */
-    public WaDetails(String summary)
-    {
+    public WaDetails(String summary) {
         this();
         this.summary = summary;
     }
@@ -276,8 +292,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J show()
-    {
+    public J show() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -289,8 +304,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J hide()
-    {
+    public J hide() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -304,8 +318,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * @return This component for chaining
      */
     @SuppressWarnings("unchecked")
-    public J summary(String summary)
-    {
+    public J summary(String summary) {
         this.summary = summary;
         return (J) this;
     }
@@ -321,8 +334,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * @return This component for chaining
      */
     @SuppressWarnings("unchecked")
-    public J summary(IComponentHierarchyBase<?, ?> summarySlot)
-    {
+    public J summary(IComponentHierarchyBase<?, ?> summarySlot) {
         this.summarySlot = summarySlot;
         return (J) this;
     }
@@ -330,8 +342,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
     /**
      * Convenience setter accepting a string value for appearance; preserves raw input (supports multiple values).
      */
-    public @org.jspecify.annotations.NonNull J setAppearance(String appearance)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearance(String appearance) {
         this.appearanceRaw = appearance;
         return (J) this;
     }
@@ -339,16 +350,11 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
     /**
      * Convenience setter accepting a string value for icon placement.
      */
-    public @org.jspecify.annotations.NonNull J setIconPlacement(String iconPlacement)
-    {
-        if (iconPlacement == null)
-        {
+    public @org.jspecify.annotations.NonNull J setIconPlacement(String iconPlacement) {
+        if (iconPlacement == null) {
             this.iconPlacement = null;
-        }
-        else
-        {
-            var normalized = iconPlacement.trim()
-                                         .toLowerCase();
+        } else {
+            var normalized = iconPlacement.trim().toLowerCase();
             this.iconPlacement = "start".equals(normalized) ? IconPlacement.Start : IconPlacement.End;
         }
         return (J) this;
@@ -358,8 +364,7 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * @deprecated Use {@link #setIconPlacement(String)} instead.
      */
     @Deprecated
-    public @org.jspecify.annotations.NonNull J setIconPosition(String iconPosition)
-    {
+    public @org.jspecify.annotations.NonNull J setIconPosition(String iconPosition) {
         return setIconPlacement(iconPosition);
     }
 
@@ -369,95 +374,69 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J> implements B
      * Ensures all attributes and child components are properly set before rendering.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(summary))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(summary)) {
                 addAttribute("summary", summary);
             }
-            if (summarySlot != null)
-            {
-                summarySlot.asAttributeBase()
-                           .addAttribute("slot", "summary");
+            if (summarySlot != null) {
+                summarySlot.asAttributeBase().addAttribute("slot", "summary");
                 add(summarySlot);
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (open != null && open)
-            {
+            if (open != null && open) {
                 addAttribute("open", "");
             }
-            if (!Strings.isNullOrEmpty(appearanceRaw))
-            {
+            if (!Strings.isNullOrEmpty(appearanceRaw)) {
                 addAttribute("appearance", appearanceRaw);
-            }
-            else if (appearance != null)
-            {
+            } else if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (expandIcon != null)
-            {
-                expandIcon.asAttributeBase()
-                          .addAttribute("slot", "expand-icon");
+            if (expandIcon != null) {
+                expandIcon.asAttributeBase().addAttribute("slot", "expand-icon");
                 add(expandIcon);
             }
-            if (collapseIcon != null)
-            {
-                collapseIcon.asAttributeBase()
-                            .addAttribute("slot", "collapse-icon");
+            if (collapseIcon != null) {
+                collapseIcon.asAttributeBase().addAttribute("slot", "collapse-icon");
                 add(collapseIcon);
             }
 
             // Apply CSS custom properties
-            if (!Strings.isNullOrEmpty(iconColor))
-            {
+            if (!Strings.isNullOrEmpty(iconColor)) {
                 addStyle("--icon-color", iconColor);
             }
-            if (!Strings.isNullOrEmpty(spacing))
-            {
+            if (!Strings.isNullOrEmpty(spacing)) {
                 addStyle("--spacing", spacing);
             }
-            if (!Strings.isNullOrEmpty(showDuration))
-            {
+            if (!Strings.isNullOrEmpty(showDuration)) {
                 addStyle("--show-duration", showDuration);
             }
-            if (!Strings.isNullOrEmpty(hideDuration))
-            {
+            if (!Strings.isNullOrEmpty(hideDuration)) {
                 addStyle("--hide-duration", hideDuration);
             }
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addStyle("--display", display);
             }
 
             // Apply new attributes
-            if (iconPlacement != null)
-            {
+            if (iconPlacement != null) {
                 addAttribute("icon-placement", iconPlacement.toString());
-            }
-            else if (iconPosition != null)
-            {
+            } else if (iconPosition != null) {
                 addAttribute("icon-placement", iconPosition.toString());
             }
             // Add event handlers
-            if (!Strings.isNullOrEmpty(showEvent))
-            {
+            if (!Strings.isNullOrEmpty(showEvent)) {
                 addAttribute("wa-show", showEvent);
             }
-            if (!Strings.isNullOrEmpty(afterShowEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterShowEvent)) {
                 addAttribute("wa-after-show", afterShowEvent);
             }
-            if (!Strings.isNullOrEmpty(hideEvent))
-            {
+            if (!Strings.isNullOrEmpty(hideEvent)) {
                 addAttribute("wa-hide", hideEvent);
             }
-            if (!Strings.isNullOrEmpty(afterHideEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterHideEvent)) {
                 addAttribute("wa-after-hide", afterHideEvent);
             }
         }

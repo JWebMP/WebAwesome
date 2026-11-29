@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.rating;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.google.common.base.Strings;
@@ -29,8 +28,8 @@ import java.util.Set;
 @Getter
 @NgImportReference(value = "WaRatingDirective", reference = "angular-awesome")
 @NgImportModule("WaRatingDirective")
-public class WaRating<J extends WaRating<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>
-{
+public class WaRating<J extends WaRating<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, FocusTokenCapable<J> {
     /**
      * Label text to describe the component for accessibility
      */
@@ -125,179 +124,177 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J> implements Spa
      * Associates with a form element by id
      */
     private String form;
+
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMax(Number max)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMax(Number max) {
         this.max = max;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPrecision(Number precision)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPrecision(Number precision) {
         this.precision = precision;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setReadonly(Boolean readonly)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIcons(List<WaIcon<?>> icons)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIcons(List<WaIcon<?>> icons) {
         this.icons = icons;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSymbol(WaIcon<?> symbol)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSymbol(WaIcon<?> symbol) {
         this.symbol = symbol;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSymbolColour(String symbolColour)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSymbolColour(String symbolColour) {
         this.symbolColour = symbolColour;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSymbolColourActive(String symbolColourActive)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSymbolColourActive(String symbolColourActive) {
         this.symbolColourActive = symbolColourActive;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSymbolSpacing(String symbolSpacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSymbolSpacing(String symbolSpacing) {
         this.symbolSpacing = symbolSpacing;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormName(String formName)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormName(String formName) {
         this.formName = formName;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDefaultValue(Number defaultValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDefaultValue(Number defaultValue) {
         this.defaultValue = defaultValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
-    public WaRating()
-    {
+
+    public WaRating() {
         setTag("wa-rating");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(label))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(value))
-            {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", String.valueOf(max));
             }
-            if (precision != null)
-            {
+            if (precision != null) {
                 addAttribute("precision", String.valueOf(precision));
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (!Strings.isNullOrEmpty(formName))
-            {
+            if (!Strings.isNullOrEmpty(formName)) {
                 addAttribute("name", formName);
             }
-            if (defaultValue != null)
-            {
+            if (defaultValue != null) {
                 addAttribute("default-value", String.valueOf(defaultValue));
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (!Strings.isNullOrEmpty(form))
-            {
+            if (!Strings.isNullOrEmpty(form)) {
                 addAttribute("form", form);
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (!Strings.isNullOrEmpty(color))
-            {
+            if (!Strings.isNullOrEmpty(color)) {
                 addAttribute("color", color);
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(fontSize))
-            {
+            if (!Strings.isNullOrEmpty(fontSize)) {
                 addStyle("font-size", fontSize);
             }
-            if (!Strings.isNullOrEmpty(symbolColour))
-            {
+            if (!Strings.isNullOrEmpty(symbolColour)) {
                 addStyle("--symbol-color", symbolColour);
             }
-            if (!Strings.isNullOrEmpty(symbolColourActive))
-            {
+            if (!Strings.isNullOrEmpty(symbolColourActive)) {
                 addStyle("--symbol-color-active", symbolColourActive);
             }
-            if (!Strings.isNullOrEmpty(symbolSpacing))
-            {
+            if (!Strings.isNullOrEmpty(symbolSpacing)) {
                 addStyle("--symbol-spacing", symbolSpacing);
             }
         }
@@ -305,29 +302,25 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J> implements Spa
     }
 
     @Override
-    protected StringBuilder renderAfterTag()
-    {
+    protected StringBuilder renderAfterTag() {
         var sb = super.renderAfterTag();
-        if (sb == null)
-        {
+        if (sb == null) {
             sb = new StringBuilder();
         }
-        if (icons != null)
-        {
+        if (icons != null) {
             StringBuilder sbb = new StringBuilder();
             Set<String> added = new LinkedHashSet<>();
-            for (WaIcon<?> icon : icons)
-            {
+            for (WaIcon<?> icon : icons) {
                 added.add("'" + icon.getName() + "'");
             }
             Script<?, ?> script = new Script<>();
             script.addAttribute("type", "module");
             script.setText("""
                     const rating = document.querySelector('%s');
-                    
+
                       await customElements.whenDefined("wa-rating")
                       await rating.updateComplete
-                    
+
                       rating.getSymbol = (value, isSelected) => {
                         const icons = [%s];
                         return `<wa-icon name="${icons[value - 1]}"></wa-icon>`;
@@ -335,19 +328,17 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J> implements Spa
                     """.formatted(getID(true), String.join(",", added)));
             sb.append(script.toString(0));
         }
-        if (symbol != null)
-        {
+        if (symbol != null) {
             Script<?, ?> script = new Script<>();
             script.addAttribute("type", "module");
             script.setText("""
                     const rating = document.querySelector('%s');
-                    
+
                       await customElements.whenDefined("wa-rating")
                       await rating.updateComplete
-                    
+
                       rating.getSymbol = (value, isSelected) =>'%s'
-                    """.formatted(getID(true), symbol.setTiny(true)
-                                                     .toString(0)));
+                    """.formatted(getID(true), symbol.setTiny(true).toString(0)));
             sb.append(script.toString(0));
         }
 
@@ -356,92 +347,79 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J> implements Spa
 
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[attrs.value]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindMax(String variableName)
-    {
+    public J bindMax(String variableName) {
         addAttribute("[attrs.max]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindLabel(String variableName)
-    {
+    public J bindLabel(String variableName) {
         addAttribute("[attrs.label]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindPrecision(String variableName)
-    {
+    public J bindPrecision(String variableName) {
         addAttribute("[attrs.precision]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindReadonly(String variableName)
-    {
+    public J bindReadonly(String variableName) {
         addAttribute("[attrs.readonly]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[attrs.disabled]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindSize(String variableName)
-    {
+    public J bindSize(String variableName) {
         addAttribute("[attrs.size]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindColor(String variableName)
-    {
+    public J bindColor(String variableName) {
         addAttribute("[attrs.color]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindBackgroundColor(String variableName)
-    {
+    public J bindBackgroundColor(String variableName) {
         addStyle("[style.background-color]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindFontSize(String variableName)
-    {
+    public J bindFontSize(String variableName) {
         addStyle("[style.font-size]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindSymbolColor(String variableName)
-    {
+    public J bindSymbolColor(String variableName) {
         addStyle("[style.--symbol-color]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindSymbolColorActive(String variableName)
-    {
+    public J bindSymbolColorActive(String variableName) {
         addStyle("[style.--symbol-color-active]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindSymbolSpacing(String variableName)
-    {
+    public J bindSymbolSpacing(String variableName) {
         addStyle("[style.--symbol-spacing]", variableName);
         return (J) this;
     }

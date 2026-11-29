@@ -7,10 +7,9 @@ import com.jwebmp.core.base.html.DivSimple;
  * <p>
  * Adds the base class "wa-frame" and exposes a helper to control aspect ratio via CSS.
  */
-public class WaFrame<J extends WaFrame<J>> extends DivSimple<J> implements AlignVerticalCapable<J>, JustifyContentCapable<J>, SpaceTokenCapable<J>
-{
-    public WaFrame()
-    {
+public class WaFrame<J extends WaFrame<J>> extends DivSimple<J>
+        implements AlignVerticalCapable<J>, JustifyContentCapable<J>, SpaceTokenCapable<J> {
+    public WaFrame() {
         addClass("wa-frame");
     }
 
@@ -21,10 +20,8 @@ public class WaFrame<J extends WaFrame<J>> extends DivSimple<J> implements Align
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J setAspectRatio(String ratio)
-    {
-        if (ratio != null && !ratio.isEmpty())
-        {
+    public J setAspectRatio(String ratio) {
+        if (ratio != null && !ratio.isEmpty()) {
             addStyle("aspect-ratio", ratio);
         }
         return (J) this;

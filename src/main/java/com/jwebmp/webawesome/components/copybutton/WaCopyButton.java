@@ -1,6 +1,4 @@
-
 package com.jwebmp.webawesome.components.copybutton;
-
 
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -9,18 +7,18 @@ import com.jwebmp.webawesome.components.FocusTokenCapable;
  * This component is used to create a button that enables users to copy specified text.
  * It offers customization options, including labels, icons, and feedback duration.
  */
-
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
 import com.jwebmp.webawesome.components.icon.WaIcon;
 import lombok.Getter;
+
 @Getter
 @NgImportReference(value = "WaCopyButtonDirective", reference = "angular-awesome")
 @NgImportModule("WaCopyButtonDirective")
-public class WaCopyButton<J extends WaCopyButton<J>> extends DivSimple<J> implements FocusTokenCapable<J>, SpaceTokenCapable<J>
-{
+public class WaCopyButton<J extends WaCopyButton<J>> extends DivSimple<J>
+        implements FocusTokenCapable<J>, SpaceTokenCapable<J> {
     /**
      * The value (text) to be copied by the button. If set, this value will be copied directly.
      */
@@ -31,7 +29,6 @@ public class WaCopyButton<J extends WaCopyButton<J>> extends DivSimple<J> implem
      * Supports [attr] and .prop syntax.
      */
     private String from;
-
 
     /**
      * The label text displayed on the button while copying.
@@ -84,62 +81,72 @@ public class WaCopyButton<J extends WaCopyButton<J>> extends DivSimple<J> implem
      * Initializes the button element with the required tag name.
      */
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFrom(String from)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFrom(String from) {
         this.from = from;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCopyLabel(String copyLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCopyLabel(String copyLabel) {
         this.copyLabel = copyLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSuccessLabel(String successLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSuccessLabel(String successLabel) {
         this.successLabel = successLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setErrorLabel(String errorLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setErrorLabel(String errorLabel) {
         this.errorLabel = errorLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIcon(WaIcon icon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIcon(WaIcon icon) {
         this.icon = icon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSuccessIcon(WaIcon successIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSuccessIcon(WaIcon successIcon) {
         this.successIcon = successIcon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setErrorIcon(WaIcon errorIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setErrorIcon(WaIcon errorIcon) {
         this.errorIcon = errorIcon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFeedbackDuration(Integer feedbackDuration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFeedbackDuration(Integer feedbackDuration) {
         this.feedbackDuration = feedbackDuration;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipPlacement(String tooltipPlacement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipPlacement(String tooltipPlacement) {
         this.tooltipPlacement = tooltipPlacement;
         return (J) this;
-    }    public WaCopyButton()
-    {
+    }
+
+    public WaCopyButton() {
         setTag("wa-copy-button");
     }
 
@@ -149,61 +156,46 @@ public class WaCopyButton<J extends WaCopyButton<J>> extends DivSimple<J> implem
      * It also appends the corresponding icons to the component, if defined.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(value))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (!Strings.isNullOrEmpty(from))
-            {
+            if (!Strings.isNullOrEmpty(from)) {
                 addAttribute("from", from);
             }
-            if (!Strings.isNullOrEmpty(copyLabel))
-            {
+            if (!Strings.isNullOrEmpty(copyLabel)) {
                 addAttribute("copy-label", copyLabel);
             }
-            if (!Strings.isNullOrEmpty(successLabel))
-            {
+            if (!Strings.isNullOrEmpty(successLabel)) {
                 addAttribute("success-label", successLabel);
             }
-            if (!Strings.isNullOrEmpty(errorLabel))
-            {
+            if (!Strings.isNullOrEmpty(errorLabel)) {
                 addAttribute("error-label", errorLabel);
             }
-            if (icon != null)
-            {
+            if (icon != null) {
                 icon.addAttribute("slot", "copy-icon");
                 add(icon);
             }
-            if (successIcon != null)
-            {
+            if (successIcon != null) {
                 successIcon.addAttribute("slot", "success-icon");
                 add(successIcon);
             }
-            if (errorIcon != null)
-            {
+            if (errorIcon != null) {
                 errorIcon.addAttribute("slot", "error-icon");
                 add(errorIcon);
             }
 
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (feedbackDuration != null)
-            {
+            if (feedbackDuration != null) {
                 addAttribute("feedback-duration", feedbackDuration + "");
             }
-            if (!Strings.isNullOrEmpty(tooltipPlacement))
-            {
+            if (!Strings.isNullOrEmpty(tooltipPlacement)) {
                 addAttribute("tooltip-placement", tooltipPlacement);
             }
-
         }
         super.init();
     }
-
 }

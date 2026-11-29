@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.carousel;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TransitionTokenCapable;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
@@ -52,12 +51,11 @@ import lombok.Getter;
  *
  * @see com.jwebmp.webawesome.components.carousel
  */
-
 @Getter
 @NgImportReference(value = "WaCarouselDirective", reference = "angular-awesome")
 @NgImportModule("WaCarouselDirective")
-public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * Displays slide indicator dots
      */
@@ -117,62 +115,72 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * Creates a new WaCarousel component
      */
     @SuppressWarnings("unchecked")
-    public J setPagination(Boolean pagination)
-    {
+    public J setPagination(Boolean pagination) {
         this.pagination = pagination;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNavigation(Boolean navigation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNavigation(Boolean navigation) {
         this.navigation = navigation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMouseDragging(Boolean mouseDragging)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMouseDragging(Boolean mouseDragging) {
         this.mouseDragging = mouseDragging;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLoop(Boolean loop)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLoop(Boolean loop) {
         this.loop = loop;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutoplay(Boolean autoplay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutoplay(Boolean autoplay) {
         this.autoplay = autoplay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutoplayInterval(Integer autoplayInterval)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutoplayInterval(Integer autoplayInterval) {
         this.autoplayInterval = autoplayInterval;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSlidesPerPage(Integer slidesPerPage)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSlidesPerPage(Integer slidesPerPage) {
         this.slidesPerPage = slidesPerPage;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSlidesPerMove(Integer slidesPerMove)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSlidesPerMove(Integer slidesPerMove) {
         this.slidesPerMove = slidesPerMove;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(String orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon) {
         this.nextIcon = nextIcon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon) {
         this.previousIcon = previousIcon;
         return (J) this;
-    }    public WaCarousel()
-    {
+    }
+
+    public WaCarousel() {
         setTag("wa-carousel");
     }
 
@@ -182,8 +190,7 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J next()
-    {
+    public J next() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -195,8 +202,7 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J previous()
-    {
+    public J previous() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -209,8 +215,7 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J goToSlide(int index)
-    {
+    public J goToSlide(int index) {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -229,8 +234,7 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J addSlide()
-    {
+    public J addSlide() {
         // Client side only - see javadoc
         return (J) this;
     }
@@ -246,8 +250,7 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J removeSlide(int index)
-    {
+    public J removeSlide(int index) {
         // Client side only - see javadoc
         return (J) this;
     }
@@ -259,56 +262,41 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J> implements
      * the component dynamically if enabled.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (pagination != null && pagination)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (pagination != null && pagination) {
                 addAttribute("pagination", "");
             }
-            if (navigation != null && navigation)
-            {
+            if (navigation != null && navigation) {
                 addAttribute("navigation", "");
             }
-            if (mouseDragging != null && mouseDragging)
-            {
+            if (mouseDragging != null && mouseDragging) {
                 addAttribute("mouse-dragging", "");
             }
-            if (loop != null && loop)
-            {
+            if (loop != null && loop) {
                 addAttribute("loop", "");
             }
-            if (autoplay != null && autoplay)
-            {
+            if (autoplay != null && autoplay) {
                 addAttribute("autoplay", "");
             }
-            if (autoplayInterval != null)
-            {
+            if (autoplayInterval != null) {
                 addAttribute("autoplay-interval", autoplayInterval.toString());
             }
-            if (slidesPerPage != null)
-            {
+            if (slidesPerPage != null) {
                 addAttribute("slides-per-page", slidesPerPage.toString());
             }
-            if (slidesPerMove != null)
-            {
+            if (slidesPerMove != null) {
                 addAttribute("slides-per-move", slidesPerMove.toString());
             }
-            if (orientation != null)
-            {
+            if (orientation != null) {
                 addAttribute("orientation", orientation);
             }
-            if (nextIcon != null)
-            {
-                nextIcon.asAttributeBase()
-                        .addAttribute("slot", "next-icon");
+            if (nextIcon != null) {
+                nextIcon.asAttributeBase().addAttribute("slot", "next-icon");
                 add(nextIcon);
             }
-            if (previousIcon != null)
-            {
-                previousIcon.asAttributeBase()
-                            .addAttribute("slot", "previous-icon");
+            if (previousIcon != null) {
+                previousIcon.asAttributeBase().addAttribute("slot", "previous-icon");
                 add(previousIcon);
             }
         }

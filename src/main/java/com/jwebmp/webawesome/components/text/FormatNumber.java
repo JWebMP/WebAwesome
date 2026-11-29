@@ -24,8 +24,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaFormatNumberDirective", reference = "angular-awesome")
 @NgImportModule("WaFormatNumberDirective")
-public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J>
-{
+public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J> {
     /**
      * Enum for number formatting types.
      */
@@ -157,87 +156,102 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J>
      * Constructs a new {@link FormatNumber} instance and sets the HTML tag to "wa-format-number".
      */
     @SuppressWarnings("unchecked")
-    public J setValue(Number value)
-    {
+    public J setValue(Number value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setType(NumberType type)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setType(NumberType type) {
         this.type = type;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNoGrouping(Boolean noGrouping)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoGrouping(Boolean noGrouping) {
         this.noGrouping = noGrouping;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCurrency(String currency)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCurrency(String currency) {
         this.currency = currency;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCurrencyDisplay(CurrencyDisplay currencyDisplay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCurrencyDisplay(CurrencyDisplay currencyDisplay) {
         this.currencyDisplay = currencyDisplay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLanguage(String language)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLanguage(String language) {
         this.language = language;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMinFractionDigits(Integer minFractionDigits)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMinFractionDigits(Integer minFractionDigits) {
         this.minFractionDigits = minFractionDigits;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMaxFractionDigits(Integer maxFractionDigits)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMaxFractionDigits(Integer maxFractionDigits) {
         this.maxFractionDigits = maxFractionDigits;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMinIntegerDigits(Integer minIntegerDigits)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMinIntegerDigits(Integer minIntegerDigits) {
         this.minIntegerDigits = minIntegerDigits;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMaxIntegerDigits(Integer maxIntegerDigits)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMaxIntegerDigits(Integer maxIntegerDigits) {
         this.maxIntegerDigits = maxIntegerDigits;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontWeight(String fontWeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontWeight(String fontWeight) {
         this.fontWeight = fontWeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTextAlign(String textAlign)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTextAlign(String textAlign) {
         this.textAlign = textAlign;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPadding(String padding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPadding(String padding) {
         this.padding = padding;
         return (J) this;
-    }    public FormatNumber()
-    {
+    }
+
+    public FormatNumber() {
         setTag("wa-format-number");
     }
 
@@ -246,8 +260,7 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J>
      *
      * @param value The number to format
      */
-    public FormatNumber(Number value)
-    {
+    public FormatNumber(Number value) {
         this();
         this.value = value;
     }
@@ -258,74 +271,56 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J>
      * This method is called during component rendering.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", value.toString());
             }
-            if (type != null)
-            {
+            if (type != null) {
                 addAttribute("type", type.toString());
             }
-            if (noGrouping != null && noGrouping)
-            {
+            if (noGrouping != null && noGrouping) {
                 addAttribute("no-grouping", "");
             }
-            if (!Strings.isNullOrEmpty(currency))
-            {
+            if (!Strings.isNullOrEmpty(currency)) {
                 addAttribute("currency", currency);
             }
-            if (currencyDisplay != null)
-            {
+            if (currencyDisplay != null) {
                 addAttribute("currency-display", currencyDisplay.toString());
             }
-            if (!Strings.isNullOrEmpty(language))
-            {
+            if (!Strings.isNullOrEmpty(language)) {
                 addAttribute("lang", language);
             }
-            if (minFractionDigits != null)
-            {
+            if (minFractionDigits != null) {
                 addAttribute("minimum-fraction-digits", minFractionDigits.toString());
             }
-            if (maxFractionDigits != null)
-            {
+            if (maxFractionDigits != null) {
                 addAttribute("maximum-fraction-digits", maxFractionDigits.toString());
             }
-            if (minIntegerDigits != null)
-            {
+            if (minIntegerDigits != null) {
                 addAttribute("minimum-integer-digits", minIntegerDigits.toString());
             }
-            if (maxIntegerDigits != null)
-            {
+            if (maxIntegerDigits != null) {
                 addAttribute("maximum-integer-digits", maxIntegerDigits.toString());
             }
 
             // Apply styling
-            if (!Strings.isNullOrEmpty(color))
-            {
+            if (!Strings.isNullOrEmpty(color)) {
                 addStyle("color", color);
             }
-            if (!Strings.isNullOrEmpty(fontSize))
-            {
+            if (!Strings.isNullOrEmpty(fontSize)) {
                 addStyle("font-size", fontSize);
             }
-            if (!Strings.isNullOrEmpty(fontWeight))
-            {
+            if (!Strings.isNullOrEmpty(fontWeight)) {
                 addStyle("font-weight", fontWeight);
             }
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addStyle("display", display);
             }
-            if (!Strings.isNullOrEmpty(textAlign))
-            {
+            if (!Strings.isNullOrEmpty(textAlign)) {
                 addStyle("text-align", textAlign);
             }
-            if (!Strings.isNullOrEmpty(padding))
-            {
+            if (!Strings.isNullOrEmpty(padding)) {
                 addStyle("padding", padding);
             }
         }

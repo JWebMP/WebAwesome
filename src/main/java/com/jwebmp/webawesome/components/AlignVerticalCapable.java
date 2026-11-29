@@ -8,38 +8,32 @@ import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
  *
  * @param <J>
  */
-public interface AlignVerticalCapable<J extends IComponentHierarchyBase<GlobalChildren, J> & AlignVerticalCapable<J>>
-{
-    default J alignVerticalBaseline()
-    {
+public interface AlignVerticalCapable<J extends IComponentHierarchyBase<GlobalChildren, J> & AlignVerticalCapable<J>> {
+    default J alignVerticalBaseline() {
         J me = (J) this;
         me.addClass("wa-align-items-baseline");
         return me;
     }
 
-    default J alignVerticalCenter()
-    {
+    default J alignVerticalCenter() {
         J me = (J) this;
         me.addClass("wa-align-items-center");
         return me;
     }
 
-    default J alignVerticalEnd()
-    {
+    default J alignVerticalEnd() {
         J me = (J) this;
         me.addClass("wa-align-items-end");
         return me;
     }
 
-    default J alignVerticalStart()
-    {
+    default J alignVerticalStart() {
         J me = (J) this;
         me.addClass("wa-align-items-start");
         return me;
     }
 
-    default J alignVerticalStretch()
-    {
+    default J alignVerticalStretch() {
         J me = (J) this;
         me.addClass("wa-align-items-stretch");
         return me;

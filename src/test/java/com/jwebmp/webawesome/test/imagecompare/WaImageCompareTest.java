@@ -7,17 +7,12 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaImageCompareTest
-{
+public class WaImageCompareTest {
     @Test
-    public void rendersBasicImageCompare()
-    {
+    public void rendersBasicImageCompare() {
         var before = new Image("before.jpg");
         var after = new Image("after.jpg");
-        var html = new WaImageCompare<>()
-                .setBefore(before)
-                .setAfter(after)
-                .toString(true);
+        var html = new WaImageCompare<>().setBefore(before).setAfter(after).toString(true);
         System.out.println(html);
 
         assertTrue(html.startsWith("<wa-comparison"));
@@ -26,8 +21,7 @@ public class WaImageCompareTest
     }
 
     @Test
-    public void supportsPropsAndHandleSlotAndBindings()
-    {
+    public void supportsPropsAndHandleSlotAndBindings() {
         var handle = new WaIcon<>("grip-lines");
         var html = new WaImageCompare<>()
                 .setPosition("35")

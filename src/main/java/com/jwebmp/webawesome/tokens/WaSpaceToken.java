@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome space design tokens.
  * Controls consistent spacing throughout components.
  */
-public enum WaSpaceToken
-{
+public enum WaSpaceToken {
     /** Spacing scale multiplier. */
     Scale("--wa-space-scale"),
     /** Extra extra extra small space. */
@@ -33,22 +32,19 @@ public enum WaSpaceToken
 
     private final String token;
 
-    WaSpaceToken(String token)
-    {
+    WaSpaceToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

@@ -11,8 +11,7 @@ class WaFlankTest {
     void rendersWaFlankAndCanBeLink() {
         Page<?> p = new Page<>();
 
-        WaFlank flank = new WaFlank<>()
-                .setDisplayAsLink();
+        WaFlank flank = new WaFlank<>().setDisplayAsLink();
 
         p.getBody().add(flank);
 
@@ -22,7 +21,9 @@ class WaFlankTest {
         // has base class
         Assertions.assertTrue(html.contains("wa-flank"), "Flank should have wa-flank class");
         // changed to anchor tag with href
-        Assertions.assertTrue(html.contains("<a ") || html.contains("<a>"), "Flank should render as an anchor when setDisplayAsLink is used");
+        Assertions.assertTrue(
+                html.contains("<a ") || html.contains("<a>"),
+                "Flank should render as an anchor when setDisplayAsLink is used");
         Assertions.assertTrue(html.contains("href=\"#\""), "Flank anchor should have default href set");
     }
 

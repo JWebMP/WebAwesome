@@ -9,81 +9,72 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaDropdownItemTest
-{
+public class WaDropdownItemTest {
     @Test
-    public void testRenderBasicDropdownItemHtml()
-    {
+    public void testRenderBasicDropdownItemHtml() {
         WaDropdownItem<?> item = new WaDropdownItem<>("Item 1");
-        
+
         var s = item.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("Item 1"));
     }
-    
+
     @Test
-    public void testRenderDropdownItemWithValueHtml()
-    {
-        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1")
-                .setValue("item1");
-        
+    public void testRenderDropdownItemWithValueHtml() {
+        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1").setValue("item1");
+
         var s = item.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("value=\"item1\""));
         assertTrue(s.contains("Item 1"));
     }
-    
+
     @Test
-    public void testRenderDisabledDropdownItemHtml()
-    {
-        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1")
-                .setDisabled(true);
-        
+    public void testRenderDisabledDropdownItemHtml() {
+        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1").setDisabled(true);
+
         var s = item.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("disabled"));
         assertTrue(s.contains("Item 1"));
     }
-    
+
     @Test
-    public void testRenderCheckedDropdownItemHtml()
-    {
-        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1")
-                .setChecked(true);
-        
+    public void testRenderCheckedDropdownItemHtml() {
+        WaDropdownItem<?> item = new WaDropdownItem<>("Item 1").setChecked(true);
+
         var s = item.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("checked"));
         assertTrue(s.contains("Item 1"));
     }
-    
+
     @Test
-    public void testRenderDropdownWithItemsHtml()
-    {
+    public void testRenderDropdownWithItemsHtml() {
         WaButton button = new WaButton("Dropdown");
-        
+
         WaDropDown<?> dropdown = new WaDropDown<>()
                 .setButton(button)
                 .addItem("Item 1", "item1")
                 .addItem("Item 2", "item2")
                 .addItem("Item 3", "item3");
-        
+
         var s = dropdown.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown"));
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("value=\"item1\""));
@@ -93,48 +84,42 @@ public class WaDropdownItemTest
         assertTrue(s.contains("value=\"item3\""));
         assertTrue(s.contains("Item 3"));
     }
-    
+
     @Test
-    public void testRenderDropdownItemWithIconHtml()
-    {
+    public void testRenderDropdownItemWithIconHtml() {
         WaIcon<?> icon = new WaIcon<>().setName("heart");
-        
-        WaDropdownItem<?> item = new WaDropdownItem<>("Favorite")
-                .setStartContent(icon);
-        
+
+        WaDropdownItem<?> item = new WaDropdownItem<>("Favorite").setStartContent(icon);
+
         var s = item.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("<div slot=\"start\""));
         assertTrue(s.contains("<wa-icon"));
         assertTrue(s.contains("name=\"heart\""));
         assertTrue(s.contains("Favorite"));
     }
-    
+
     @Test
-    public void testRenderDropdownWithSubmenuHtml()
-    {
+    public void testRenderDropdownWithSubmenuHtml() {
         WaButton button = new WaButton("Main Dropdown");
-        
-        WaDropDown<?> submenu = new WaDropDown<>()
-                .addItem("Submenu Item 1")
-                .addItem("Submenu Item 2");
-        
-        WaDropdownItem<?> itemWithSubmenu = new WaDropdownItem<>("More Options")
-                .setSubmenu(submenu);
-        
+
+        WaDropDown<?> submenu = new WaDropDown<>().addItem("Submenu Item 1").addItem("Submenu Item 2");
+
+        WaDropdownItem<?> itemWithSubmenu = new WaDropdownItem<>("More Options").setSubmenu(submenu);
+
         WaDropDown<?> dropdown = new WaDropDown<>()
                 .setButton(button)
                 .addItem("Item 1")
                 .addItem(itemWithSubmenu)
                 .addItem("Item 3");
-        
+
         var s = dropdown.toString(true);
-        
+
         System.out.println(s);
-        
+
         assertTrue(s.contains("<wa-dropdown"));
         assertTrue(s.contains("<wa-dropdown-item"));
         assertTrue(s.contains("More Options"));
@@ -144,8 +129,7 @@ public class WaDropdownItemTest
     }
 
     @Test
-    public void testRenderDropdownItemLinkAttributes()
-    {
+    public void testRenderDropdownItemLinkAttributes() {
         var html = new WaDropdownItem<>("Web Awesome docs")
                 .setHref("https://webawesome.com/docs")
                 .setTarget(DropdownItemTarget.Blank)
@@ -158,8 +142,7 @@ public class WaDropdownItemTest
     }
 
     @Test
-    public void testRenderDropdownItemDownload()
-    {
+    public void testRenderDropdownItemDownload() {
         var html = new WaDropdownItem<>("Report")
                 .setHref("/exports/report.pdf")
                 .setDownload("annual-report.pdf")
@@ -169,8 +152,7 @@ public class WaDropdownItemTest
     }
 
     @Test
-    public void testDropdownItemOnlyEmitsLinkAttributesWithHref()
-    {
+    public void testDropdownItemOnlyEmitsLinkAttributesWithHref() {
         var item = new WaDropdownItem<>("No link")
                 .setTarget(DropdownItemTarget.Blank)
                 .setRel("noreferrer")

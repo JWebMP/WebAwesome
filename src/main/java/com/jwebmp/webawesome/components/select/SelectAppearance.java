@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.select;
 /**
  * Defines the possible appearance styles for the WaSelect component.
  */
-public enum SelectAppearance
-{
+public enum SelectAppearance {
     /**
      * Outlined appearance with a border around the select
      */
@@ -16,8 +15,7 @@ public enum SelectAppearance
     Filled;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

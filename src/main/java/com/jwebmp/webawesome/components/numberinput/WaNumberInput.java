@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.numberinput;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -57,8 +56,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaNumberInputDirective", reference = "angular-awesome")
 @NgImportModule("WaNumberInputDirective")
-public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TypographyTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                FocusTokenCapable<J>,
+                TypographyTokenCapable<J>,
+                ComponentGroupTokenCapable<J> {
     private Number value;
     private Number min;
     private Number max;
@@ -87,102 +90,120 @@ public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J> impl
      * Creates a new WaNumberInput component
      */
     @SuppressWarnings("unchecked")
-    public J setValue(Number value)
-    {
+    public J setValue(Number value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMin(Number min)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMin(Number min) {
         this.min = min;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMax(Number max)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMax(Number max) {
         this.max = max;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStep(Number step)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStep(Number step) {
         this.step = step;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setReadonly(Boolean readonly)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlaceholder(String placeholder)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlaceholder(String placeholder) {
         this.placeholder = placeholder;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNoSpinButtons(Boolean noSpinButtons)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoSpinButtons(Boolean noSpinButtons) {
         this.noSpinButtons = noSpinButtons;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInputEvent(String inputEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setChangeEvent(String changeEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
-    }    public WaNumberInput()
-    {
+    }
+
+    public WaNumberInput() {
         setTag("wa-number-input");
     }
 
@@ -191,8 +212,7 @@ public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J> impl
      *
      * @param label The label text
      */
-    public WaNumberInput(String label)
-    {
+    public WaNumberInput(String label) {
         this();
         this.label = label;
     }
@@ -205,8 +225,7 @@ public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J> impl
      * @param max   Maximum value
      * @param step  Step value
      */
-    public WaNumberInput(String label, Number min, Number max, Number step)
-    {
+    public WaNumberInput(String label, Number min, Number max, Number step) {
         this(label);
         this.min = min;
         this.max = max;
@@ -214,92 +233,70 @@ public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J> impl
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", String.valueOf(value));
             }
-            if (min != null)
-            {
+            if (min != null) {
                 addAttribute("min", String.valueOf(min));
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", String.valueOf(max));
             }
-            if (step != null)
-            {
+            if (step != null) {
                 addAttribute("step", String.valueOf(step));
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (placeholder != null)
-            {
+            if (placeholder != null) {
                 addAttribute("placeholder", placeholder);
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (noSpinButtons != null && noSpinButtons)
-            {
+            if (noSpinButtons != null && noSpinButtons) {
                 addAttribute("no-spin-buttons", "");
             }
-            if (form != null)
-            {
+            if (form != null) {
                 addAttribute("form", form);
             }
-            if (start != null)
-            {
+            if (start != null) {
                 start.asAttributeBase().addAttribute("slot", "start");
                 add(start);
             }
-            if (end != null)
-            {
+            if (end != null) {
                 end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
 
             // Event handlers
-            if (!Strings.isNullOrEmpty(inputEvent))
-            {
+            if (!Strings.isNullOrEmpty(inputEvent)) {
                 addAttribute("(wa-input)", inputEvent);
             }
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("(wa-change)", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("(wa-focus)", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("(wa-blur)", blurEvent);
             }
         }
         super.init();
     }
 }
-

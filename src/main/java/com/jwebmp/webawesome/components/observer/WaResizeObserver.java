@@ -17,31 +17,26 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaResizeObserverDirective", reference = "angular-awesome")
 @NgImportModule("WaResizeObserverDirective")
-public class WaResizeObserver<J extends WaResizeObserver<J>> extends DivSimple<J>
-{
+public class WaResizeObserver<J extends WaResizeObserver<J>> extends DivSimple<J> {
     private Boolean disabled;
+
     @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
-    public WaResizeObserver()
-    {
+
+    public WaResizeObserver() {
         setTag("wa-resize-observer");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (disabled != null && disabled)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
         }
         super.init();
     }
 }
-

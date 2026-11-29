@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.skeleton;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.google.common.base.Strings;
@@ -18,8 +17,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaSkeletonDirective", reference = "angular-awesome")
 @NgImportModule("WaSkeletonDirective")
-public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>
-{
+public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J> {
     /**
      * Animation effect (none, sheen, pulse)
      */
@@ -44,49 +43,46 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements
      * Creates a new WaSkeleton with the tag "wa-skeleton"
      */
     @SuppressWarnings("unchecked")
-    public J setEffect(SkeletonEffect effect)
-    {
+    public J setEffect(SkeletonEffect effect) {
         this.effect = effect;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColour(String colour)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColour(String colour) {
         this.colour = colour;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSheenColour(String sheenColour)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSheenColour(String sheenColour) {
         this.sheenColour = sheenColour;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderRadius(String borderRadius)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
-    }    public WaSkeleton()
-    {
+    }
+
+    public WaSkeleton() {
         setTag("wa-skeleton");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (effect != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (effect != null) {
                 addAttribute("effect", effect.toString());
             }
-            if (!Strings.isNullOrEmpty(colour))
-            {
+            if (!Strings.isNullOrEmpty(colour)) {
                 addStyle("--color", colour);
             }
-            if (!Strings.isNullOrEmpty(sheenColour))
-            {
+            if (!Strings.isNullOrEmpty(sheenColour)) {
                 addStyle("--sheen-color", sheenColour);
             }
-            if (!Strings.isNullOrEmpty(borderRadius))
-            {
+            if (!Strings.isNullOrEmpty(borderRadius)) {
                 addStyle("--border-radius", borderRadius);
             }
         }
@@ -100,8 +96,7 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindEffect(String variableName)
-    {
+    public J bindEffect(String variableName) {
         addAttribute("[attrs.effect]", variableName);
         return (J) this;
     }
@@ -113,8 +108,7 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindColour(String variableName)
-    {
+    public J bindColour(String variableName) {
         addAttribute("[style.--color]", variableName);
         return (J) this;
     }
@@ -126,8 +120,7 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSheenColour(String variableName)
-    {
+    public J bindSheenColour(String variableName) {
         addAttribute("[style.--sheen-color]", variableName);
         return (J) this;
     }
@@ -139,8 +132,7 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderRadius(String variableName)
-    {
+    public J bindBorderRadius(String variableName) {
         addAttribute("[style.--border-radius]", variableName);
         return (J) this;
     }

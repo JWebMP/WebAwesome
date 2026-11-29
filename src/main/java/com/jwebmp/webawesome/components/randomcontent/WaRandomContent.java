@@ -66,8 +66,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaRandomContentDirective", reference = "angular-awesome")
 @NgImportModule("WaRandomContentDirective")
-public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
-{
+public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J> {
     /**
      * The name of the event emitted whenever the displayed selection changes.
      */
@@ -122,8 +121,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
     /**
      * Creates a new WaRandomContent component with the tag {@code wa-random-content}.
      */
-    public WaRandomContent()
-    {
+    public WaRandomContent() {
         setTag("wa-random-content");
     }
 
@@ -134,8 +132,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setItems(Integer items)
-    {
+    public J setItems(Integer items) {
         this.items = items;
         return (J) this;
     }
@@ -147,8 +144,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setMode(RandomContentMode mode)
-    {
+    public J setMode(RandomContentMode mode) {
         this.mode = mode;
         return (J) this;
     }
@@ -160,8 +156,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAutoplay(Boolean autoplay)
-    {
+    public J setAutoplay(Boolean autoplay) {
         this.autoplay = autoplay;
         return (J) this;
     }
@@ -173,8 +168,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAutoplayInterval(Integer autoplayInterval)
-    {
+    public J setAutoplayInterval(Integer autoplayInterval) {
         this.autoplayInterval = autoplayInterval;
         return (J) this;
     }
@@ -186,8 +180,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAnimation(RandomContentAnimation animation)
-    {
+    public J setAnimation(RandomContentAnimation animation) {
         this.animation = animation;
         return (J) this;
     }
@@ -199,8 +192,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAnimationDuration(String animationDuration)
-    {
+    public J setAnimationDuration(String animationDuration) {
         this.animationDuration = animationDuration;
         return (J) this;
     }
@@ -212,8 +204,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAnimationEasing(String animationEasing)
-    {
+    public J setAnimationEasing(String animationEasing) {
         this.animationEasing = animationEasing;
         return (J) this;
     }
@@ -225,8 +216,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setAnimationTranslate(String animationTranslate)
-    {
+    public J setAnimationTranslate(String animationTranslate) {
         this.animationTranslate = animationTranslate;
         return (J) this;
     }
@@ -238,8 +228,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setContentChangeEvent(String contentChangeEvent)
-    {
+    public J setContentChangeEvent(String contentChangeEvent) {
         this.contentChangeEvent = contentChangeEvent;
         return (J) this;
     }
@@ -252,51 +241,39 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J>
      * @return this object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J randomize()
-    {
+    public J randomize() {
         // Implemented in JavaScript by the underlying web component.
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (items != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (items != null) {
                 addAttribute("items", items.toString());
             }
-            if (mode != null)
-            {
+            if (mode != null) {
                 addAttribute("mode", mode.toString());
             }
-            if (autoplay != null && autoplay)
-            {
+            if (autoplay != null && autoplay) {
                 addAttribute("autoplay", "");
             }
-            if (autoplayInterval != null)
-            {
+            if (autoplayInterval != null) {
                 addAttribute("autoplay-interval", autoplayInterval.toString());
             }
-            if (animation != null)
-            {
+            if (animation != null) {
                 addAttribute("animation", animation.toString());
             }
-            if (!Strings.isNullOrEmpty(animationDuration))
-            {
+            if (!Strings.isNullOrEmpty(animationDuration)) {
                 addStyle("--animation-duration", animationDuration);
             }
-            if (!Strings.isNullOrEmpty(animationEasing))
-            {
+            if (!Strings.isNullOrEmpty(animationEasing)) {
                 addStyle("--animation-easing", animationEasing);
             }
-            if (!Strings.isNullOrEmpty(animationTranslate))
-            {
+            if (!Strings.isNullOrEmpty(animationTranslate)) {
                 addStyle("--animation-translate", animationTranslate);
             }
-            if (!Strings.isNullOrEmpty(contentChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(contentChangeEvent)) {
                 addAttribute(EVENT_CONTENT_CHANGE, contentChangeEvent);
             }
         }

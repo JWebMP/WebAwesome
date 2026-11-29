@@ -8,14 +8,10 @@ import java.util.Arrays;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaColorPickerTest
-{
+public class WaColorPickerTest {
     @Test
-    public void testRenderBasicColorPickerHtml()
-    {
-        var s = new WaColorPicker<>()
-                .setLabel("Choose a color")
-                .toString(true);
+    public void testRenderBasicColorPickerHtml() {
+        var s = new WaColorPicker<>().setLabel("Choose a color").toString(true);
 
         System.out.println(s);
 
@@ -23,12 +19,8 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithFormatHtml()
-    {
-        var s = new WaColorPicker<>()
-                .setLabel("HEX Color")
-                .setFormat("hex")
-                .toString(true);
+    public void testRenderColorPickerWithFormatHtml() {
+        var s = new WaColorPicker<>().setLabel("HEX Color").setFormat("hex").toString(true);
 
         System.out.println(s);
 
@@ -36,8 +28,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithOpacityHtml()
-    {
+    public void testRenderColorPickerWithOpacityHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Color with Opacity")
                 .setOpacity(true)
@@ -49,12 +40,8 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithInitialValueHtml()
-    {
-        var s = new WaColorPicker<>()
-                .setLabel("Red Color")
-                .setValue("#ff0000")
-                .toString(true);
+    public void testRenderColorPickerWithInitialValueHtml() {
+        var s = new WaColorPicker<>().setLabel("Red Color").setValue("#ff0000").toString(true);
 
         System.out.println(s);
 
@@ -62,8 +49,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithSizeHtml()
-    {
+    public void testRenderColorPickerWithSizeHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Small Color Picker")
                 .setSize(Size.Small)
@@ -75,8 +61,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithSwatchesHtml()
-    {
+    public void testRenderColorPickerWithSwatchesHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("With Swatches")
                 .setSwatches(Arrays.asList("#ff0000", "#00ff00", "#0000ff"))
@@ -88,8 +73,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithHintHtml()
-    {
+    public void testRenderColorPickerWithHintHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("With Hint Text")
                 .setHint("Select a color for your profile theme")
@@ -97,12 +81,12 @@ public class WaColorPickerTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-color-picker hint=\"Select a color for your profile theme\" label=\"With Hint Text\">"));
+        assertTrue(s.contains(
+                "<wa-color-picker hint=\"Select a color for your profile theme\" label=\"With Hint Text\">"));
     }
 
     @Test
-    public void testRenderColorPickerWithDisabledAndRequiredStatesHtml()
-    {
+    public void testRenderColorPickerWithDisabledAndRequiredStatesHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Disabled and Required Color Picker")
                 .setDisabled(true)
@@ -115,8 +99,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithNoFormatToggleHtml()
-    {
+    public void testRenderColorPickerWithNoFormatToggleHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("No Format Toggle")
                 .setNoFormatToggle(true)
@@ -128,8 +111,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithUppercaseHtml()
-    {
+    public void testRenderColorPickerWithUppercaseHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Uppercase HEX")
                 .setFormat("hex")
@@ -142,8 +124,7 @@ public class WaColorPickerTest
     }
 
     @Test
-    public void testRenderColorPickerWithFormAttributesHtml()
-    {
+    public void testRenderColorPickerWithFormAttributesHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Form Integration")
                 .setName("themeColor")
@@ -153,12 +134,12 @@ public class WaColorPickerTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-color-picker form=\"colorForm\" label=\"Form Integration\" name=\"themeColor\" required>"));
+        assertTrue(s.contains(
+                "<wa-color-picker form=\"colorForm\" label=\"Form Integration\" name=\"themeColor\" required>"));
     }
 
     @Test
-    public void testRenderColorPickerWithCustomStylingHtml()
-    {
+    public void testRenderColorPickerWithCustomStylingHtml() {
         var s = new WaColorPicker<>()
                 .setLabel("Custom Styling")
                 .setSwatchSize("24px")
@@ -170,6 +151,8 @@ public class WaColorPickerTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-color-picker label=\"Custom Styling\" style=\"--border-radius:8px;--dropdown-height:250px;--dropdown-width:300px;--swatch-size:24px;--swatch-spacing:8px;\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-color-picker label=\"Custom Styling\" style=\"--border-radius:8px;--dropdown-height:250px;--dropdown-width:300px;--swatch-size:24px;--swatch-spacing:8px;\">"));
     }
 }

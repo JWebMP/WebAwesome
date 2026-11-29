@@ -6,14 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCopyButtonTest
-{
+public class WaCopyButtonTest {
     @Test
-    public void testRenderBasicCopyButtonHtml()
-    {
-        var s = new WaCopyButton()
-                .setValue("Text to copy")
-                .toString(true);
+    public void testRenderBasicCopyButtonHtml() {
+        var s = new WaCopyButton().setValue("Text to copy").toString(true);
 
         System.out.println(s);
 
@@ -21,11 +17,8 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithFromHtml()
-    {
-        var s = new WaCopyButton()
-                .setFrom("myInput")
-                .toString(true);
+    public void testRenderCopyButtonWithFromHtml() {
+        var s = new WaCopyButton().setFrom("myInput").toString(true);
 
         System.out.println(s);
 
@@ -33,8 +26,7 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithCustomLabelsHtml()
-    {
+    public void testRenderCopyButtonWithCustomLabelsHtml() {
         var s = new WaCopyButton()
                 .setValue("Text to copy")
                 .setCopyLabel("Click to copy")
@@ -44,12 +36,13 @@ public class WaCopyButtonTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-copy-button copy-label=\"Click to copy\" error-label=\"Failed to copy\" success-label=\"Copied!\" value=\"Text to copy\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-copy-button copy-label=\"Click to copy\" error-label=\"Failed to copy\" success-label=\"Copied!\" value=\"Text to copy\">"));
     }
 
     @Test
-    public void testRenderCopyButtonWithCustomIconsHtml()
-    {
+    public void testRenderCopyButtonWithCustomIconsHtml() {
         var copyIcon = new WaIcon<>().setName("copy");
         var successIcon = new WaIcon<>().setName("check");
         var errorIcon = new WaIcon<>().setName("exclamation-circle");
@@ -69,8 +62,7 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithTooltipPlacementHtml()
-    {
+    public void testRenderCopyButtonWithTooltipPlacementHtml() {
         var s = new WaCopyButton()
                 .setValue("Text to copy")
                 .setTooltipPlacement("right")
@@ -82,8 +74,7 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithFeedbackDurationHtml()
-    {
+    public void testRenderCopyButtonWithFeedbackDurationHtml() {
         var s = new WaCopyButton()
                 .setValue("Text to copy")
                 .setFeedbackDuration(5000)
@@ -95,12 +86,8 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithDisabledHtml()
-    {
-        var s = new WaCopyButton()
-                .setValue("Text to copy")
-                .setDisabled(true)
-                .toString(true);
+    public void testRenderCopyButtonWithDisabledHtml() {
+        var s = new WaCopyButton().setValue("Text to copy").setDisabled(true).toString(true);
 
         System.out.println(s);
 
@@ -108,8 +95,7 @@ public class WaCopyButtonTest
     }
 
     @Test
-    public void testRenderCopyButtonWithAllAttributesHtml()
-    {
+    public void testRenderCopyButtonWithAllAttributesHtml() {
         var copyIcon = new WaIcon<>().setName("copy");
         var successIcon = new WaIcon<>().setName("check");
         var errorIcon = new WaIcon<>().setName("exclamation-circle");

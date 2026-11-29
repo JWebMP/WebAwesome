@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components;
 /**
  * Defines the possible sizes for components.
  */
-public enum Size
-{
+public enum Size {
     /**
      * Small size
      */
@@ -32,8 +31,7 @@ public enum Size
     Xl;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase(java.util.Locale.ROOT);
     }
 }

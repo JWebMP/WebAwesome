@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.checkbox;
 
-
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
@@ -47,8 +46,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaCheckboxGroupDirective", reference = "angular-awesome")
 @NgImportModule("WaCheckboxGroupDirective")
-public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * The group label. Also available as a {@code label} slot. Required for accessibility.
      */
@@ -94,28 +93,24 @@ public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J> 
      * Default constructor for the WaCheckboxGroup class.
      * Initializes the component with a default tag of {@code wa-checkbox-group}.
      */
-    public WaCheckboxGroup()
-    {
+    public WaCheckboxGroup() {
         setTag("wa-checkbox-group");
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setOrientation(CheckboxGroupOrientation orientation)
-    {
+    public J setOrientation(CheckboxGroupOrientation orientation) {
         this.orientation = orientation;
         return (J) this;
     }
@@ -128,51 +123,39 @@ public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J> 
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J setOrientation(String orientation)
-    {
-        if (Strings.isNullOrEmpty(orientation))
-        {
+    public J setOrientation(String orientation) {
+        if (Strings.isNullOrEmpty(orientation)) {
             this.orientation = null;
-        }
-        else if ("horizontal".equalsIgnoreCase(orientation))
-        {
+        } else if ("horizontal".equalsIgnoreCase(orientation)) {
             this.orientation = CheckboxGroupOrientation.Horizontal;
-        }
-        else if ("vertical".equalsIgnoreCase(orientation))
-        {
+        } else if ("vertical".equalsIgnoreCase(orientation)) {
             this.orientation = CheckboxGroupOrientation.Vertical;
-        }
-        else
-        {
+        } else {
             this.orientation = null;
         }
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
@@ -184,8 +167,7 @@ public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J> 
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J setStyleGap(String styleGap)
-    {
+    public J setStyleGap(String styleGap) {
         this.styleGap = styleGap;
         return (J) this;
     }
@@ -194,47 +176,35 @@ public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J> 
      * Initializes the component, adding the attributes and styles.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(label))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(hint))
-            {
+            if (!Strings.isNullOrEmpty(hint)) {
                 addAttribute("hint", hint);
             }
-            if (orientation != null)
-            {
+            if (orientation != null) {
                 addAttribute("orientation", orientation.toString());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.name()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.name().toLowerCase());
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
 
             // Add CSS custom properties if specified
-            if (!Strings.isNullOrEmpty(styleGap))
-            {
+            if (!Strings.isNullOrEmpty(styleGap)) {
                 addStyle("--gap", styleGap);
             }
         }
         super.init();
     }
 }
-

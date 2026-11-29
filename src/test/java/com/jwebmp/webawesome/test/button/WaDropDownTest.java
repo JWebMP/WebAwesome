@@ -9,21 +9,16 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaDropDownTest
-{
+public class WaDropDownTest {
     @Test
-    public void testRenderBasicDropDownHtml()
-    {
+    public void testRenderBasicDropDownHtml() {
         WaButton button = new WaButton("Dropdown");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
         content.add(new Paragraph<>("Item 2"));
         content.add(new Paragraph<>("Item 3"));
 
-        var s = new WaDropDown()
-                .setButton(button)
-                .setContent(content)
-                .toString(true);
+        var s = new WaDropDown().setButton(button).setContent(content).toString(true);
 
         System.out.println(s);
 
@@ -38,8 +33,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderDropDownWithPlacementHtml()
-    {
+    public void testRenderDropDownWithPlacementHtml() {
         WaButton button = new WaButton("Placement");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -64,8 +58,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderDropDownWithDistanceAndSkiddingHtml()
-    {
+    public void testRenderDropDownWithDistanceAndSkiddingHtml() {
         WaButton button = new WaButton("Offset");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -92,8 +85,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderDisabledDropDownHtml()
-    {
+    public void testRenderDisabledDropDownHtml() {
         WaButton button = new WaButton("Disabled");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -118,8 +110,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderStayOpenOnSelectDropDownHtml()
-    {
+    public void testRenderStayOpenOnSelectDropDownHtml() {
         WaButton button = new WaButton("Stay Open");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -144,8 +135,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderSyncDropDownHtml()
-    {
+    public void testRenderSyncDropDownHtml() {
         WaButton button = new WaButton("Sync Width");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -170,8 +160,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderCustomStyledDropDownHtml()
-    {
+    public void testRenderCustomStyledDropDownHtml() {
         WaButton button = new WaButton("Custom Style");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -196,8 +185,7 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testRenderValueDropDownHtml()
-    {
+    public void testRenderValueDropDownHtml() {
         WaButton button = new WaButton("Select Item");
         DivSimple<?> content = new DivSimple<>();
         Paragraph<?> item1 = new Paragraph<>("Item 1");
@@ -233,14 +221,12 @@ public class WaDropDownTest
     }
 
     @Test
-    public void testCreateStaticMethodDropDownHtml()
-    {
+    public void testCreateStaticMethodDropDownHtml() {
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
         content.add(new Paragraph<>("Item 2"));
 
-        var s = WaDropDown.create("Static Create", content)
-                          .toString(true);
+        var s = WaDropDown.create("Static Create", content).toString(true);
 
         System.out.println(s);
 
@@ -252,10 +238,9 @@ public class WaDropDownTest
         assertTrue(s.contains("Item 1"));
         assertTrue(s.contains("Item 2"));
     }
-    
+
     @Test
-    public void testRenderDropDownWithEventHandlersHtml()
-    {
+    public void testRenderDropDownWithEventHandlersHtml() {
         WaButton button = new WaButton("Events");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));
@@ -286,10 +271,9 @@ public class WaDropDownTest
         assertTrue(s.contains("Item 1"));
         assertTrue(s.contains("Item 2"));
     }
-    
+
     @Test
-    public void testRenderDropDownWithNgModelBindingHtml()
-    {
+    public void testRenderDropDownWithNgModelBindingHtml() {
         WaButton button = new WaButton("Binding");
         DivSimple<?> content = new DivSimple<>();
         content.add(new Paragraph<>("Item 1"));

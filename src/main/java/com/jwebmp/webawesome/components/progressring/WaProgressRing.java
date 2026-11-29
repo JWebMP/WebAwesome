@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.progressring;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TransitionTokenCapable;
 import com.google.common.base.Strings;
@@ -56,8 +55,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaProgressRingDirective", reference = "angular-awesome")
 @NgImportModule("WaProgressRingDirective")
-public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     private Number value;
     private String trackWidth;
     private String indicatorWidth;
@@ -74,8 +73,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * Default constructor for the WaProgressRing class.
      * Initializes the component with a default tag of `wa-progress-ring`.
      */
-    public WaProgressRing()
-    {
+    public WaProgressRing() {
         setTag("wa-progress-ring");
     }
 
@@ -86,8 +84,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setValue(Number value)
-    {
+    public J setValue(Number value) {
         this.value = value;
         return (J) this;
     }
@@ -99,8 +96,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setTrackWidth(String trackWidth)
-    {
+    public J setTrackWidth(String trackWidth) {
         this.trackWidth = trackWidth;
         return (J) this;
     }
@@ -112,8 +108,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setIndicatorWidth(String indicatorWidth)
-    {
+    public J setIndicatorWidth(String indicatorWidth) {
         this.indicatorWidth = indicatorWidth;
         return (J) this;
     }
@@ -125,8 +120,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setTrackColor(String trackColor)
-    {
+    public J setTrackColor(String trackColor) {
         this.trackColor = trackColor;
         return (J) this;
     }
@@ -138,8 +132,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setIndicatorColor(String indicatorColor)
-    {
+    public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
     }
@@ -151,8 +144,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
@@ -164,8 +156,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setSize(String size)
-    {
+    public J setSize(String size) {
         this.size = size;
         return (J) this;
     }
@@ -177,8 +168,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setIndicatorTransitionDuration(String indicatorTransitionDuration)
-    {
+    public J setIndicatorTransitionDuration(String indicatorTransitionDuration) {
         this.indicatorTransitionDuration = indicatorTransitionDuration;
         return (J) this;
     }
@@ -190,8 +180,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
@@ -203,8 +192,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
@@ -216,8 +204,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * @return The current instance of WaProgressRing for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setPrefix(IComponentHierarchyBase<?, ?> prefix)
-    {
+    public J setPrefix(IComponentHierarchyBase<?, ?> prefix) {
         this.prefix = prefix;
         return (J) this;
     }
@@ -227,54 +214,40 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      * Adds the attributes and styles to the component.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", value.toString());
             }
-            if (!Strings.isNullOrEmpty(trackWidth))
-            {
+            if (!Strings.isNullOrEmpty(trackWidth)) {
                 addStyle("--track-width", trackWidth);
             }
-            if (!Strings.isNullOrEmpty(indicatorWidth))
-            {
+            if (!Strings.isNullOrEmpty(indicatorWidth)) {
                 addStyle("--indicator-width", indicatorWidth);
             }
-            if (trackColor != null)
-            {
+            if (trackColor != null) {
                 addStyle("--track-color", trackColor);
             }
-            if (indicatorColor != null)
-            {
+            if (indicatorColor != null) {
                 addStyle("--indicator-color", indicatorColor);
             }
-            if (!Strings.isNullOrEmpty(size))
-            {
+            if (!Strings.isNullOrEmpty(size)) {
                 addStyle("--size", size);
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(indicatorTransitionDuration))
-            {
+            if (!Strings.isNullOrEmpty(indicatorTransitionDuration)) {
                 addStyle("--indicator-transition-duration", indicatorTransitionDuration);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("focus", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("blur", blurEvent);
             }
-            if (prefix != null)
-            {
-                prefix.asAttributeBase()
-                      .addAttribute("slot", "prefix");
+            if (prefix != null) {
+                prefix.asAttributeBase().addAttribute("slot", "prefix");
                 add(prefix);
             }
         }
@@ -290,8 +263,7 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J> im
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[value]", variableName);
         addAttribute("(valueChange)", variableName + " = $event");
         return (J) this;

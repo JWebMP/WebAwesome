@@ -9,13 +9,11 @@ import com.jwebmp.core.base.html.DivSimple;
  * JWebMP-friendly way while keeping to the docs' guidance (CSS custom properties and utility classes).
  */
 public class WaGrid<J extends WaGrid<J>> extends DivSimple<J>
-        implements GapCapable<J>, SplitCapable<J>, SpaceTokenCapable<J>
-{
+        implements GapCapable<J>, SplitCapable<J>, SpaceTokenCapable<J> {
     /**
      * Creates a grid container with the wa-grid class.
      */
-    public WaGrid()
-    {
+    public WaGrid() {
         addClass("wa-grid");
     }
 
@@ -26,8 +24,7 @@ public class WaGrid<J extends WaGrid<J>> extends DivSimple<J>
      * @param size The size token or CSS length value
      * @return this
      */
-    public @org.jspecify.annotations.NonNull J setMinColumnSize(String size)
-    {
+    public @org.jspecify.annotations.NonNull J setMinColumnSize(String size) {
         addStyle("--min-column-size", size);
         return (J) this;
     }
@@ -38,8 +35,7 @@ public class WaGrid<J extends WaGrid<J>> extends DivSimple<J>
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public J spanFullRow()
-    {
+    public J spanFullRow() {
         addClass("wa-span-grid");
         return (J) this;
     }

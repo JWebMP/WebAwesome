@@ -6,13 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaQRCodeTest
-{
+public class WaQRCodeTest {
     @Test
-    public void testRenderBasicQRCodeHtml()
-    {
-        var qrCode = new WaQRCode<>()
-                .setValue("https://example.com");
+    public void testRenderBasicQRCodeHtml() {
+        var qrCode = new WaQRCode<>().setValue("https://example.com");
 
         var html = qrCode.toString(true);
         System.out.println(html);
@@ -22,8 +19,7 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithCustomStylingHtml()
-    {
+    public void testRenderQRCodeWithCustomStylingHtml() {
         var qrCode = new WaQRCode<>()
                 .setValue("https://example.com")
                 .setSize("200")
@@ -43,11 +39,8 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithErrorCorrectionHtml()
-    {
-        var qrCode = new WaQRCode<>()
-                .setValue("https://example.com")
-                .setErrorCorrection("H");
+    public void testRenderQRCodeWithErrorCorrectionHtml() {
+        var qrCode = new WaQRCode<>().setValue("https://example.com").setErrorCorrection("H");
 
         var html = qrCode.toString(true);
         System.out.println(html);
@@ -58,11 +51,8 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithLabelHtml()
-    {
-        var qrCode = new WaQRCode<>()
-                .setValue("https://example.com")
-                .setLabel("Scan to visit our website");
+    public void testRenderQRCodeWithLabelHtml() {
+        var qrCode = new WaQRCode<>().setValue("https://example.com").setLabel("Scan to visit our website");
 
         var html = qrCode.toString(true);
         System.out.println(html);
@@ -73,8 +63,7 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithEventsHtml()
-    {
+    public void testRenderQRCodeWithEventsHtml() {
         var qrCode = new WaQRCode<>()
                 .setValue("https://example.com")
                 .setFocusEvent("onFocus()")
@@ -90,13 +79,10 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithPrefixSlotHtml()
-    {
+    public void testRenderQRCodeWithPrefixSlotHtml() {
         var icon = new WaIcon<>().setName("qrcode");
 
-        var qrCode = new WaQRCode<>()
-                .setValue("https://example.com")
-                .setPrefix(icon);
+        var qrCode = new WaQRCode<>().setValue("https://example.com").setPrefix(icon);
 
         var html = qrCode.toString(true);
         System.out.println(html);
@@ -107,10 +93,8 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithBindingHtml()
-    {
-        var qrCode = new WaQRCode<>()
-                .bind("qrCodeValue");
+    public void testRenderQRCodeWithBindingHtml() {
+        var qrCode = new WaQRCode<>().bind("qrCodeValue");
 
         var html = qrCode.toString(true);
         System.out.println(html);
@@ -120,10 +104,8 @@ public class WaQRCodeTest
     }
 
     @Test
-    public void testRenderQRCodeWithTwoWayBindingHtml()
-    {
-        var qrCode = new WaQRCode<>()
-                .bind("qrCodeValue");
+    public void testRenderQRCodeWithTwoWayBindingHtml() {
+        var qrCode = new WaQRCode<>().bind("qrCodeValue");
 
         var html = qrCode.toString(true);
         System.out.println(html);

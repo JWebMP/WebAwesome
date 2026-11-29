@@ -10,11 +10,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaTimeInputTest
-{
+class WaTimeInputTest {
     @Test
-    void rendersTimeInputWithAttributes()
-    {
+    void rendersTimeInputWithAttributes() {
         Page<?> p = new Page<>();
         WaTimeInput<?> ti = new WaTimeInput<>("Start time")
                 .setValue("09:30:00")
@@ -40,15 +38,13 @@ class WaTimeInputTest
     }
 
     @Test
-    void longFormSizeStaysValid()
-    {
+    void longFormSizeStaysValid() {
         String html = new WaTimeInput<>().setSize(TimeInputSize.Small).toString(true);
         assertTrue(html.contains("size=\"small\""));
     }
 
     @Test
-    void rendersBooleanAttributesAndCssProps()
-    {
+    void rendersBooleanAttributesAndCssProps() {
         Page<?> p = new Page<>();
         WaTimeInput<?> ti = new WaTimeInput<>()
                 .setDisabled(true)
@@ -79,14 +75,12 @@ class WaTimeInputTest
      * Checks for the presence of a boolean attribute regardless of whether the engine renders it
      * bare ({@code disabled}) or with an empty value ({@code disabled=""}).
      */
-    private static boolean hasAttr(String html, String name)
-    {
+    private static boolean hasAttr(String html, String name) {
         return html.matches("(?s).*\\s" + java.util.regex.Pattern.quote(name) + "(\\s|>|=).*");
     }
 
     @Test
-    void rendersEventsAndSlots()
-    {
+    void rendersEventsAndSlots() {
         String html = new WaTimeInput<>()
                 .setChangeEvent("onChange($event)")
                 .setClearEvent("onClear()")
@@ -104,12 +98,8 @@ class WaTimeInputTest
     }
 
     @Test
-    void supportsNgModelBinding()
-    {
+    void supportsNgModelBinding() {
         String html = new WaTimeInput<>().bind("startTime").toString(true);
         assertTrue(html.contains("[(ngModel)]=\"startTime\""));
     }
 }
-
-
-

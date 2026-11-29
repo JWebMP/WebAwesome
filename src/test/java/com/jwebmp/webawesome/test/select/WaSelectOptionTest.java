@@ -5,22 +5,17 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaSelectOptionTest
-{
+public class WaSelectOptionTest {
     @Test
-    public void testRenderBasicOptionHtml()
-    {
-        var s = new WaSelectOption<>()
-                .setValue("option1")
-                .toString(true);
+    public void testRenderBasicOptionHtml() {
+        var s = new WaSelectOption<>().setValue("option1").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-option value=\"option1\"></wa-option>", s);
     }
 
     @Test
-    public void testRenderOptionWithCurrentTextColorHtml()
-    {
+    public void testRenderOptionWithCurrentTextColorHtml() {
         var s = new WaSelectOption<>()
                 .setValue("option1")
                 .setCurrentTextColor("#0066cc")
@@ -32,19 +27,15 @@ public class WaSelectOptionTest
     }
 
     @Test
-    public void testCurrentTextColorOmittedWhenUnset()
-    {
-        var s = new WaSelectOption<>()
-                .setValue("option1")
-                .toString(true);
+    public void testCurrentTextColorOmittedWhenUnset() {
+        var s = new WaSelectOption<>().setValue("option1").toString(true);
         System.out.println(s);
 
         assertFalse(s.contains("--current-text-color"));
     }
 
     @Test
-    public void testCurrentTextColorWithOtherCssVariablesHtml()
-    {
+    public void testCurrentTextColorWithOtherCssVariablesHtml() {
         var s = new WaSelectOption<>()
                 .setValue("option1")
                 .setTextColorCurrent("#111111")

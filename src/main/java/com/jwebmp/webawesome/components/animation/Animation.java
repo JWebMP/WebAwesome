@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components.animation;
 
-public enum Animation
-{
+public enum Animation {
     bounce,
     flash,
     pulse,
@@ -114,5 +113,4 @@ public enum Animation
     jackInTheBox,
     rollIn,
     rollOut,
-
 }

@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.animation;
 /**
  * Defines how the animation applies styles to its target before and after its execution.
  */
-public enum FillMode
-{
+public enum FillMode {
     /**
      * The animation will not apply any styles to the target before or after it executes.
      */

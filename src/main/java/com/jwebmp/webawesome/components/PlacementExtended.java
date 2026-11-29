@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components;
 
-public enum PlacementExtended
-{
+public enum PlacementExtended {
     Start,
     Top_Start,
     Bottom_Start,
@@ -12,8 +11,7 @@ public enum PlacementExtended
     Bottom;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return super.toString().toLowerCase().replace('_', '-');
     }
 }

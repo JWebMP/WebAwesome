@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.components.textarea;
  * Represents the resize behavior options for the WaTextArea component.
  * Possible values are: 'none', 'vertical', 'horizontal', 'both', 'auto'.
  */
-public enum TextAreaResize
-{
+public enum TextAreaResize {
     None,
     Vertical,
     Horizontal,
@@ -13,8 +12,7 @@ public enum TextAreaResize
     Auto;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

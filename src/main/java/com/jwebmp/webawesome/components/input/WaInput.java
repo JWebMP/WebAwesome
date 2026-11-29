@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.input;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -19,8 +18,12 @@ import lombok.Setter;
 @Getter
 @NgImportReference(value = "WaInputDirective", reference = "angular-awesome")
 @NgImportModule("WaInputDirective")
-public class WaInput<J extends WaInput<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TypographyTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaInput<J extends WaInput<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                FocusTokenCapable<J>,
+                TypographyTokenCapable<J>,
+                ComponentGroupTokenCapable<J> {
     /**
      * The input type (text, password, email, number, etc.)
      */
@@ -213,8 +216,7 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J> implements Borde
     /**
      * Creates a new WaInput component
      */
-    public WaInput()
-    {
+    public WaInput() {
         setTag("wa-input");
     }
 
@@ -223,8 +225,7 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J> implements Borde
      *
      * @param label The label text
      */
-    public WaInput(String label)
-    {
+    public WaInput(String label) {
         this();
         this.label = label;
     }
@@ -235,226 +236,168 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J> implements Borde
      * @param label The label text
      * @param type  The input type
      */
-    public WaInput(String label, String type)
-    {
+    public WaInput(String label, String type) {
         this(label);
         this.type = type;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (type != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (type != null) {
                 addAttribute("type", type);
             }
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value);
-            }
-            else if (defaultValue != null)
-            {
+            } else if (defaultValue != null) {
                 // Use defaultValue when value is not explicitly set
                 addAttribute("value", defaultValue);
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (pill != null && pill)
-            {
+            if (pill != null && pill) {
                 addAttribute("pill", "");
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (clearable != null && clearable)
-            {
+            if (clearable != null && clearable) {
                 addAttribute("clearable", "");
             }
-            if (placeholder != null)
-            {
+            if (placeholder != null) {
                 addAttribute("placeholder", placeholder);
             }
-            if (getName() != null && !getName().isEmpty())
-            {
+            if (getName() != null && !getName().isEmpty()) {
                 String defaultName = getClass().getName().replace('.', '_');
-                if (!getName().equals(defaultName))
-                {
+                if (!getName().equals(defaultName)) {
                     addAttribute("name", getName());
                 }
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (passwordToggle != null && passwordToggle)
-            {
+            if (passwordToggle != null && passwordToggle) {
                 addAttribute("password-toggle", "");
             }
-            if (passwordVisible != null && passwordVisible)
-            {
+            if (passwordVisible != null && passwordVisible) {
                 addAttribute("password-visible", "");
             }
-            if (noSpinButtons != null && noSpinButtons)
-            {
+            if (noSpinButtons != null && noSpinButtons) {
                 addAttribute("without-spin-buttons", "");
             }
-            if (form != null)
-            {
+            if (form != null) {
                 addAttribute("form", form);
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (pattern != null)
-            {
+            if (pattern != null) {
                 addAttribute("pattern", pattern);
             }
-            if (minlength != null)
-            {
+            if (minlength != null) {
                 addAttribute("minlength", minlength);
             }
-            if (maxlength != null)
-            {
+            if (maxlength != null) {
                 addAttribute("maxlength", maxlength);
             }
-            if (min != null)
-            {
+            if (min != null) {
                 addAttribute("min", min);
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", max);
             }
-            if (step != null)
-            {
+            if (step != null) {
                 addAttribute("step", step);
             }
-            if (autocapitalize != null)
-            {
+            if (autocapitalize != null) {
                 addAttribute("autocapitalize", autocapitalize);
             }
-            if (autocorrect != null)
-            {
+            if (autocorrect != null) {
                 addAttribute("autocorrect", autocorrect);
             }
-            if (autocomplete != null)
-            {
+            if (autocomplete != null) {
                 addAttribute("autocomplete", autocomplete);
             }
-            if (autofocus != null && autofocus)
-            {
+            if (autofocus != null && autofocus) {
                 addAttribute("autofocus", "");
             }
-            if (enterkeyhint != null)
-            {
+            if (enterkeyhint != null) {
                 addAttribute("enterkeyhint", enterkeyhint);
             }
-            if (spellcheck != null)
-            {
+            if (spellcheck != null) {
                 addAttribute("spellcheck", spellcheck.toString());
             }
-            if (inputmode != null)
-            {
+            if (inputmode != null) {
                 addAttribute("inputmode", inputmode);
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
-            if (backgroundColor != null)
-            {
+            if (backgroundColor != null) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (borderColor != null)
-            {
+            if (borderColor != null) {
                 addStyle("--border-color", borderColor);
             }
-            if (borderWidth != null)
-            {
+            if (borderWidth != null) {
                 addStyle("--border-width", borderWidth);
             }
-            if (boxShadow != null)
-            {
+            if (boxShadow != null) {
                 addStyle("--box-shadow", boxShadow);
             }
 
             // Append slot components if provided
-            if (labelSlot != null)
-            {
-                labelSlot.asAttributeBase()
-                         .addAttribute("slot", "label");
+            if (labelSlot != null) {
+                labelSlot.asAttributeBase().addAttribute("slot", "label");
                 add(labelSlot);
             }
-            if (start != null)
-            {
-                start.asAttributeBase()
-                     .addAttribute("slot", "start");
+            if (start != null) {
+                start.asAttributeBase().addAttribute("slot", "start");
                 add(start);
             }
-            if (end != null)
-            {
-                end.asAttributeBase()
-                   .addAttribute("slot", "end");
+            if (end != null) {
+                end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
-            if (clearIcon != null)
-            {
-                clearIcon.asAttributeBase()
-                         .addAttribute("slot", "clear-icon");
+            if (clearIcon != null) {
+                clearIcon.asAttributeBase().addAttribute("slot", "clear-icon");
                 add(clearIcon);
             }
-            if (showPasswordIcon != null)
-            {
-                showPasswordIcon.asAttributeBase()
-                                .addAttribute("slot", "show-password-icon");
+            if (showPasswordIcon != null) {
+                showPasswordIcon.asAttributeBase().addAttribute("slot", "show-password-icon");
                 add(showPasswordIcon);
             }
-            if (hidePasswordIcon != null)
-            {
-                hidePasswordIcon.asAttributeBase()
-                                .addAttribute("slot", "hide-password-icon");
+            if (hidePasswordIcon != null) {
+                hidePasswordIcon.asAttributeBase().addAttribute("slot", "hide-password-icon");
                 add(hidePasswordIcon);
             }
-            if (hintSlot != null)
-            {
-                hintSlot.asAttributeBase()
-                        .addAttribute("slot", "hint");
+            if (hintSlot != null) {
+                hintSlot.asAttributeBase().addAttribute("slot", "hint");
                 add(hintSlot);
             }
         }
         super.init();
     }
 
-    public @org.jspecify.annotations.NonNull J setType(String type)
-    {
+    public @org.jspecify.annotations.NonNull J setType(String type) {
         this.type = type;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setValue(String value)
-    {
+    public @org.jspecify.annotations.NonNull J setValue(String value) {
         this.value = value;
         return (J) this;
     }
@@ -462,256 +405,214 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J> implements Borde
     /**
      * Sets the default value (used when value is not explicitly set)
      */
-    public @org.jspecify.annotations.NonNull J setDefaultValue(String defaultValue)
-    {
+    public @org.jspecify.annotations.NonNull J setDefaultValue(String defaultValue) {
         this.defaultValue = defaultValue;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setSize(InputSize size)
-    {
+    public @org.jspecify.annotations.NonNull J setSize(InputSize size) {
         this.size = size;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setAppearance(InputAppearance appearance)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearance(InputAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setPill(Boolean pill)
-    {
+    public @org.jspecify.annotations.NonNull J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setLabel(String label)
-    {
+    public @org.jspecify.annotations.NonNull J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setHint(String hint)
-    {
+    public @org.jspecify.annotations.NonNull J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setWithLabel(Boolean withLabel)
-    {
+    public @org.jspecify.annotations.NonNull J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setWithHint(Boolean withHint)
-    {
+    public @org.jspecify.annotations.NonNull J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setClearable(Boolean clearable)
-    {
+    public @org.jspecify.annotations.NonNull J setClearable(Boolean clearable) {
         this.clearable = clearable;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setPlaceholder(String placeholder)
-    {
+    public @org.jspecify.annotations.NonNull J setPlaceholder(String placeholder) {
         this.placeholder = placeholder;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly)
-    {
+    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setPasswordToggle(Boolean passwordToggle)
-    {
+    public @org.jspecify.annotations.NonNull J setPasswordToggle(Boolean passwordToggle) {
         this.passwordToggle = passwordToggle;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setPasswordVisible(Boolean passwordVisible)
-    {
+    public @org.jspecify.annotations.NonNull J setPasswordVisible(Boolean passwordVisible) {
         this.passwordVisible = passwordVisible;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setNoSpinButtons(Boolean noSpinButtons)
-    {
+    public @org.jspecify.annotations.NonNull J setNoSpinButtons(Boolean noSpinButtons) {
         this.noSpinButtons = noSpinButtons;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setForm(String form)
-    {
+    public @org.jspecify.annotations.NonNull J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setRequired(Boolean required)
-    {
+    public @org.jspecify.annotations.NonNull J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setPattern(String pattern)
-    {
+    public @org.jspecify.annotations.NonNull J setPattern(String pattern) {
         this.pattern = pattern;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setMinlength(String minlength)
-    {
+    public @org.jspecify.annotations.NonNull J setMinlength(String minlength) {
         this.minlength = minlength;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setMaxlength(String maxlength)
-    {
+    public @org.jspecify.annotations.NonNull J setMaxlength(String maxlength) {
         this.maxlength = maxlength;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setMin(String min)
-    {
+    public @org.jspecify.annotations.NonNull J setMin(String min) {
         this.min = min;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setMax(String max)
-    {
+    public @org.jspecify.annotations.NonNull J setMax(String max) {
         this.max = max;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setStep(String step)
-    {
+    public @org.jspecify.annotations.NonNull J setStep(String step) {
         this.step = step;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setAutocapitalize(String autocapitalize)
-    {
+    public @org.jspecify.annotations.NonNull J setAutocapitalize(String autocapitalize) {
         this.autocapitalize = autocapitalize;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setAutocorrect(String autocorrect)
-    {
+    public @org.jspecify.annotations.NonNull J setAutocorrect(String autocorrect) {
         this.autocorrect = autocorrect;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setAutocomplete(String autocomplete)
-    {
+    public @org.jspecify.annotations.NonNull J setAutocomplete(String autocomplete) {
         this.autocomplete = autocomplete;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setAutofocus(Boolean autofocus)
-    {
+    public @org.jspecify.annotations.NonNull J setAutofocus(Boolean autofocus) {
         this.autofocus = autofocus;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setEnterkeyhint(String enterkeyhint)
-    {
+    public @org.jspecify.annotations.NonNull J setEnterkeyhint(String enterkeyhint) {
         this.enterkeyhint = enterkeyhint;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setSpellcheck(Boolean spellcheck)
-    {
+    public @org.jspecify.annotations.NonNull J setSpellcheck(Boolean spellcheck) {
         this.spellcheck = spellcheck;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setInputmode(String inputmode)
-    {
+    public @org.jspecify.annotations.NonNull J setInputmode(String inputmode) {
         this.inputmode = inputmode;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setBackgroundColor(String backgroundColor)
-    {
+    public @org.jspecify.annotations.NonNull J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setBorderColor(String borderColor)
-    {
+    public @org.jspecify.annotations.NonNull J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setBorderWidth(String borderWidth)
-    {
+    public @org.jspecify.annotations.NonNull J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setBoxShadow(String boxShadow)
-    {
+    public @org.jspecify.annotations.NonNull J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
     // Slot setters
-    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot) {
         this.labelSlot = labelSlot;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    public @org.jspecify.annotations.NonNull J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    public @org.jspecify.annotations.NonNull J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setClearIcon(IComponentHierarchyBase<?, ?> clearIcon)
-    {
+    public @org.jspecify.annotations.NonNull J setClearIcon(IComponentHierarchyBase<?, ?> clearIcon) {
         this.clearIcon = clearIcon;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setShowPasswordIcon(IComponentHierarchyBase<?, ?> showPasswordIcon)
-    {
+    public @org.jspecify.annotations.NonNull J setShowPasswordIcon(IComponentHierarchyBase<?, ?> showPasswordIcon) {
         this.showPasswordIcon = showPasswordIcon;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setHidePasswordIcon(IComponentHierarchyBase<?, ?> hidePasswordIcon)
-    {
+    public @org.jspecify.annotations.NonNull J setHidePasswordIcon(IComponentHierarchyBase<?, ?> hidePasswordIcon) {
         this.hidePasswordIcon = hidePasswordIcon;
         return (J) this;
     }
 
-    public @org.jspecify.annotations.NonNull J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot) {
         this.hintSlot = hintSlot;
         return (J) this;
     }
 
     @Override
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         return addAttribute("[(ngModel)]", variableName);
     }
 }

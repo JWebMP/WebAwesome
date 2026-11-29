@@ -67,8 +67,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaIconDirective", reference = "angular-awesome")
 @NgImportModule("WaIconDirective")
-public class WaIcon<J extends WaIcon<J>> extends DivSimple<J> implements IIcon<GlobalChildren, J>
-{
+public class WaIcon<J extends WaIcon<J>> extends DivSimple<J> implements IIcon<GlobalChildren, J> {
     /**
      * Font Awesome family (e.g., classic, brands).
      */
@@ -165,139 +164,148 @@ public class WaIcon<J extends WaIcon<J>> extends DivSimple<J> implements IIcon<G
     private IconCanvas canvas;
 
     @SuppressWarnings("unchecked")
-    public J setFamily(String family)
-    {
+    public J setFamily(String family) {
         this.family = family;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLibrary(String library)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLibrary(String library) {
         this.library = library;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSrc(String src)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSrc(String src) {
         this.src = src;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPrimaryColor(String primaryColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPrimaryColor(String primaryColor) {
         this.primaryColor = primaryColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPrimaryOpacity(Double primaryOpacity)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPrimaryOpacity(Double primaryOpacity) {
         this.primaryOpacity = primaryOpacity;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSecondaryColor(String secondaryColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSecondaryColor(String secondaryColor) {
         this.secondaryColor = secondaryColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSecondaryOpacity(Double secondaryOpacity)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSecondaryOpacity(Double secondaryOpacity) {
         this.secondaryOpacity = secondaryOpacity;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFixedWidth(Boolean fixedWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFixedWidth(Boolean fixedWidth) {
         this.fixedWidth = fixedWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setVariant(IconVariant variant)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVariant(IconVariant variant) {
         this.variant = variant;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutoWidth(Boolean autoWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutoWidth(Boolean autoWidth) {
         this.autoWidth = autoWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSwapOpacity(Boolean swapOpacity)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSwapOpacity(Boolean swapOpacity) {
         this.swapOpacity = swapOpacity;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRotate(Integer rotate)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRotate(Integer rotate) {
         this.rotate = rotate;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFlip(IconFlip flip)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFlip(IconFlip flip) {
         this.flip = flip;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAnimation(String animation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAnimation(String animation) {
         this.animation = animation;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCanvas(IconCanvas canvas)
-    {
+    public J setCanvas(IconCanvas canvas) {
         this.canvas = canvas;
         return (J) this;
     }
 
-    public WaIcon()
-    {
+    public WaIcon() {
         setTag("wa-icon");
     }
 
-    public WaIcon(String iconName)
-    {
+    public WaIcon(String iconName) {
         this();
         setName(iconName);
     }
 
-    public WaIcon(String iconName, String family)
-    {
+    public WaIcon(String iconName, String family) {
         this();
         setName(iconName);
         setFamily(family);
     }
 
-    public WaIcon(String iconName, IconFamily family)
-    {
+    public WaIcon(String iconName, IconFamily family) {
         this();
         setName(iconName);
         setFamily(family.toString());
     }
 
-    public WaIcon(String iconName, String family, IconVariant variant)
-    {
+    public WaIcon(String iconName, String family, IconVariant variant) {
         this();
         setName(iconName);
         setFamily(family);
         setVariant(variant);
     }
 
-    public WaIcon(String iconName, IconFamily family, IconVariant variant)
-    {
+    public WaIcon(String iconName, IconFamily family, IconVariant variant) {
         this();
         setName(iconName);
         setFamily(family.toString());
@@ -305,100 +313,75 @@ public class WaIcon<J extends WaIcon<J>> extends DivSimple<J> implements IIcon<G
     }
 
     @Override
-    public String getClassName()
-    {
+    public String getClassName() {
         return "";
     }
 
     @Override
-    public IComponentHierarchyBase<?, ?> getIconComponent()
-    {
+    public IComponentHierarchyBase<?, ?> getIconComponent() {
         return new WaIcon();
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(family))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(family)) {
                 addAttribute("family", family);
             }
-            if (!Strings.isNullOrEmpty(getName()) && Strings.isNullOrEmpty(src))
-            {
+            if (!Strings.isNullOrEmpty(getName()) && Strings.isNullOrEmpty(src)) {
                 addAttribute("name", getName());
             }
-            if (!Strings.isNullOrEmpty(library))
-            {
+            if (!Strings.isNullOrEmpty(library)) {
                 addAttribute("library", library);
             }
-            if (!Strings.isNullOrEmpty(src))
-            {
+            if (!Strings.isNullOrEmpty(src)) {
                 addAttribute("src", src);
             }
-            if (!Strings.isNullOrEmpty(color))
-            {
+            if (!Strings.isNullOrEmpty(color)) {
                 addStyle("color", color);
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(primaryColor))
-            {
+            if (!Strings.isNullOrEmpty(primaryColor)) {
                 addStyle("--primary-color", primaryColor);
             }
-            if (primaryOpacity != null)
-            {
+            if (primaryOpacity != null) {
                 addStyle("--primary-opacity", primaryOpacity + "");
             }
-            if (!Strings.isNullOrEmpty(secondaryColor))
-            {
+            if (!Strings.isNullOrEmpty(secondaryColor)) {
                 addStyle("--secondary-color", secondaryColor);
             }
-            if (secondaryOpacity != null)
-            {
+            if (secondaryOpacity != null) {
                 addStyle("--secondary-opacity", secondaryOpacity + "");
             }
-            if (!Strings.isNullOrEmpty(fontSize))
-            {
+            if (!Strings.isNullOrEmpty(fontSize)) {
                 addStyle("font-size", fontSize);
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (variant != null)
-            {
+            if (variant != null) {
                 addAttribute("variant", variant.toString());
             }
-            if (autoWidth != null && autoWidth)
-            {
+            if (autoWidth != null && autoWidth) {
                 addAttribute("auto-width", "");
             }
-            if (swapOpacity != null && swapOpacity)
-            {
+            if (swapOpacity != null && swapOpacity) {
                 addAttribute("swap-opacity", "");
             }
-            if (rotate != null)
-            {
+            if (rotate != null) {
                 addAttribute("rotate", rotate.toString());
             }
-            if (flip != null)
-            {
+            if (flip != null) {
                 addAttribute("flip", flip.toString());
             }
-            if (!Strings.isNullOrEmpty(animation))
-            {
+            if (!Strings.isNullOrEmpty(animation)) {
                 addAttribute("animation", animation);
             }
-            if (canvas != null)
-            {
+            if (canvas != null) {
                 addAttribute("canvas", canvas.toString());
-            }
-            else if (fixedWidth != null && fixedWidth)
-            {
+            } else if (fixedWidth != null && fixedWidth) {
                 // Web Awesome 3.10 replaced the `fixed-width` attribute with the `canvas`
                 // property; the legacy fixed-width behaviour maps to the default `fixed` canvas.
                 addAttribute("canvas", "fixed");

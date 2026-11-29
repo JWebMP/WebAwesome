@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.waswitch;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.jwebmp.webawesome.components.ComponentGroupTokenCapable;
@@ -20,8 +19,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaSwitchDirective", reference = "angular-awesome")
 @NgImportModule("WaSwitchDirective")
-public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * Whether the switch is checked (on)
      */
@@ -126,203 +125,197 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * Creates a new WaSwitch with the tag "wa-switch"
      */
     @SuppressWarnings("unchecked")
-    public J setChecked(Boolean checked)
-    {
+    public J setChecked(Boolean checked) {
         this.checked = checked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWidth(String width)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWidth(String width) {
         this.width = width;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHeight(String height)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHeight(String height) {
         this.height = height;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbSize(String thumbSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbSize(String thumbSize) {
         this.thumbSize = thumbSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbColor(String thumbColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbColor(String thumbColor) {
         this.thumbColor = thumbColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbColorChecked(String thumbColorChecked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbColorChecked(String thumbColorChecked) {
         this.thumbColorChecked = thumbColorChecked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbShadow(String thumbShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbShadow(String thumbShadow) {
         this.thumbShadow = thumbShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColorChecked(String backgroundColorChecked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColorChecked(String backgroundColorChecked) {
         this.backgroundColorChecked = backgroundColorChecked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderColor(String borderColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderColorChecked(String borderColorChecked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderColorChecked(String borderColorChecked) {
         this.borderColorChecked = borderColorChecked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderStyle(String borderStyle)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderStyle(String borderStyle) {
         this.borderStyle = borderStyle;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderWidth(String borderWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBoxShadow(String boxShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
-    }    public WaSwitch()
-    {
+    }
+
+    public WaSwitch() {
         setTag("wa-switch");
         // Do not emit the waSwitch directive attribute; tag name is sufficient
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (checked != null && checked)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (checked != null && checked) {
                 addAttribute("checked", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (!com.google.common.base.Strings.isNullOrEmpty(getName()))
-            {
+            if (!com.google.common.base.Strings.isNullOrEmpty(getName())) {
                 String defaultName = getClass().getName().replace('.', '_');
-                if (!getName().equals(defaultName))
-                {
+                if (!getName().equals(defaultName)) {
                     addAttribute("name", getName());
                 }
             }
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value);
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
-            if (width != null)
-            {
+            if (width != null) {
                 addStyle("--width", width);
             }
-            if (height != null)
-            {
+            if (height != null) {
                 addStyle("--height", height);
             }
-            if (thumbSize != null)
-            {
+            if (thumbSize != null) {
                 addStyle("--thumb-size", thumbSize);
             }
-            if (thumbColor != null)
-            {
+            if (thumbColor != null) {
                 addStyle("--thumb-color", thumbColor);
             }
-            if (thumbColorChecked != null)
-            {
+            if (thumbColorChecked != null) {
                 addStyle("--thumb-color-checked", thumbColorChecked);
             }
-            if (thumbShadow != null)
-            {
+            if (thumbShadow != null) {
                 addStyle("--thumb-shadow", thumbShadow);
             }
-            if (backgroundColor != null)
-            {
+            if (backgroundColor != null) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (backgroundColorChecked != null)
-            {
+            if (backgroundColorChecked != null) {
                 addStyle("--background-color-checked", backgroundColorChecked);
             }
-            if (borderColor != null)
-            {
+            if (borderColor != null) {
                 addStyle("--border-color", borderColor);
             }
-            if (borderColorChecked != null)
-            {
+            if (borderColorChecked != null) {
                 addStyle("--border-color-checked", borderColorChecked);
             }
-            if (borderStyle != null)
-            {
+            if (borderStyle != null) {
                 addStyle("--border-style", borderStyle);
             }
-            if (borderWidth != null)
-            {
+            if (borderWidth != null) {
                 addStyle("--border-width", borderWidth);
             }
-            if (boxShadow != null)
-            {
+            if (boxShadow != null) {
                 addStyle("--box-shadow", boxShadow);
             }
         }
@@ -338,8 +331,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         addConfiguration(AnnotationUtils.getNgImportReference("FormsModule", "@angular/forms"));
         addConfiguration(AnnotationUtils.getNgImportModule("FormsModule"));
@@ -353,8 +345,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindChecked(String variableName)
-    {
+    public J bindChecked(String variableName) {
         addAttribute("[checked]", variableName);
         return (J) this;
     }
@@ -366,8 +357,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[disabled]", variableName);
         return (J) this;
     }
@@ -379,8 +369,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHint(String variableName)
-    {
+    public J bindHint(String variableName) {
         addAttribute("[hint]", variableName);
         return (J) this;
     }
@@ -392,8 +381,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSize(String variableName)
-    {
+    public J bindSize(String variableName) {
         addAttribute("[size]", variableName);
         return (J) this;
     }
@@ -405,8 +393,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBackgroundColor(String variableName)
-    {
+    public J bindBackgroundColor(String variableName) {
         addAttribute("[style.--background-color]", variableName);
         return (J) this;
     }
@@ -418,8 +405,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBackgroundColorChecked(String variableName)
-    {
+    public J bindBackgroundColorChecked(String variableName) {
         addAttribute("[style.--background-color-checked]", variableName);
         return (J) this;
     }
@@ -431,8 +417,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderColor(String variableName)
-    {
+    public J bindBorderColor(String variableName) {
         addAttribute("[style.--border-color]", variableName);
         return (J) this;
     }
@@ -444,8 +429,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderColorChecked(String variableName)
-    {
+    public J bindBorderColorChecked(String variableName) {
         addAttribute("[style.--border-color-checked]", variableName);
         return (J) this;
     }
@@ -457,8 +441,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderStyle(String variableName)
-    {
+    public J bindBorderStyle(String variableName) {
         addAttribute("[style.--border-style]", variableName);
         return (J) this;
     }
@@ -470,8 +453,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderWidth(String variableName)
-    {
+    public J bindBorderWidth(String variableName) {
         addAttribute("[style.--border-width]", variableName);
         return (J) this;
     }
@@ -483,8 +465,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBoxShadow(String variableName)
-    {
+    public J bindBoxShadow(String variableName) {
         addAttribute("[style.--box-shadow]", variableName);
         return (J) this;
     }
@@ -496,8 +477,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHeight(String variableName)
-    {
+    public J bindHeight(String variableName) {
         addAttribute("[style.--height]", variableName);
         return (J) this;
     }
@@ -509,8 +489,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindThumbColor(String variableName)
-    {
+    public J bindThumbColor(String variableName) {
         addAttribute("[style.--thumb-color]", variableName);
         return (J) this;
     }
@@ -522,8 +501,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindThumbColorChecked(String variableName)
-    {
+    public J bindThumbColorChecked(String variableName) {
         addAttribute("[style.--thumb-color-checked]", variableName);
         return (J) this;
     }
@@ -535,8 +513,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindThumbShadow(String variableName)
-    {
+    public J bindThumbShadow(String variableName) {
         addAttribute("[style.--thumb-shadow]", variableName);
         return (J) this;
     }
@@ -548,8 +525,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindThumbSize(String variableName)
-    {
+    public J bindThumbSize(String variableName) {
         addAttribute("[style.--thumb-size]", variableName);
         return (J) this;
     }
@@ -561,8 +537,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindWidth(String variableName)
-    {
+    public J bindWidth(String variableName) {
         addAttribute("[style.--width]", variableName);
         return (J) this;
     }
@@ -574,8 +549,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onChange(String handlerScript)
-    {
+    public J onChange(String handlerScript) {
         addAttribute("(changeEvent)", handlerScript);
         return (J) this;
     }
@@ -587,8 +561,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onInput(String handlerScript)
-    {
+    public J onInput(String handlerScript) {
         addAttribute("(inputEvent)", handlerScript);
         return (J) this;
     }
@@ -600,8 +573,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onFocus(String handlerScript)
-    {
+    public J onFocus(String handlerScript) {
         addAttribute("(focusEvent)", handlerScript);
         return (J) this;
     }
@@ -613,8 +585,7 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J> implements Spa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onBlur(String handlerScript)
-    {
+    public J onBlur(String handlerScript) {
         addAttribute("(blurEvent)", handlerScript);
         return (J) this;
     }

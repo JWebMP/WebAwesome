@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.button;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.ComponentGroupTokenCapable;
@@ -20,8 +19,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaButtonGroupDirective", reference = "angular-awesome")
 @NgImportModule("WaButtonGroupDirective")
-public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J> implements VariantCapable<J>, BorderTokenCapable<J>, SpaceTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J>
+        implements VariantCapable<J>, BorderTokenCapable<J>, SpaceTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * The size of the button group (small, medium, large)
      */
@@ -41,63 +40,54 @@ public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J> impl
      * The visual style variant of the button group
      */
     private Variant variant;
+
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
-        if (Strings.isNullOrEmpty(label))
-        {
+        if (Strings.isNullOrEmpty(label)) {
             return removeAttribute("label");
         }
         return addAttribute("label", label);
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(Orientation orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(Orientation orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
     }
-    public WaButtonGroup()
-    {
+
+    public WaButtonGroup() {
         setTag("wa-button-group");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+    protected void init() {
+        if (!isInitialized()) {
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (orientation != null)
-            {
-                addAttribute("orientation", orientation.toString()
-                                                       .toLowerCase());
+            if (orientation != null) {
+                addAttribute("orientation", orientation.toString().toLowerCase());
             }
-            if (variant != null)
-            {
-                addAttribute("variant", variant.toString()
-                                               .toLowerCase());
+            if (variant != null) {
+                addAttribute("variant", variant.toString().toLowerCase());
             }
         }
         super.init();
     }
-
-
 }

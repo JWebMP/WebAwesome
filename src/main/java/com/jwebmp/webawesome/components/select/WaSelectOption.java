@@ -50,8 +50,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaOptionComponent", reference = "angular-awesome")
 @NgImportModule("WaOptionComponent")
-public class WaSelectOption<J extends WaSelectOption<J>> extends DivSimple<J>
-{
+public class WaSelectOption<J extends WaSelectOption<J>> extends DivSimple<J> {
     /**
      * The value of the option, used when the option is selected
      */
@@ -102,99 +101,94 @@ public class WaSelectOption<J extends WaSelectOption<J>> extends DivSimple<J>
      * Creates a new WaSelectOption with the tag "wa-option"
      */
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColorCurrent(String backgroundColorCurrent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColorCurrent(String backgroundColorCurrent) {
         this.backgroundColorCurrent = backgroundColorCurrent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColorHover(String backgroundColorHover)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColorHover(String backgroundColorHover) {
         this.backgroundColorHover = backgroundColorHover;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTextColorCurrent(String textColorCurrent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTextColorCurrent(String textColorCurrent) {
         this.textColorCurrent = textColorCurrent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTextColorHover(String textColorHover)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTextColorHover(String textColorHover) {
         this.textColorHover = textColorHover;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCurrentTextColor(String currentTextColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCurrentTextColor(String currentTextColor) {
         this.currentTextColor = currentTextColor;
         return (J) this;
-    }    public WaSelectOption()
-    {
+    }
+
+    public WaSelectOption() {
         setTag("wa-option");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(value))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (start != null)
-            {
-                start.asAttributeBase()
-                     .addAttribute("slot", "start");
+            if (start != null) {
+                start.asAttributeBase().addAttribute("slot", "start");
                 add(0, start);
             }
-            if (end != null)
-            {
-                end.asAttributeBase()
-                   .addAttribute("slot", "end");
+            if (end != null) {
+                end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
 
-            if (!Strings.isNullOrEmpty(backgroundColorCurrent))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColorCurrent)) {
                 addStyle("--background-color-current", backgroundColorCurrent);
             }
-            if (!Strings.isNullOrEmpty(backgroundColorHover))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColorHover)) {
                 addStyle("--background-color-hover", backgroundColorHover);
             }
-            if (!Strings.isNullOrEmpty(textColorCurrent))
-            {
+            if (!Strings.isNullOrEmpty(textColorCurrent)) {
                 addStyle("--text-color-current", textColorCurrent);
             }
-            if (!Strings.isNullOrEmpty(textColorHover))
-            {
+            if (!Strings.isNullOrEmpty(textColorHover)) {
                 addStyle("--text-color-hover", textColorHover);
             }
-            if (!Strings.isNullOrEmpty(currentTextColor))
-            {
+            if (!Strings.isNullOrEmpty(currentTextColor)) {
                 addStyle("--current-text-color", currentTextColor);
             }
         }

@@ -22,11 +22,9 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class WebAwesome314Test
-{
+class WebAwesome314Test {
     @Test
-    void tagInputRendersInputsSlotsEventsAndBindings()
-    {
+    void tagInputRendersInputsSlotsEventsAndBindings() {
         var icon = new DivSimple<>().setText("icon");
         var html = new WaTagInput<>()
                 .setValue("java,jwebmp")
@@ -62,8 +60,7 @@ class WebAwesome314Test
     }
 
     @Test
-    void stepAndStepperRenderStatusSsrEventsAndStyles()
-    {
+    void stepAndStepperRenderStatusSsrEventsAndStyles() {
         var description = new DivSimple<>().setText("Configure access");
         var step = new WaStep<>("security")
                 .setCompleted(true)
@@ -105,8 +102,7 @@ class WebAwesome314Test
     }
 
     @Test
-    void changedComponentsRender314Inputs()
-    {
+    void changedComponentsRender314Inputs() {
         var divider = new WaDivider<>()
                 .setWithLabel(true)
                 .setLabelPlacement("end")
@@ -136,15 +132,13 @@ class WebAwesome314Test
     }
 
     @Test
-    void configuratorOwnsAngularDependency()
-    {
+    void configuratorOwnsAngularDependency() {
         var dependency = WebAwesomePageConfigurator.class.getAnnotation(TsDependency.class);
         assertEquals("angular-awesome", dependency.value());
         assertEquals("3.15.0", dependency.version());
     }
 
-    private static void assertImport(Class<?> type, String expected)
-    {
+    private static void assertImport(Class<?> type, String expected) {
         assertEquals(expected, type.getAnnotation(NgImportReference.class).value());
         assertEquals(expected, type.getAnnotation(NgImportModule.class).value());
     }

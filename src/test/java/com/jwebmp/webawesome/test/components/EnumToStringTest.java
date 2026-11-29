@@ -18,34 +18,29 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class EnumToStringTest
-{
+public class EnumToStringTest {
     @Test
-    public void testSizeToString()
-    {
+    public void testSizeToString() {
         assertEquals("small", Size.Small.toString());
         assertEquals("medium", Size.Medium.toString());
         assertEquals("large", Size.Large.toString());
     }
 
     @Test
-    public void testShapesToString()
-    {
+    public void testShapesToString() {
         assertEquals("square", Shapes.Square.toString());
         assertEquals("circle", Shapes.Circle.toString());
         assertEquals("rounded", Shapes.Rounded.toString());
     }
 
     @Test
-    public void testInputAppearanceToString()
-    {
+    public void testInputAppearanceToString() {
         assertEquals("filled", InputAppearance.FILLED.toString());
         assertEquals("outlined", InputAppearance.OUTLINED.toString());
     }
 
     @Test
-    public void testInputSizeToString()
-    {
+    public void testInputSizeToString() {
         assertEquals("small", InputSize.Small.toString());
         assertEquals("medium", InputSize.Medium.toString());
         assertEquals("large", InputSize.Large.toString());
@@ -53,29 +48,25 @@ public class EnumToStringTest
     }
 
     @Test
-    public void testSelectAppearanceToString()
-    {
+    public void testSelectAppearanceToString() {
         assertEquals("outlined", SelectAppearance.Outlined.toString());
         assertEquals("filled", SelectAppearance.Filled.toString());
     }
 
     @Test
-    public void testSelectPlacementToString()
-    {
+    public void testSelectPlacementToString() {
         assertEquals("top", SelectPlacement.Top.toString());
         assertEquals("bottom", SelectPlacement.Bottom.toString());
     }
 
     @Test
-    public void testTextAreaAppearanceToString()
-    {
+    public void testTextAreaAppearanceToString() {
         assertEquals("filled", TextAreaAppearance.Filled.toString());
         assertEquals("outlined", TextAreaAppearance.Outlined.toString());
     }
 
     @Test
-    public void testTextAreaResizeToString()
-    {
+    public void testTextAreaResizeToString() {
         assertEquals("none", TextAreaResize.None.toString());
         assertEquals("vertical", TextAreaResize.Vertical.toString());
         assertEquals("horizontal", TextAreaResize.Horizontal.toString());
@@ -84,8 +75,7 @@ public class EnumToStringTest
     }
 
     @Test
-    public void testTabPlacementToString()
-    {
+    public void testTabPlacementToString() {
         assertEquals("top", TabPlacement.Top.toString());
         assertEquals("start", TabPlacement.Start.toString());
         assertEquals("end", TabPlacement.End.toString());
@@ -93,15 +83,13 @@ public class EnumToStringTest
     }
 
     @Test
-    public void testTabActivationToString()
-    {
+    public void testTabActivationToString() {
         assertEquals("auto", TabActivation.Auto.toString());
         assertEquals("manual", TabActivation.Manual.toString());
     }
 
     @Test
-    public void testIconVariantToString()
-    {
+    public void testIconVariantToString() {
         assertEquals("thin", IconVariant.Thin.toString());
         assertEquals("light", IconVariant.Light.toString());
         assertEquals("regular", IconVariant.Regular.toString());
@@ -110,8 +98,7 @@ public class EnumToStringTest
     }
 
     @Test
-    public void testIconFamilyToString()
-    {
+    public void testIconFamilyToString() {
         // Pro Styles
         assertEquals("classic", IconFamily.Classic.toString());
         assertEquals("duotone", IconFamily.Duotone.toString());
@@ -138,16 +125,14 @@ public class EnumToStringTest
     }
 
     @Test
-    public void testRangeTooltipPositionToString()
-    {
+    public void testRangeTooltipPositionToString() {
         assertEquals("top", RangeTooltipPosition.Top.toString());
         assertEquals("bottom", RangeTooltipPosition.Bottom.toString());
         assertEquals("none", RangeTooltipPosition.None.toString());
     }
 
     @Test
-    public void testSkeletonEffectToString()
-    {
+    public void testSkeletonEffectToString() {
         assertEquals("none", SkeletonEffect.None.toString());
         assertEquals("sheen", SkeletonEffect.Sheen.toString());
         assertEquals("pulse", SkeletonEffect.Pulse.toString());

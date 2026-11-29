@@ -31,15 +31,15 @@ class WaBadgeTest {
         // boolean attributes may serialize as bare (pill) or as pill=""
         Assertions.assertTrue(html.contains(" pill"), "Pill boolean attribute should be present");
         Assertions.assertTrue(html.contains(" pulse"), "Pulse boolean attribute should be present");
-        Assertions.assertTrue(html.contains("--text-color: #333") || html.contains("--text-color:#333"), "Custom style should be applied");
+        Assertions.assertTrue(
+                html.contains("--text-color: #333") || html.contains("--text-color:#333"),
+                "Custom style should be applied");
     }
 
     @Test
     void omitsFalseBooleans() {
         Page<?> p = new Page<>();
-        WaBadge<?> badge = new WaBadge<>()
-                .setPill(false)
-                .setPulse(false);
+        WaBadge<?> badge = new WaBadge<>().setPill(false).setPulse(false);
         p.getBody().add(badge);
         String html = p.toString(true);
         Assertions.assertFalse(html.contains(" pill=\"\""), "Pill should not render when false");

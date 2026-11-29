@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components.accordion;
 /**
  * Controls how the items of a {@code <wa-accordion>} expand and collapse.
  */
-public enum AccordionMode
-{
+public enum AccordionMode {
     /**
      * Only a single item may be open at a time; opening another closes the previous one and at least one stays open.
      */
@@ -22,15 +21,12 @@ public enum AccordionMode
 
     private final String value;
 
-    AccordionMode(String value)
-    {
+    AccordionMode(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-

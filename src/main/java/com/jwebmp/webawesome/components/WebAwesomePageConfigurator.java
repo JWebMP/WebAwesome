@@ -13,51 +13,63 @@ import com.jwebmp.core.services.IPage;
 import com.jwebmp.core.services.IPageConfigurator;
 import lombok.Setter;
 
-@PluginInformation(pluginName = "Web Awesome",
+@PluginInformation(
+        pluginName = "Web Awesome",
         pluginDescription = "Make something awesome with open-source web components",
         pluginUniqueName = "WebAwesome",
         pluginVersion = WebAwesomePageConfigurator.WEB_AWESOME_VERSION,
         pluginCategories = "ui,web ui, framework,kit",
-        pluginSubtitle = "Web Awesome is the biggest open-source library of meticulously designed, highly customizable, and framework-agnostic UI components.",
+        pluginSubtitle =
+                "Web Awesome is the biggest open-source library of meticulously designed, highly customizable, and framework-agnostic UI components.",
         pluginSourceUrl = "https://github.com/JWebMP/WebAwesome",
         pluginWikiUrl = "https://github.com/JWebMP/WebAwesome/wiki",
         pluginGitUrl = "https://github.com/JWebMP/WebAwesome",
-/*        pluginIconUrl = "bower_components/waypoints/waypointsicon.jpg",
+        /*        pluginIconUrl = "bower_components/waypoints/waypointsicon.jpg",
         pluginIconImageUrl = "bower_components/waypoints/waypointslogo.jpg",*/
         pluginOriginalHomepage = "https://backers.webawesome.com/docs/installation",
         pluginDownloadUrl = "https://mvnrepository.com/artifact/com.jwebmp.plugins/webawesome",
         pluginGroupId = "com.jwebmp.plugins",
         pluginArtifactId = "web-awesome",
         pluginModuleName = "com.jwebmp.webawesome",
-        pluginStatus = PluginStatus.DevelopmentStarted
-)
+        pluginStatus = PluginStatus.DevelopmentStarted)
 @TsDependency(value = "angular-awesome", version = WebAwesomePageConfigurator.WEB_AWESOME_VERSION)
 public class WebAwesomePageConfigurator
-        implements IPageConfigurator<WebAwesomePageConfigurator>, TypescriptIndexPageConfigurator<WebAwesomePageConfigurator> {
+        implements IPageConfigurator<WebAwesomePageConfigurator>,
+                TypescriptIndexPageConfigurator<WebAwesomePageConfigurator> {
     public static final String WEB_AWESOME_VERSION = "3.15.0";
     private static final String CDN_BASE = "https://ka-f.webawesome.com/webawesome@" + WEB_AWESOME_VERSION + "/";
 
     /** Uses the versioned public CDN when no explicit asset path or Web Awesome kit is configured. */
     @Setter
     private static boolean useCdn;
+
     @Setter
     private static String basePath = "";
+
     @Setter
     private static String themePath = "";
+
     @Setter
     private static String paletesPath = "";
+
     @Setter
     private static String themeClassName = "";
+
     @Setter
     private static String themePalletName = "";
+
     @Setter
     private static String themeBrandName = "";
+
     @Setter
     private static String faKitCode = "";
+
     @Setter
     private static String waKitCode = "";
+
     @Setter
     private static String faFamily = "";
+
     @Setter
     private static String faVariant = "";
 
@@ -116,8 +128,9 @@ public class WebAwesomePageConfigurator
     private static void addHeadScript(IPage<?> page, Script<?, ?> script) {
         var head = page.getHead();
         String source = script.getAttribute("src");
-        if (head.getChildren().stream().noneMatch(child ->
-                child instanceof Script<?, ?> existing && source.equals(existing.getAttribute("src")))) {
+        if (head.getChildren().stream()
+                .noneMatch(child ->
+                        child instanceof Script<?, ?> existing && source.equals(existing.getAttribute("src")))) {
             head.add(script);
         }
     }
@@ -138,5 +151,4 @@ public class WebAwesomePageConfigurator
     public boolean enabled() {
         return true;
     }
-
 }

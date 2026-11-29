@@ -15,8 +15,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaIntersectionObserverDirective", reference = "angular-awesome")
 @NgImportModule("WaIntersectionObserverDirective")
-public class WaIntersectionObserver<J extends WaIntersectionObserver<J>> extends DivSimple<J>
-{
+public class WaIntersectionObserver<J extends WaIntersectionObserver<J>> extends DivSimple<J> {
     /**
      * CSS selector for the root element to observe intersections against.
      */
@@ -31,42 +30,39 @@ public class WaIntersectionObserver<J extends WaIntersectionObserver<J>> extends
      * Whether to observe only once and then stop.
      */
     private Boolean once;
+
     @SuppressWarnings("unchecked")
-    public J setRoot(String root)
-    {
+    public J setRoot(String root) {
         this.root = root;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIntersectClass(String intersectClass)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIntersectClass(String intersectClass) {
         this.intersectClass = intersectClass;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOnce(Boolean once)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOnce(Boolean once) {
         this.once = once;
         return (J) this;
     }
-    public WaIntersectionObserver()
-    {
+
+    public WaIntersectionObserver() {
         setTag("wa-intersection-observer");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(root))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(root)) {
                 addAttribute("root", root);
             }
-            if (!Strings.isNullOrEmpty(intersectClass))
-            {
+            if (!Strings.isNullOrEmpty(intersectClass)) {
                 addAttribute("intersect-class", intersectClass);
             }
-            if (once != null && once)
-            {
+            if (once != null && once) {
                 addAttribute("once", "");
             }
         }

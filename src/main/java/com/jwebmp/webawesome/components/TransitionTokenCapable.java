@@ -8,41 +8,34 @@ import com.jwebmp.webawesome.tokens.WaTransitionToken;
  * Controls animation duration and easing for state changes.
  */
 @SuppressWarnings("unchecked")
-public interface TransitionTokenCapable<J extends IComponentHierarchyBase<?, J> & TransitionTokenCapable<J>>
-{
-    default J setTransitionDuration(WaTransitionToken token)
-    {
+public interface TransitionTokenCapable<J extends IComponentHierarchyBase<?, J> & TransitionTokenCapable<J>> {
+    default J setTransitionDuration(WaTransitionToken token) {
         J me = (J) this;
         me.addStyle("transition-duration", token.var());
         return me;
     }
 
-    default J setTransitionEasing(WaTransitionToken token)
-    {
+    default J setTransitionEasing(WaTransitionToken token) {
         J me = (J) this;
         me.addStyle("transition-timing-function", token.var());
         return me;
     }
 
-    default J setTransition(String property, WaTransitionToken duration, WaTransitionToken easing)
-    {
+    default J setTransition(String property, WaTransitionToken duration, WaTransitionToken easing) {
         J me = (J) this;
         me.addStyle("transition", property + " " + duration.var() + " " + easing.var());
         return me;
     }
 
-    default J setTransitionFast()
-    {
+    default J setTransitionFast() {
         return setTransitionDuration(WaTransitionToken.Fast);
     }
 
-    default J setTransitionNormal()
-    {
+    default J setTransitionNormal() {
         return setTransitionDuration(WaTransitionToken.Normal);
     }
 
-    default J setTransitionSlow()
-    {
+    default J setTransitionSlow() {
         return setTransitionDuration(WaTransitionToken.Slow);
     }
 }

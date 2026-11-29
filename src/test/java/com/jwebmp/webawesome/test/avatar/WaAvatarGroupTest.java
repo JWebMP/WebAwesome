@@ -6,14 +6,11 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaAvatarGroupTest
-{
+public class WaAvatarGroupTest {
 
     @Test
-    public void testRenderAvatarGroupHtml()
-    {
-        var s = new WaAvatarGroup<>().add(new WaAvatar<>().setLabel("Avatar 1"))
-                                   .toString(true);
+    public void testRenderAvatarGroupHtml() {
+        var s = new WaAvatarGroup<>().add(new WaAvatar<>().setLabel("Avatar 1")).toString(true);
         System.out.println(s);
 
         assertEquals("""

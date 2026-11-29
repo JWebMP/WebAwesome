@@ -5,8 +5,7 @@ package com.jwebmp.webawesome.components.tag;
  * Possible values are: 'accent', 'outlined accent', 'filled', 'outlined', 'outlined filled'.
  * Default is 'outlined filled'.
  */
-public enum TagAppearance
-{
+public enum TagAppearance {
     Accent,
     Outlined_Accent,
     Filled,
@@ -14,8 +13,7 @@ public enum TagAppearance
     Outlined_Filled;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase().replace('_', ' ');
     }
 }

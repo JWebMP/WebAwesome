@@ -5,11 +5,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaZoomableFrameTest
-{
+public class WaZoomableFrameTest {
     @Test
-    public void rendersBasicZoomableFrameWithProps()
-    {
+    public void rendersBasicZoomableFrameWithProps() {
         var html = new WaZoomableFrame<>()
                 .setZoom("1.5")
                 .setMinZoom("1")
@@ -33,8 +31,7 @@ public class WaZoomableFrameTest
     }
 
     @Test
-    public void rendersBindings()
-    {
+    public void rendersBindings() {
         var html = new WaZoomableFrame<>()
                 .bindZoom("zoom")
                 .bindMinZoom("minZ")

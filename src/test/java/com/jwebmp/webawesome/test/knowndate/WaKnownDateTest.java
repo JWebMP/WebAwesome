@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaKnownDateTest
-{
+class WaKnownDateTest {
     @Test
-    void rendersKnownDateWithAttributes()
-    {
+    void rendersKnownDateWithAttributes() {
         Page<?> p = new Page<>();
         WaKnownDate<?> kd = new WaKnownDate<>("Date of birth")
                 .setValue("1990-04-12")
@@ -38,15 +36,13 @@ class WaKnownDateTest
     }
 
     @Test
-    void longFormSizeStaysValid()
-    {
+    void longFormSizeStaysValid() {
         String html = new WaKnownDate<>().setSize(KnownDateSize.Large).toString(true);
         assertTrue(html.contains("size=\"large\""));
     }
 
     @Test
-    void rendersBooleanAttributesAndEvents()
-    {
+    void rendersBooleanAttributesAndEvents() {
         Page<?> p = new Page<>();
         WaKnownDate<?> kd = new WaKnownDate<>()
                 .setDisabled(true)
@@ -71,18 +67,13 @@ class WaKnownDateTest
      * Checks for the presence of a boolean attribute regardless of whether the engine renders it
      * bare ({@code disabled}) or with an empty value ({@code disabled=""}).
      */
-    private static boolean hasAttr(String html, String name)
-    {
+    private static boolean hasAttr(String html, String name) {
         return html.matches("(?s).*\\s" + java.util.regex.Pattern.quote(name) + "(\\s|>|=).*");
     }
 
     @Test
-    void supportsNgModelBinding()
-    {
+    void supportsNgModelBinding() {
         String html = new WaKnownDate<>().bind("birthDate").toString(true);
         assertTrue(html.contains("[(ngModel)]=\"birthDate\""));
     }
 }
-
-
-

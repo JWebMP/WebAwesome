@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tree;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.google.common.base.Strings;
@@ -19,8 +18,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaTreeDirective", reference = "angular-awesome")
 @NgImportModule("WaTreeDirective")
-public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>
-{
+public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J> {
     /**
      * Controls selection mode: single, multiple, or only leaf nodes selectable
      */
@@ -54,49 +52,42 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
     /**
      * Creates a new WaTree with the tag "wa-tree"
      */
-    public WaTree()
-    {
+    public WaTree() {
         setTag("wa-tree");
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelection(TreeSelectionMode selection)
-    {
+    public J setSelection(TreeSelectionMode selection) {
         this.selection = selection;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentGuideWidth(String indentGuideWidth)
-    {
+    public J setIndentGuideWidth(String indentGuideWidth) {
         this.indentGuideWidth = indentGuideWidth;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentGuideColor(String indentGuideColor)
-    {
+    public J setIndentGuideColor(String indentGuideColor) {
         this.indentGuideColor = indentGuideColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentGuideStyle(String indentGuideStyle)
-    {
+    public J setIndentGuideStyle(String indentGuideStyle) {
         this.indentGuideStyle = indentGuideStyle;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentGuideOffset(String indentGuideOffset)
-    {
+    public J setIndentGuideOffset(String indentGuideOffset) {
         this.indentGuideOffset = indentGuideOffset;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentSize(String indentSize)
-    {
+    public J setIndentSize(String indentSize) {
         this.indentSize = indentSize;
         return (J) this;
     }
@@ -108,40 +99,30 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J add(WaTreeItem<?> item)
-    {
+    public J add(WaTreeItem<?> item) {
         super.add(item);
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (selection != null)
-            {
-                addAttribute("selection", selection.toString()
-                                                   .toLowerCase());
+    protected void init() {
+        if (!isInitialized()) {
+            if (selection != null) {
+                addAttribute("selection", selection.toString().toLowerCase());
             }
-            if (!Strings.isNullOrEmpty(indentGuideWidth))
-            {
+            if (!Strings.isNullOrEmpty(indentGuideWidth)) {
                 addStyle("--indent-guide-width", indentGuideWidth);
             }
-            if (!Strings.isNullOrEmpty(indentGuideColor))
-            {
+            if (!Strings.isNullOrEmpty(indentGuideColor)) {
                 addStyle("--indent-guide-color", indentGuideColor);
             }
-            if (!Strings.isNullOrEmpty(indentGuideStyle))
-            {
+            if (!Strings.isNullOrEmpty(indentGuideStyle)) {
                 addStyle("--indent-guide-style", indentGuideStyle);
             }
-            if (!Strings.isNullOrEmpty(indentGuideOffset))
-            {
+            if (!Strings.isNullOrEmpty(indentGuideOffset)) {
                 addStyle("--indent-guide-offset", indentGuideOffset);
             }
-            if (!Strings.isNullOrEmpty(indentSize))
-            {
+            if (!Strings.isNullOrEmpty(indentSize)) {
                 addStyle("--indent-size", indentSize);
             }
         }
@@ -155,8 +136,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSelection(String variableName)
-    {
+    public J bindSelection(String variableName) {
         addAttribute("[selection]", variableName);
         return (J) this;
     }
@@ -168,8 +148,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndentSize(String variableName)
-    {
+    public J bindIndentSize(String variableName) {
         addAttribute("[style.--indent-size]", variableName);
         return (J) this;
     }
@@ -181,8 +160,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndentGuideColor(String variableName)
-    {
+    public J bindIndentGuideColor(String variableName) {
         addAttribute("[style.--indent-guide-color]", variableName);
         return (J) this;
     }
@@ -194,8 +172,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndentGuideOffset(String variableName)
-    {
+    public J bindIndentGuideOffset(String variableName) {
         addAttribute("[style.--indent-guide-offset]", variableName);
         return (J) this;
     }
@@ -207,8 +184,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndentGuideStyle(String variableName)
-    {
+    public J bindIndentGuideStyle(String variableName) {
         addAttribute("[style.--indent-guide-style]", variableName);
         return (J) this;
     }
@@ -220,8 +196,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindIndentGuideWidth(String variableName)
-    {
+    public J bindIndentGuideWidth(String variableName) {
         addAttribute("[style.--indent-guide-width]", variableName);
         return (J) this;
     }
@@ -233,8 +208,7 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onSelectionChange(String handlerScript)
-    {
+    public J onSelectionChange(String handlerScript) {
         addAttribute("(selectionChange)", handlerScript);
         return (J) this;
     }
@@ -248,12 +222,10 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         addConfiguration(AnnotationUtils.getNgImportReference("FormsModule", "@angular/forms"));
         addConfiguration(AnnotationUtils.getNgImportModule("FormsModule"));
         return (J) this;
     }
-
 }

@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components.button;
 
-public enum Appearance
-{
+public enum Appearance {
     Accent,
     Filled,
     Tinted,
@@ -15,9 +14,7 @@ public enum Appearance
     Text_Outlined;
 
     @Override
-    public String toString()
-    {
-        return name().toLowerCase()
-                     .replace('_', '-');
+    public String toString() {
+        return name().toLowerCase().replace('_', '-');
     }
 }

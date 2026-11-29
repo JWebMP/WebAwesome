@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome color design tokens.
  * Covers surfaces, text, overlays, interactions, and semantic variant colors.
  */
-public enum WaColorToken
-{
+public enum WaColorToken {
     // ── Surface ──
     /** Raised surface color. */
     SurfaceRaised("--wa-color-surface-raised"),
@@ -204,22 +203,19 @@ public enum WaColorToken
 
     private final String token;
 
-    WaColorToken(String token)
-    {
+    WaColorToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 
@@ -227,16 +223,14 @@ public enum WaColorToken
      * Returns a palette tint token for a given hue and tint number (10–100, step 10).
      * E.g. {@code WaColorToken.paletteTint("red", 50)} returns {@code "--wa-color-red-50"}.
      */
-    public static String paletteTint(String hue, int tint)
-    {
+    public static String paletteTint(String hue, int tint) {
         return "--wa-color-" + hue + "-" + tint;
     }
 
     /**
      * Returns a palette tint token wrapped as a CSS {@code var()} reference.
      */
-    public static String paletteTintVar(String hue, int tint)
-    {
+    public static String paletteTintVar(String hue, int tint) {
         return "var(--wa-color-" + hue + "-" + tint + ")";
     }
 
@@ -244,16 +238,14 @@ public enum WaColorToken
      * Returns a variant tint token for a given variant and tint number.
      * E.g. {@code WaColorToken.variantTint("brand", 50)} returns {@code "--wa-color-brand-50"}.
      */
-    public static String variantTint(String variant, int tint)
-    {
+    public static String variantTint(String variant, int tint) {
         return "--wa-color-" + variant + "-" + tint;
     }
 
     /**
      * Returns a variant tint token wrapped as a CSS {@code var()} reference.
      */
-    public static String variantTintVar(String variant, int tint)
-    {
+    public static String variantTintVar(String variant, int tint) {
         return "var(--wa-color-" + variant + "-" + tint + ")";
     }
 }

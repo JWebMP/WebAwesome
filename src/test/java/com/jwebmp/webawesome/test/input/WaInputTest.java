@@ -7,11 +7,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaInputTest
-{
+public class WaInputTest {
     @Test
-    public void testBasicInput()
-    {
+    public void testBasicInput() {
         var input = new WaInput<>("Username");
         var html = input.toString(true);
         System.out.println(html);
@@ -20,8 +18,7 @@ public class WaInputTest
     }
 
     @Test
-    public void testInputWithType()
-    {
+    public void testInputWithType() {
         var input = new WaInput<>("Password", "password");
         var html = input.toString(true);
         System.out.println(html);
@@ -30,8 +27,7 @@ public class WaInputTest
     }
 
     @Test
-    public void testInputWithAttributes()
-    {
+    public void testInputWithAttributes() {
         var input = new WaInput<>("Email", "email");
         input.setRequired(true);
         input.setPlaceholder("Enter your email");
@@ -47,8 +43,7 @@ public class WaInputTest
     }
 
     @Test
-    public void testInputWithSizeAndAppearance()
-    {
+    public void testInputWithSizeAndAppearance() {
         var input = new WaInput<>("Username");
         input.setSize(InputSize.Large);
         input.setAppearance(InputAppearance.OUTLINED);
@@ -61,8 +56,7 @@ public class WaInputTest
     }
 
     @Test
-    public void testPasswordInput()
-    {
+    public void testPasswordInput() {
         var input = new WaInput<>("Password", "password");
         input.setPasswordToggle(true);
         var html = input.toString(true);

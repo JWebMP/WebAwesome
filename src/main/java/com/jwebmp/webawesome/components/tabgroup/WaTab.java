@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tabgroup;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.google.common.base.Strings;
@@ -17,8 +16,7 @@ import lombok.Getter;
  * through properties and CSS custom properties.
  */
 @Getter
-public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>
-{
+public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J> {
     /**
      * Links to the corresponding tab panel
      */
@@ -38,30 +36,30 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
      * Creates a new WaTab with the tag "wa-tab"
      */
     @SuppressWarnings("unchecked")
-    public J setPanel(String panel)
-    {
+    public J setPanel(String panel) {
         this.panel = panel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setActiveTabColor(String activeTabColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setActiveTabColor(String activeTabColor) {
         this.activeTabColor = activeTabColor;
         return (J) this;
-    }    public WaTab()
-    {
+    }
+
+    public WaTab() {
         setTag("wa-tab");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
+    protected void init() {
+        if (!isInitialized()) {
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabGroupComponent"));
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabPanelComponent"));
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabContent"));
@@ -71,16 +69,13 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabContent", "angular-awesome"));
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabComponent", "angular-awesome"));
 
-            if (!Strings.isNullOrEmpty(panel))
-            {
+            if (!Strings.isNullOrEmpty(panel)) {
                 addAttribute("panel", panel);
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (!Strings.isNullOrEmpty(activeTabColor))
-            {
+            if (!Strings.isNullOrEmpty(activeTabColor)) {
                 addStyle("--active-tab-color", activeTabColor);
             }
         }
@@ -94,8 +89,7 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPanel(String variableName)
-    {
+    public J bindPanel(String variableName) {
         addAttribute("[panel]", variableName);
         return (J) this;
     }
@@ -107,8 +101,7 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[disabled]", variableName);
         return (J) this;
     }
@@ -120,8 +113,7 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindActiveTabColor(String variableName)
-    {
+    public J bindActiveTabColor(String variableName) {
         addAttribute("[style.--active-tab-color]", variableName);
         return (J) this;
     }

@@ -6,13 +6,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaProgressRingTest
-{
+public class WaProgressRingTest {
     @Test
-    public void testRenderBasicProgressRingHtml()
-    {
-        var progressRing = new WaProgressRing<>()
-                .setValue(50);
+    public void testRenderBasicProgressRingHtml() {
+        var progressRing = new WaProgressRing<>().setValue(50);
 
         var html = progressRing.toString(true);
         System.out.println(html);
@@ -22,11 +19,8 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithLabelHtml()
-    {
-        var progressRing = new WaProgressRing<>()
-                .setValue(75)
-                .setLabel("Loading...");
+    public void testRenderProgressRingWithLabelHtml() {
+        var progressRing = new WaProgressRing<>().setValue(75).setLabel("Loading...");
 
         var html = progressRing.toString(true);
         System.out.println(html);
@@ -37,8 +31,7 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithCustomStylingHtml()
-    {
+    public void testRenderProgressRingWithCustomStylingHtml() {
         var progressRing = new WaProgressRing<>()
                 .setValue(60)
                 .setSize("150px")
@@ -62,14 +55,10 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithPrefixSlotHtml()
-    {
+    public void testRenderProgressRingWithPrefixSlotHtml() {
         var icon = new WaIcon<>().setName("circle-notch");
 
-        var progressRing = new WaProgressRing<>()
-                .setValue(65)
-                .setPrefix(icon)
-                .add("65%");
+        var progressRing = new WaProgressRing<>().setValue(65).setPrefix(icon).add("65%");
 
         var html = progressRing.toString(true);
         System.out.println(html);
@@ -81,12 +70,9 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithEventsHtml()
-    {
-        var progressRing = new WaProgressRing<>()
-                .setValue(80)
-                .setFocusEvent("onFocus()")
-                .setBlurEvent("onBlur()");
+    public void testRenderProgressRingWithEventsHtml() {
+        var progressRing =
+                new WaProgressRing<>().setValue(80).setFocusEvent("onFocus()").setBlurEvent("onBlur()");
 
         var html = progressRing.toString(true);
         System.out.println(html);
@@ -98,10 +84,8 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithBindingHtml()
-    {
-        var progressRing = new WaProgressRing<>()
-                .bind("progressValue");
+    public void testRenderProgressRingWithBindingHtml() {
+        var progressRing = new WaProgressRing<>().bind("progressValue");
 
         var html = progressRing.toString(true);
         System.out.println(html);
@@ -111,10 +95,8 @@ public class WaProgressRingTest
     }
 
     @Test
-    public void testRenderProgressRingWithTwoWayBindingHtml()
-    {
-        var progressRing = new WaProgressRing<>()
-                .bind("progressValue");
+    public void testRenderProgressRingWithTwoWayBindingHtml() {
+        var progressRing = new WaProgressRing<>().bind("progressValue");
 
         var html = progressRing.toString(true);
         System.out.println(html);

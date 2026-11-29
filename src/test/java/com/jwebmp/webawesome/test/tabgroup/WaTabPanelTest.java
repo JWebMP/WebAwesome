@@ -10,8 +10,7 @@ public class WaTabPanelTest {
 
     @Test
     public void testPanelTemplateUsesWaTabContentAndNestsChildren() {
-        var panel = new WaTabPanel<>()
-                .setName("a");
+        var panel = new WaTabPanel<>().setName("a");
 
         // Add text and a child element; they should end up inside the ng-template
         panel.add("Hello");
@@ -30,15 +29,14 @@ public class WaTabPanelTest {
 
         // Ensure no direct children are added to the root other than the template
         // Basic sanity: there should be exactly one ng-template and no direct panel-child under root
-        assertFalse(html.contains("<wa-tab-panel id=\"a\" name=\"a\"><panel-child>"), "Children must not be direct children of the root panel");
+        assertFalse(
+                html.contains("<wa-tab-panel id=\"a\" name=\"a\"><panel-child>"),
+                "Children must not be direct children of the root panel");
     }
 
     @Test
     public void testStaticAttributesAndStyles() {
-        var panel = new WaTabPanel<>()
-                .setName("b")
-                .setActive(true)
-                .setPadding("16px");
+        var panel = new WaTabPanel<>().setName("b").setActive(true).setPadding("16px");
 
         var html = panel.toString(true);
         System.out.println(html);

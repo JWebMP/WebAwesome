@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome typography design tokens.
  * Controls font families, sizes, weights, and line heights.
  */
-public enum WaTypographyToken
-{
+public enum WaTypographyToken {
     // ── Font Family ──
     /** Default body font family. */
     FontFamilyBody("--wa-font-family-body"),
@@ -76,22 +75,19 @@ public enum WaTypographyToken
 
     private final String token;
 
-    WaTypographyToken(String token)
-    {
+    WaTypographyToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaSplitPanelTest
-{
+public class WaSplitPanelTest {
     @Test
-    public void testRenderBasicSplitPanelHtml()
-    {
+    public void testRenderBasicSplitPanelHtml() {
         var s = new WaSplitPanel<>()
                 .setStart(new DivSimple<>().setText("Left Panel Content"))
                 .setEnd(new DivSimple<>().setText("Right Panel Content"))
@@ -24,8 +22,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderVerticalSplitPanelHtml()
-    {
+    public void testRenderVerticalSplitPanelHtml() {
         var s = new WaSplitPanel<>()
                 .setVertical(true)
                 .setStart(new DivSimple<>().setText("Top Panel Content"))
@@ -38,10 +35,9 @@ public class WaSplitPanelTest
         assertTrue(s.contains("<div slot=\"start\">Top Panel Content</div>"));
         assertTrue(s.contains("<div slot=\"end\">Bottom Panel Content</div>"));
     }
-    
+
     @Test
-    public void testRenderOrientationSplitPanelHtml()
-    {
+    public void testRenderOrientationSplitPanelHtml() {
         var s = new WaSplitPanel<>()
                 .setOrientation("vertical")
                 .setStart(new DivSimple<>().setText("Top Panel Content"))
@@ -55,8 +51,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithPositionHtml()
-    {
+    public void testRenderSplitPanelWithPositionHtml() {
         // Position as percentage
         var s1 = new WaSplitPanel<>()
                 .setPosition(30)
@@ -79,8 +74,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithPrimaryHtml()
-    {
+    public void testRenderSplitPanelWithPrimaryHtml() {
         // Start panel is primary
         var s1 = new WaSplitPanel<>()
                 .setPrimary(SplitPanelPrimary.Start)
@@ -103,8 +97,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderDisabledSplitPanelHtml()
-    {
+    public void testRenderDisabledSplitPanelHtml() {
         var s = new WaSplitPanel<>()
                 .setDisabled(true)
                 .setPosition(40)
@@ -118,8 +111,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithSnapHtml()
-    {
+    public void testRenderSplitPanelWithSnapHtml() {
         var s = new WaSplitPanel<>()
                 .setSnap("0,25,50,75,100")
                 .setSnapThreshold(20)
@@ -133,8 +125,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithCustomStylingHtml()
-    {
+    public void testRenderSplitPanelWithCustomStylingHtml() {
         var s = new WaSplitPanel<>()
                 .setDividerColor("#2196f3")
                 .setDividerWidth("8px")
@@ -155,8 +146,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithCustomDividerHtml()
-    {
+    public void testRenderSplitPanelWithCustomDividerHtml() {
         var s = new WaSplitPanel<>()
                 .setDividerIcon(new WaIcon<>().setName("grip-vertical"))
                 .setStart(new DivSimple<>().setText("Left Panel"))
@@ -168,8 +158,7 @@ public class WaSplitPanelTest
     }
 
     @Test
-    public void testRenderSplitPanelWithBindingsHtml()
-    {
+    public void testRenderSplitPanelWithBindingsHtml() {
         var s = new WaSplitPanel<>()
                 .bindPosition("panelPosition")
                 .bindOrientation("panelOrientation")

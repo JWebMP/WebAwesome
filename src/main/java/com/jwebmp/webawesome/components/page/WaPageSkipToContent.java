@@ -7,14 +7,12 @@ import com.jwebmp.webawesome.components.PageSize;
  * Represents a skip to content component for the WaPage.
  * This component provides accessibility by allowing users to skip to the main content.
  */
-public class WaPageSkipToContent<J extends WaPageSkipToContent<J>> extends DivSimple<J>
-{
+public class WaPageSkipToContent<J extends WaPageSkipToContent<J>> extends DivSimple<J> {
     /**
      * Default constructor for the WaPageSkipToContent class.
      * Sets the slot attribute to "skip-to-content".
      */
-    public WaPageSkipToContent()
-    {
+    public WaPageSkipToContent() {
         addAttribute("slot", "skip-to-content");
     }
 
@@ -24,8 +22,7 @@ public class WaPageSkipToContent<J extends WaPageSkipToContent<J>> extends DivSi
      * @param pageSize The page size when this component should be shown.
      * @return This component for method chaining.
      */
-    public @org.jspecify.annotations.NonNull J setShowWhenPageSize(PageSize pageSize)
-    {
+    public @org.jspecify.annotations.NonNull J setShowWhenPageSize(PageSize pageSize) {
         addClass("wa-body-" + pageSize.getSize());
         return (J) this;
     }

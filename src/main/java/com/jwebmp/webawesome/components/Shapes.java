@@ -3,8 +3,7 @@ package com.jwebmp.webawesome.components;
 /**
  * Defines the possible shapes for components.
  */
-public enum Shapes
-{
+public enum Shapes {
     /**
      * Square shape with sharp corners
      */
@@ -21,8 +20,7 @@ public enum Shapes
     Rounded;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }

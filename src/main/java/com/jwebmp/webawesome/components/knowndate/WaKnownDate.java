@@ -25,8 +25,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaKnownDateDirective", reference = "angular-awesome")
 @NgImportModule("WaKnownDateDirective")
 public class WaKnownDate<J extends WaKnownDate<J>> extends DivSimple<J>
-        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TypographyTokenCapable<J>
-{
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TypographyTokenCapable<J> {
     /**
      * The control value (ISO {@code YYYY-MM-DD}).
      */
@@ -116,8 +115,7 @@ public class WaKnownDate<J extends WaKnownDate<J>> extends DivSimple<J>
     /**
      * Creates a new WaKnownDate component.
      */
-    public WaKnownDate()
-    {
+    public WaKnownDate() {
         setTag("wa-known-date");
     }
 
@@ -126,162 +124,139 @@ public class WaKnownDate<J extends WaKnownDate<J>> extends DivSimple<J>
      *
      * @param label The label text
      */
-    public WaKnownDate(String label)
-    {
+    public WaKnownDate(String label) {
         this();
         this.label = label;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setValue(String value)
-    {
+    public @org.jspecify.annotations.NonNull J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setRequired(Boolean required)
-    {
+    public @org.jspecify.annotations.NonNull J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly)
-    {
+    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setSize(KnownDateSize size)
-    {
+    public @org.jspecify.annotations.NonNull J setSize(KnownDateSize size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAppearance(KnownDateAppearance appearance)
-    {
+    public @org.jspecify.annotations.NonNull J setAppearance(KnownDateAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setPill(Boolean pill)
-    {
+    public @org.jspecify.annotations.NonNull J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLabel(String label)
-    {
+    public @org.jspecify.annotations.NonNull J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHint(String hint)
-    {
+    public @org.jspecify.annotations.NonNull J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAutocomplete(String autocomplete)
-    {
+    public @org.jspecify.annotations.NonNull J setAutocomplete(String autocomplete) {
         this.autocomplete = autocomplete;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMin(String min)
-    {
+    public @org.jspecify.annotations.NonNull J setMin(String min) {
         this.min = min;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMax(String max)
-    {
+    public @org.jspecify.annotations.NonNull J setMax(String max) {
         this.max = max;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLocale(String locale)
-    {
+    public @org.jspecify.annotations.NonNull J setLocale(String locale) {
         this.locale = locale;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setWithLabel(Boolean withLabel)
-    {
+    public @org.jspecify.annotations.NonNull J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setWithHint(Boolean withHint)
-    {
+    public @org.jspecify.annotations.NonNull J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot) {
         this.labelSlot = labelSlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot)
-    {
+    public @org.jspecify.annotations.NonNull J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot) {
         this.hintSlot = hintSlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setInputEvent(String inputEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setChangeEvent(String changeEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setFocusEvent(String focusEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setBlurEvent(String blurEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setInvalidEvent(String invalidEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setInvalidEvent(String invalidEvent) {
         this.invalidEvent = invalidEvent;
         return (J) this;
     }
@@ -292,8 +267,7 @@ public class WaKnownDate<J extends WaKnownDate<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J focus()
-    {
+    public J focus() {
         return (J) this;
     }
 
@@ -303,130 +277,99 @@ public class WaKnownDate<J extends WaKnownDate<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J blur()
-    {
+    public J blur() {
         return (J) this;
     }
 
     @Override
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         return addAttribute("[(ngModel)]", variableName);
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (getName() != null && !getName().isEmpty())
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (getName() != null && !getName().isEmpty()) {
                 String defaultName = getClass().getName().replace('.', '_');
-                if (!getName().equals(defaultName))
-                {
+                if (!getName().equals(defaultName)) {
                     addAttribute("name", getName());
                 }
             }
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value);
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (autocomplete != null)
-            {
+            if (autocomplete != null) {
                 addAttribute("autocomplete", autocomplete);
             }
-            if (min != null)
-            {
+            if (min != null) {
                 addAttribute("min", min);
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", max);
             }
-            if (locale != null)
-            {
+            if (locale != null) {
                 addAttribute("locale", locale);
             }
 
             // Boolean attributes
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (pill != null && pill)
-            {
+            if (pill != null && pill) {
                 addAttribute("pill", "");
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
 
             // Events
-            if (!Strings.isNullOrEmpty(inputEvent))
-            {
+            if (!Strings.isNullOrEmpty(inputEvent)) {
                 addAttribute("input", inputEvent);
             }
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("change", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("focus", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("blur", blurEvent);
             }
-            if (!Strings.isNullOrEmpty(invalidEvent))
-            {
+            if (!Strings.isNullOrEmpty(invalidEvent)) {
                 addAttribute("wa-invalid", invalidEvent);
             }
 
             // Slots
-            if (labelSlot != null)
-            {
-                labelSlot.asAttributeBase()
-                         .addAttribute("slot", "label");
+            if (labelSlot != null) {
+                labelSlot.asAttributeBase().addAttribute("slot", "label");
                 add(labelSlot);
             }
-            if (hintSlot != null)
-            {
-                hintSlot.asAttributeBase()
-                        .addAttribute("slot", "hint");
+            if (hintSlot != null) {
+                hintSlot.asAttributeBase().addAttribute("slot", "hint");
                 add(hintSlot);
             }
         }
         super.init();
     }
 }
-

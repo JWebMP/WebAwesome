@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome border design tokens.
  * Controls border style, width, and radius across components.
  */
-public enum WaBorderToken
-{
+public enum WaBorderToken {
     /** The default border style. */
     Style("--wa-border-style"),
 
@@ -37,8 +36,7 @@ public enum WaBorderToken
 
     private final String token;
 
-    WaBorderToken(String token)
-    {
+    WaBorderToken(String token) {
         this.token = token;
     }
 
@@ -46,16 +44,14 @@ public enum WaBorderToken
      * Returns the CSS custom property name, e.g. {@code --wa-border-width-s}.
      */
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

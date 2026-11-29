@@ -12,35 +12,28 @@ import com.jwebmp.webawesome.components.SpaceTokenCapable;
  * Use {@link com.jwebmp.webawesome.components.animatedimage.WaAnimatedImage}
  * when an animated GIF or WEBP needs playback controls.
  */
-public class WaImage<J extends WaImage<J>> extends Image<J>
-        implements SpaceTokenCapable<J>, BorderTokenCapable<J>
-{
-    public WaImage()
-    {
+public class WaImage<J extends WaImage<J>> extends Image<J> implements SpaceTokenCapable<J>, BorderTokenCapable<J> {
+    public WaImage() {
         super();
     }
 
-    public WaImage(String src)
-    {
+    public WaImage(String src) {
         super(src);
     }
 
-    public WaImage(String src, String alt)
-    {
+    public WaImage(String src, String alt) {
         this(src);
         setAlt(alt);
     }
 
     @SuppressWarnings("unchecked")
-    public J setSrc(String src)
-    {
+    public J setSrc(String src) {
         addAttribute("src", src);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAlt(String alt)
-    {
+    public J setAlt(String alt) {
         addAttribute("alt", alt);
         return (J) this;
     }

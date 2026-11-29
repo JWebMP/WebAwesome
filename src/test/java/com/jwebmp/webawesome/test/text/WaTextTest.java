@@ -9,10 +9,7 @@ public class WaTextTest {
 
     @Test
     public void rendersParagraphWithBodySize() {
-        WaText<?> t = new WaText<>()
-                .setTag("p")
-                .setWaBody("s")
-                .setText("Five boxing wizards");
+        WaText<?> t = new WaText<>().setTag("p").setWaBody("s").setText("Five boxing wizards");
         String html = t.toString(true);
         System.out.println(html);
         assertTrue(html.contains("<p"));
@@ -23,10 +20,7 @@ public class WaTextTest {
 
     @Test
     public void rendersHeadingWithHeadingSize() {
-        WaText<?> t = new WaText<>()
-                .setTag("h3")
-                .setWaHeading("m")
-                .setText("Five boxing wizards");
+        WaText<?> t = new WaText<>().setTag("h3").setWaHeading("m").setText("Five boxing wizards");
         String html = t.toString(true);
         System.out.println(html);
         assertTrue(html.contains("<h3"));
@@ -35,10 +29,7 @@ public class WaTextTest {
 
     @Test
     public void rendersCaptionAsDiv() {
-        WaText<?> t = new WaText<>()
-                .setTag("div")
-                .setWaCaption("l")
-                .setText("Five boxing wizards");
+        WaText<?> t = new WaText<>().setTag("div").setWaCaption("l").setText("Five boxing wizards");
         String html = t.toString(true);
         System.out.println(html);
         assertTrue(html.contains("<div"));
@@ -87,18 +78,14 @@ public class WaTextTest {
 
     @Test
     public void rendersListPlainAndFormControlText() {
-        WaText<?> list = new WaText<>()
-                .setTag("ul")
-                .setWaListPlain(true);
+        WaText<?> list = new WaText<>().setTag("ul").setWaListPlain(true);
         String html1 = list.toString(true);
         System.out.println(html1);
         assertTrue(html1.contains("<ul"));
         assertTrue(html1.contains(" waListPlain") || html1.contains(" waListPlain="));
 
-        WaText<?> label = new WaText<>()
-                .setTag("div")
-                .setWaFormControlText("label")
-                .setText("Email");
+        WaText<?> label =
+                new WaText<>().setTag("div").setWaFormControlText("label").setText("Email");
         String html2 = label.toString(true);
         System.out.println(html2);
         assertTrue(html2.contains("waFormControlText=\"label\""));

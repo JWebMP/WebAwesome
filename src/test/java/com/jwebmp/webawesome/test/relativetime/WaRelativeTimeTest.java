@@ -5,22 +5,17 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaRelativeTimeTest
-{
+public class WaRelativeTimeTest {
     @Test
-    public void testRenderBasicRelativeTimeHtml()
-    {
-        var s = new WaRelativeTime<>()
-                .setDate("2023-01-01T12:00:00Z")
-                .toString(true);
+    public void testRenderBasicRelativeTimeHtml() {
+        var s = new WaRelativeTime<>().setDate("2023-01-01T12:00:00Z").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-relative-time date=\"2023-01-01T12:00:00Z\"></wa-relative-time>", s);
     }
 
     @Test
-    public void testRenderRelativeTimeWithFormatHtml()
-    {
+    public void testRenderRelativeTimeWithFormatHtml() {
         // Long format
         var s1 = new WaRelativeTime<>()
                 .setDate("2023-01-01T12:00:00Z")
@@ -50,8 +45,7 @@ public class WaRelativeTimeTest
     }
 
     @Test
-    public void testRenderRelativeTimeWithNumericHtml()
-    {
+    public void testRenderRelativeTimeWithNumericHtml() {
         // Auto numeric
         var s1 = new WaRelativeTime<>()
                 .setDate("2023-01-01T12:00:00Z")
@@ -72,8 +66,7 @@ public class WaRelativeTimeTest
     }
 
     @Test
-    public void testRenderRelativeTimeWithLangHtml()
-    {
+    public void testRenderRelativeTimeWithLangHtml() {
         var s = new WaRelativeTime<>()
                 .setDate("2023-01-01T12:00:00Z")
                 .setLang("fr")
@@ -84,8 +77,7 @@ public class WaRelativeTimeTest
     }
 
     @Test
-    public void testRenderRelativeTimeWithSyncHtml()
-    {
+    public void testRenderRelativeTimeWithSyncHtml() {
         var s = new WaRelativeTime<>()
                 .setDate("2023-01-01T12:00:00Z")
                 .setSync(true)
@@ -96,8 +88,7 @@ public class WaRelativeTimeTest
     }
 
     @Test
-    public void testRenderRelativeTimeWithDisplayHtml()
-    {
+    public void testRenderRelativeTimeWithDisplayHtml() {
         var s = new WaRelativeTime<>()
                 .setDate("2023-01-01T12:00:00Z")
                 .setDisplay("inline-block")
@@ -109,8 +100,7 @@ public class WaRelativeTimeTest
     }
 
     @Test
-    public void testRenderRelativeTimeWithBindingsHtml()
-    {
+    public void testRenderRelativeTimeWithBindingsHtml() {
         var s = new WaRelativeTime<>()
                 .bind("myDate")
                 .bindFormat("myFormat")

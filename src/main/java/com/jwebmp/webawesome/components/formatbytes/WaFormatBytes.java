@@ -12,8 +12,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaFormatBytesDirective", reference = "angular-awesome")
 @NgImportModule("WaFormatBytesDirective")
-public class WaFormatBytes<J extends WaFormatBytes<J>> extends DivSimple<J>
-{
+public class WaFormatBytes<J extends WaFormatBytes<J>> extends DivSimple<J> {
     /**
      * The number to format.
      */
@@ -35,29 +34,32 @@ public class WaFormatBytes<J extends WaFormatBytes<J>> extends DivSimple<J>
      * Optional locale string for localization (e.g., 'de', 'en-US').
      */
     private String lang;
+
     @SuppressWarnings("unchecked")
-    public J setValue(Number value)
-    {
+    public J setValue(Number value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setUnit(String unit)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setUnit(String unit) {
         this.unit = unit;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLang(String lang)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLang(String lang) {
         this.lang = lang;
         return (J) this;
     }
-    public WaFormatBytes()
-    {
+
+    public WaFormatBytes() {
         setTag("wa-format-bytes");
     }
 
@@ -66,31 +68,24 @@ public class WaFormatBytes<J extends WaFormatBytes<J>> extends DivSimple<J>
      *
      * @param value The number to format
      */
-    public WaFormatBytes(Number value)
-    {
+    public WaFormatBytes(Number value) {
         this();
         this.value = value;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", value.toString());
             }
-            if (!Strings.isNullOrEmpty(unit))
-            {
+            if (!Strings.isNullOrEmpty(unit)) {
                 addAttribute("unit", unit);
             }
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addAttribute("display", display);
             }
-            if (!Strings.isNullOrEmpty(lang))
-            {
+            if (!Strings.isNullOrEmpty(lang)) {
                 addAttribute("lang", lang);
             }
         }

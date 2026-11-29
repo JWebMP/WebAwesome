@@ -7,14 +7,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaBadgeTest
-{
+public class WaBadgeTest {
     @Test
-    public void testRenderBasicBadgeHtml()
-    {
-        var s = new WaBadge<>()
-                .setText("Basic Badge")
-                .toString(true);
+    public void testRenderBasicBadgeHtml() {
+        var s = new WaBadge<>().setText("Basic Badge").toString(true);
 
         System.out.println(s);
 
@@ -22,8 +18,7 @@ public class WaBadgeTest
     }
 
     @Test
-    public void testRenderBadgeWithVariantAndAppearanceHtml()
-    {
+    public void testRenderBadgeWithVariantAndAppearanceHtml() {
         var s = new WaBadge<>()
                 .setText("Warning Badge")
                 .setVariant(Variant.Warning)
@@ -36,8 +31,7 @@ public class WaBadgeTest
     }
 
     @Test
-    public void testRenderPillBadgeHtml()
-    {
+    public void testRenderPillBadgeHtml() {
         var s = new WaBadge<>()
                 .setText("Pill Badge")
                 .setVariant(Variant.Brand)
@@ -50,8 +44,7 @@ public class WaBadgeTest
     }
 
     @Test
-    public void testRenderPulsatingBadgeHtml()
-    {
+    public void testRenderPulsatingBadgeHtml() {
         var s = new WaBadge<>()
                 .setText("Pulsating Badge")
                 .setVariant(Variant.Danger)
@@ -64,8 +57,7 @@ public class WaBadgeTest
     }
 
     @Test
-    public void testRenderComplexBadgeHtml()
-    {
+    public void testRenderComplexBadgeHtml() {
         var s = new WaBadge<>()
                 .setText("Complex Badge")
                 .setVariant(Variant.Success)

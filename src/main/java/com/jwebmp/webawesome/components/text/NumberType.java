@@ -1,6 +1,7 @@
 package com.jwebmp.webawesome.components.text;
 
-public enum NumberType
-{
-    Currency, Decimal, Percent
+public enum NumberType {
+    Currency,
+    Decimal,
+    Percent
 }

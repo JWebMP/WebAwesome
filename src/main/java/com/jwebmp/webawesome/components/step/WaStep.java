@@ -12,8 +12,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaStepDirective", reference = "angular-awesome")
 @NgImportModule("WaStepDirective")
-public class WaStep<J extends WaStep<J>> extends DivSimple<J>
-{
+public class WaStep<J extends WaStep<J>> extends DivSimple<J> {
     private String name;
     private Boolean completed;
     private Boolean loading;
@@ -26,25 +25,84 @@ public class WaStep<J extends WaStep<J>> extends DivSimple<J>
     private IComponentHierarchyBase<?, ?> description;
     private IComponentHierarchyBase<?, ?> icon;
 
-    public WaStep() { setTag("wa-step"); }
-    public WaStep(String name) { this(); this.name = name; }
+    public WaStep() {
+        setTag("wa-step");
+    }
 
-    @SuppressWarnings("unchecked") public J setName(String value) { name = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setCompleted(Boolean value) { completed = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setLoading(Boolean value) { loading = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setDisabled(Boolean value) { disabled = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setVariant(Variant value) { variant = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setAttention(StepAttention value) { attention = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setWithDescription(Boolean value) { withDescription = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setActive(Boolean value) { active = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setPulseColor(String value) { pulseColor = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setDescription(IComponentHierarchyBase<?, ?> value) { description = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setIcon(IComponentHierarchyBase<?, ?> value) { icon = value; return (J) this; }
+    public WaStep(String name) {
+        this();
+        this.name = name;
+    }
 
-    @Override protected void init()
-    {
-        if (!isInitialized())
-        {
+    @SuppressWarnings("unchecked")
+    public J setName(String value) {
+        name = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCompleted(Boolean value) {
+        completed = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLoading(Boolean value) {
+        loading = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean value) {
+        disabled = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVariant(Variant value) {
+        variant = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAttention(StepAttention value) {
+        attention = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithDescription(Boolean value) {
+        withDescription = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setActive(Boolean value) {
+        active = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPulseColor(String value) {
+        pulseColor = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDescription(IComponentHierarchyBase<?, ?> value) {
+        description = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIcon(IComponentHierarchyBase<?, ?> value) {
+        icon = value;
+        return (J) this;
+    }
+
+    @Override
+    protected void init() {
+        if (!isInitialized()) {
             if (!Strings.isNullOrEmpty(name)) addAttribute("name", name);
             if (Boolean.TRUE.equals(completed)) addAttribute("completed", "");
             if (Boolean.TRUE.equals(loading)) addAttribute("loading", "");
@@ -60,10 +118,8 @@ public class WaStep<J extends WaStep<J>> extends DivSimple<J>
         super.init();
     }
 
-    private void slot(IComponentHierarchyBase<?, ?> component, String name)
-    {
-        if (component != null)
-        {
+    private void slot(IComponentHierarchyBase<?, ?> component, String name) {
+        if (component != null) {
             component.asAttributeBase().addAttribute("slot", name);
             add(component);
         }

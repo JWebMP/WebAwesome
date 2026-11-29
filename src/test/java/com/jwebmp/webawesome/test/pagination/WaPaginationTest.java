@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaPaginationTest
-{
+class WaPaginationTest {
     @Test
-    void rendersBasicPaginationTag()
-    {
+    void rendersBasicPaginationTag() {
         var s = new WaPagination<>().toString(true);
         System.out.println(s);
 
@@ -22,8 +20,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersNumericAttributes()
-    {
+    void rendersNumericAttributes() {
         var s = new WaPagination<>()
                 .setTotal(237)
                 .setPageSize(10)
@@ -41,8 +38,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersConstructorTotalAndPageSize()
-    {
+    void rendersConstructorTotalAndPageSize() {
         var s = new WaPagination<>(50, 5).toString(true);
         System.out.println(s);
 
@@ -51,8 +47,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaPagination<>()
                 .setWithoutNav(true)
                 .setWithEdges(true)
@@ -70,8 +65,7 @@ class WaPaginationTest
     }
 
     @Test
-    void omitsFalseBooleans()
-    {
+    void omitsFalseBooleans() {
         var s = new WaPagination<>()
                 .setWithEdges(false)
                 .setWithSummary(false)
@@ -85,8 +79,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersFormatAppearanceAndSize()
-    {
+    void rendersFormatAppearanceAndSize() {
         var s = new WaPagination<>()
                 .setFormat(PaginationFormat.Compact)
                 .setAppearance(PaginationAppearance.Filled)
@@ -100,8 +93,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersLabelAndHrefTemplate()
-    {
+    void rendersLabelAndHrefTemplate() {
         var s = new WaPagination<>()
                 .setLabel("Product pages")
                 .setHrefTemplate("/products?page={page}")
@@ -113,8 +105,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersEvents()
-    {
+    void rendersEvents() {
         var s = new WaPagination<>()
                 .setPageChangeEvent("onPageChange($event)")
                 .setBeforePageChangeEvent("onBeforePageChange($event)")
@@ -122,12 +113,13 @@ class WaPaginationTest
         System.out.println(s);
 
         assertTrue(s.contains("(wa-page-change)=\"onPageChange($event)\""), "Page change event expected");
-        assertTrue(s.contains("(wa-before-page-change)=\"onBeforePageChange($event)\""), "Before page change event expected");
+        assertTrue(
+                s.contains("(wa-before-page-change)=\"onBeforePageChange($event)\""),
+                "Before page change event expected");
     }
 
     @Test
-    void rendersPropertyBindings()
-    {
+    void rendersPropertyBindings() {
         var s = new WaPagination<>()
                 .bindTotal("total")
                 .bindPageSize("pageSize")
@@ -143,8 +135,7 @@ class WaPaginationTest
     }
 
     @Test
-    void rendersIconSlots()
-    {
+    void rendersIconSlots() {
         var s = new WaPagination<>()
                 .setPreviousIcon(new WaIcon<>("chevron-left"))
                 .setNextIcon(new WaIcon<>("chevron-right"))
@@ -159,4 +150,3 @@ class WaPaginationTest
         assertTrue(s.contains("slot=\"last-icon\""), "Last icon slot expected");
     }
 }
-

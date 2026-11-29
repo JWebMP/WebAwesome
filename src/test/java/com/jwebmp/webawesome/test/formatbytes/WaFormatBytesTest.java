@@ -5,68 +5,49 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaFormatBytesTest
-{
+public class WaFormatBytesTest {
     @Test
-    public void testRenderBasicFormatBytesHtml()
-    {
-        var s = new WaFormatBytes()
-                .setValue(1024)
-                .toString(true);
+    public void testRenderBasicFormatBytesHtml() {
+        var s = new WaFormatBytes().setValue(1024).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes value=\"1024\"></wa-format-bytes>", s);
     }
 
     @Test
-    public void testRenderFormatBytesWithConstructorHtml()
-    {
-        var s = new WaFormatBytes(1024)
-                .toString(true);
+    public void testRenderFormatBytesWithConstructorHtml() {
+        var s = new WaFormatBytes(1024).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes value=\"1024\"></wa-format-bytes>", s);
     }
 
     @Test
-    public void testRenderFormatBytesWithUnitHtml()
-    {
-        var s = new WaFormatBytes()
-                .setValue(1024)
-                .setUnit("bit")
-                .toString(true);
+    public void testRenderFormatBytesWithUnitHtml() {
+        var s = new WaFormatBytes().setValue(1024).setUnit("bit").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes unit=\"bit\" value=\"1024\"></wa-format-bytes>", s);
     }
 
     @Test
-    public void testRenderFormatBytesWithDisplayHtml()
-    {
-        var s = new WaFormatBytes()
-                .setValue(1024)
-                .setDisplay("long")
-                .toString(true);
+    public void testRenderFormatBytesWithDisplayHtml() {
+        var s = new WaFormatBytes().setValue(1024).setDisplay("long").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes display=\"long\" value=\"1024\"></wa-format-bytes>", s);
     }
 
     @Test
-    public void testRenderFormatBytesWithLangHtml()
-    {
-        var s = new WaFormatBytes()
-                .setValue(1024)
-                .setLang("de")
-                .toString(true);
+    public void testRenderFormatBytesWithLangHtml() {
+        var s = new WaFormatBytes().setValue(1024).setLang("de").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes lang=\"de\" value=\"1024\"></wa-format-bytes>", s);
     }
 
     @Test
-    public void testRenderFormatBytesWithAllOptionsHtml()
-    {
+    public void testRenderFormatBytesWithAllOptionsHtml() {
         var s = new WaFormatBytes()
                 .setValue(1024)
                 .setUnit("bit")
@@ -79,8 +60,7 @@ public class WaFormatBytesTest
     }
 
     @Test
-    public void testRenderFormatBytesWithLargeValueHtml()
-    {
+    public void testRenderFormatBytesWithLargeValueHtml() {
         var s = new WaFormatBytes()
                 .setValue(1024 * 1024 * 1024 * 2.5) // 2.5 GB
                 .toString(true);
@@ -90,11 +70,8 @@ public class WaFormatBytesTest
     }
 
     @Test
-    public void testRenderFormatBytesWithZeroValueHtml()
-    {
-        var s = new WaFormatBytes()
-                .setValue(0)
-                .toString(true);
+    public void testRenderFormatBytesWithZeroValueHtml() {
+        var s = new WaFormatBytes().setValue(0).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-bytes value=\"0\"></wa-format-bytes>", s);

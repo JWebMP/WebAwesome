@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.button;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -65,8 +64,16 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaButtonDirective", reference = "angular-awesome")
 @NgImportModule("WaButtonDirective")
-public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements TooltipCapable<J>, VariantCapable<J>, GapCapable<J>, BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, TransitionTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaButton<J extends WaButton<J>> extends DivSimple<J>
+        implements TooltipCapable<J>,
+                VariantCapable<J>,
+                GapCapable<J>,
+                BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                FocusTokenCapable<J>,
+                TransitionTokenCapable<J>,
+                TypographyTokenCapable<J> {
     private Variant variant;
     private Appearance appearance;
     private Size size;
@@ -107,112 +114,132 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements Too
      * Initializes the component with a default tag of `wa-button`.
      */
     @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(Appearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(Appearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPill(Boolean pill)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCaret(Boolean caret)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCaret(Boolean caret) {
         this.caret = caret;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLoading(Boolean loading)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLoading(Boolean loading) {
         this.loading = loading;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithStart(Boolean withStart)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithStart(Boolean withStart) {
         this.withStart = withStart;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithEnd(Boolean withEnd)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithEnd(Boolean withEnd) {
         this.withEnd = withEnd;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPrefix(IComponentHierarchyBase<GlobalChildren, ?> prefix)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPrefix(IComponentHierarchyBase<GlobalChildren, ?> prefix) {
         this.prefix = prefix;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSuffix(IComponentHierarchyBase<GlobalChildren, ?> suffix)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSuffix(IComponentHierarchyBase<GlobalChildren, ?> suffix) {
         this.suffix = suffix;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInvalidEvent(String invalidEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInvalidEvent(String invalidEvent) {
         this.invalidEvent = invalidEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setType(InputButtonType<?> type)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setType(InputButtonType<?> type) {
         this.type = type;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormId(String formId)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormId(String formId) {
         this.formId = formId;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormAction(String formAction)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormAction(String formAction) {
         this.formAction = formAction;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormEnctype(String formEnctype)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormEnctype(String formEnctype) {
         this.formEnctype = formEnctype;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormMethod(String formMethod)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormMethod(String formMethod) {
         this.formMethod = formMethod;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormNoValidate(Boolean formNoValidate)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormNoValidate(Boolean formNoValidate) {
         this.formNoValidate = formNoValidate;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormTarget(String formTarget)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormTarget(String formTarget) {
         this.formTarget = formTarget;
         return (J) this;
-    }    public WaButton()
-    {
+    }
+
+    public WaButton() {
         setTag("wa-button");
     }
 
@@ -221,8 +248,7 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements Too
      *
      * @param text The text to display on the button.
      */
-    public WaButton(String text)
-    {
+    public WaButton(String text) {
         this();
         setText(text);
     }
@@ -233,8 +259,7 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements Too
      * @param text    The text to display on the button.
      * @param variant The visual variant of the button (e.g., Primary, Secondary).
      */
-    public WaButton(String text, Variant variant)
-    {
+    public WaButton(String text, Variant variant) {
         this();
         setText(text);
         this.variant = variant;
@@ -246,102 +271,73 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements Too
      * Adds prefix and suffix components if specified.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (variant != null)
-            {
-                addAttribute("variant", variant.toString()
-                                               .toLowerCase());
+    protected void init() {
+        if (!isInitialized()) {
+            if (variant != null) {
+                addAttribute("variant", variant.toString().toLowerCase());
             }
-            if (appearance != null)
-            {
-                addAttribute("appearance", appearance.toString()
-                                                     .toLowerCase());
+            if (appearance != null) {
+                addAttribute("appearance", appearance.toString().toLowerCase());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (pill != null && pill)
-            {
+            if (pill != null && pill) {
                 addAttribute("pill", "");
             }
-            if (prefix != null)
-            {
-                prefix.asAttributeBase()
-                      .addAttribute("slot", "start");
+            if (prefix != null) {
+                prefix.asAttributeBase().addAttribute("slot", "start");
                 add(prefix);
             }
-            if (suffix != null)
-            {
-                suffix.asAttributeBase()
-                      .addAttribute("slot", "end");
+            if (suffix != null) {
+                suffix.asAttributeBase().addAttribute("slot", "end");
                 add(suffix);
             }
-            if (caret != null && caret)
-            {
+            if (caret != null && caret) {
                 addAttribute("with-caret", "");
             }
-            if (loading != null && loading)
-            {
+            if (loading != null && loading) {
                 addAttribute("loading", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (withStart != null && withStart)
-            {
+            if (withStart != null && withStart) {
                 addAttribute("with-start", "");
             }
-            if (withEnd != null && withEnd)
-            {
+            if (withEnd != null && withEnd) {
                 addAttribute("with-end", "");
             }
-            if (type != null)
-            {
-                addAttribute("type", type.toString()
-                                         .toLowerCase());
+            if (type != null) {
+                addAttribute("type", type.toString().toLowerCase());
             }
-            if (formId != null)
-            {
+            if (formId != null) {
                 addAttribute("form", formId);
             }
-            if (formAction != null)
-            {
+            if (formAction != null) {
                 addAttribute("formaction", formAction);
             }
-            if (formEnctype != null)
-            {
+            if (formEnctype != null) {
                 addAttribute("formenctype", formEnctype);
             }
-            if (formMethod != null)
-            {
+            if (formMethod != null) {
                 addAttribute("formmethod", formMethod);
             }
-            if (formNoValidate != null && formNoValidate)
-            {
+            if (formNoValidate != null && formNoValidate) {
                 addAttribute("formnovalidate", "");
             }
-            if (formTarget != null)
-            {
+            if (formTarget != null) {
                 addAttribute("formtarget", formTarget);
             }
 
             // Add event handlers if specified
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("wa-blur", blurEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("wa-focus", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(invalidEvent))
-            {
+            if (!Strings.isNullOrEmpty(invalidEvent)) {
                 addAttribute("wa-invalid", invalidEvent);
             }
         }
@@ -357,21 +353,16 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J> implements Too
      * @return The current instance of WaButton for method chaining.
      */
     @SuppressWarnings("unchecked")
-    public J setAsLink(String href, String target, String download)
-    {
-        if (!Strings.isNullOrEmpty(href))
-        {
+    public J setAsLink(String href, String target, String download) {
+        if (!Strings.isNullOrEmpty(href)) {
             addAttribute("href", href);
         }
-        if (!Strings.isNullOrEmpty(target))
-        {
+        if (!Strings.isNullOrEmpty(target)) {
             addAttribute("target", target);
         }
-        if (!Strings.isNullOrEmpty(download))
-        {
+        if (!Strings.isNullOrEmpty(download)) {
             addAttribute("download", download);
         }
         return (J) this;
     }
-
 }

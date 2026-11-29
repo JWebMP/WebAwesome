@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaCarouselTest
-{
+public class WaCarouselTest {
     @Test
-    public void testRenderBasicCarouselHtml()
-    {
+    public void testRenderBasicCarouselHtml() {
         var carousel = new WaCarousel();
         var item1 = new WaCarouselItem();
         var image1 = new Image<>();
@@ -40,8 +38,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithNavigationAndPaginationHtml()
-    {
+    public void testRenderCarouselWithNavigationAndPaginationHtml() {
         var carousel = new WaCarousel();
         carousel.setNavigation(true);
         carousel.setPagination(true);
@@ -64,8 +61,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithAutoplayHtml()
-    {
+    public void testRenderCarouselWithAutoplayHtml() {
         var carousel = new WaCarousel();
         carousel.setAutoplay(true);
         carousel.setAutoplayInterval(5000);
@@ -88,8 +84,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithLoopAndMouseDraggingHtml()
-    {
+    public void testRenderCarouselWithLoopAndMouseDraggingHtml() {
         var carousel = new WaCarousel();
         carousel.setLoop(true);
         carousel.setMouseDragging(true);
@@ -112,8 +107,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithOrientationHtml()
-    {
+    public void testRenderCarouselWithOrientationHtml() {
         var carousel = new WaCarousel();
         carousel.setOrientation("vertical");
 
@@ -135,8 +129,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithSlidesPerPageAndMoveHtml()
-    {
+    public void testRenderCarouselWithSlidesPerPageAndMoveHtml() {
         var carousel = new WaCarousel();
         carousel.setSlidesPerPage(3);
         carousel.setSlidesPerMove(1);
@@ -161,8 +154,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithCustomNavigationIconsHtml()
-    {
+    public void testRenderCarouselWithCustomNavigationIconsHtml() {
         var carousel = new WaCarousel();
         carousel.setNavigation(true);
 
@@ -194,8 +186,7 @@ public class WaCarouselTest
     }
 
     @Test
-    public void testRenderCarouselWithAllAttributesHtml()
-    {
+    public void testRenderCarouselWithAllAttributesHtml() {
         var carousel = new WaCarousel();
         carousel.setNavigation(true);
         carousel.setPagination(true);
@@ -228,7 +219,9 @@ public class WaCarouselTest
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-carousel autoplay autoplay-interval=\"4000\" loop mouse-dragging navigation orientation=\"horizontal\" pagination slides-per-move=\"1\" slides-per-page=\"2\">"));
+        assertTrue(
+                s.contains(
+                        "<wa-carousel autoplay autoplay-interval=\"4000\" loop mouse-dragging navigation orientation=\"horizontal\" pagination slides-per-move=\"1\" slides-per-page=\"2\">"));
         assertTrue(s.contains("<wa-icon name=\"chevron-left\" slot=\"previous-icon\"></wa-icon>"));
         assertTrue(s.contains("<wa-icon name=\"chevron-right\" slot=\"next-icon\"></wa-icon>"));
         assertTrue(s.contains("<wa-carousel-item>"));

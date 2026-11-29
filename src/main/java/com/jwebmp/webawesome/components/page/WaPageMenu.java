@@ -11,14 +11,12 @@ import com.jwebmp.webawesome.components.PageSize;
  * This component provides a menu area for navigation or other controls.
  */
 @NgComponentReference(RouterModuleConfig.class)
-public class WaPageMenu<J extends WaPageMenu<J>> extends DivSimple<J>
-{
+public class WaPageMenu<J extends WaPageMenu<J>> extends DivSimple<J> {
     /**
      * Default constructor for the WaPageMenu class.
      * Sets the slot attribute to "menu".
      */
-    public WaPageMenu()
-    {
+    public WaPageMenu() {
         addAttribute("slot", "menu");
     }
 
@@ -28,17 +26,14 @@ public class WaPageMenu<J extends WaPageMenu<J>> extends DivSimple<J>
      * @param pageSize The page size when this component should be shown.
      * @return This component for method chaining.
      */
-    public @org.jspecify.annotations.NonNull J setShowWhenPageSize(PageSize pageSize)
-    {
+    public @org.jspecify.annotations.NonNull J setShowWhenPageSize(PageSize pageSize) {
         addClass("wa-body-" + pageSize.getSize());
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J addRouterLink(String path, String text)
-    {
-        if (!path.startsWith("#") && !path.startsWith("/"))
-        {
+    public J addRouterLink(String path, String text) {
+        if (!path.startsWith("#") && !path.startsWith("/")) {
             path = "/" + path;
         }
         Link<?> aLink = new Link<>();

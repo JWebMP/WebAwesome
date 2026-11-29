@@ -25,13 +25,11 @@ import com.jwebmp.core.base.html.Image;
  */
 @NgImportReference(value = "WaCarouselItemDirective", reference = "angular-awesome")
 @NgImportModule("WaCarouselItemDirective")
-public class WaCarouselItem<J extends WaCarouselItem<J>> extends DivSimple<J>
-{
+public class WaCarouselItem<J extends WaCarouselItem<J>> extends DivSimple<J> {
     /**
      * Creates a new WaCarouselItem component
      */
-    public WaCarouselItem()
-    {
+    public WaCarouselItem() {
         setTag("wa-carousel-item");
     }
 
@@ -42,8 +40,7 @@ public class WaCarouselItem<J extends WaCarouselItem<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J addImage(Image<?> image)
-    {
+    public J addImage(Image<?> image) {
         add(image);
         return (J) this;
     }

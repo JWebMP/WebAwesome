@@ -26,16 +26,15 @@ class WaInputTest {
         Assertions.assertTrue(html.contains("type=\"text\""), "Type expected");
         Assertions.assertTrue(html.contains("value=\"John\""), "Value expected");
         Assertions.assertTrue(html.contains(" disabled"), "Disabled boolean should render");
-        Assertions.assertFalse(html.contains(" readonly=\"\"") || html.contains(" readonly "), "Readonly false should not render");
+        Assertions.assertFalse(
+                html.contains(" readonly=\"\"") || html.contains(" readonly "), "Readonly false should not render");
         Assertions.assertTrue(html.contains(" required"), "Required boolean should render");
     }
 
     @Test
     void acceptsNumbersAsStringsForAttributes() {
         Page<?> p = new Page<>();
-        WaInput<?> input = new WaInput<>()
-                .setMinlength("3")
-                .setMaxlength("10");
+        WaInput<?> input = new WaInput<>().setMinlength("3").setMaxlength("10");
         p.getBody().add(input);
         String html = p.toString(true);
         Assertions.assertTrue(html.contains(" minlength=\"3\""), "minlength should accept string");

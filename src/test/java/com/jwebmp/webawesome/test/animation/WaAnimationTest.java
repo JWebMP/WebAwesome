@@ -8,11 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaAnimationTest
-{
+public class WaAnimationTest {
     @Test
-    public void testRenderAnimationHtml()
-    {
+    public void testRenderAnimationHtml() {
         var s = new WaAnimation(Animation.bounce, true)
                 .setDuration(1000)
                 .setIterations("3")
@@ -27,8 +25,7 @@ public class WaAnimationTest
     }
 
     @Test
-    public void testRenderAnimationWithChildHtml()
-    {
+    public void testRenderAnimationWithChildHtml() {
         var s = new WaAnimation(Animation.rubberBand)
                 .setDuration(2000)
                 .add(new com.jwebmp.core.base.html.Div<>().addClass("box"))
@@ -43,8 +40,7 @@ public class WaAnimationTest
     }
 
     @Test
-    public void testRenderAnimationWithStylesHtml()
-    {
+    public void testRenderAnimationWithStylesHtml() {
         var s = new WaAnimation(Animation.fadeIn)
                 .setIconSize("1.5rem")
                 .setControlBoxSize("2.5rem")

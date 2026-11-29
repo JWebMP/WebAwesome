@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-public class WaPopoverTest
-{
+public class WaPopoverTest {
     @Test
-    public void testBasicPopover()
-    {
+    public void testBasicPopover() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-anchor");
 
@@ -23,15 +21,12 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("wa-popover"));
-        assertTrue(popover.toString(true)
-                          .contains("for=\"popover-anchor\""));
+        assertTrue(popover.toString(true).contains("wa-popover"));
+        assertTrue(popover.toString(true).contains("for=\"popover-anchor\""));
     }
 
     @Test
-    public void testPopoverWithPlacement()
-    {
+    public void testPopoverWithPlacement() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-placement");
 
@@ -42,13 +37,11 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("placement=\"bottom\""));
+        assertTrue(popover.toString(true).contains("placement=\"bottom\""));
     }
 
     @Test
-    public void testPopoverWithDistance()
-    {
+    public void testPopoverWithDistance() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-distance");
 
@@ -59,13 +52,11 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("distance=\"20\""));
+        assertTrue(popover.toString(true).contains("distance=\"20\""));
     }
 
     @Test
-    public void testPopoverWithSkidding()
-    {
+    public void testPopoverWithSkidding() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-skidding");
 
@@ -76,13 +67,11 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("skidding=\"10\""));
+        assertTrue(popover.toString(true).contains("skidding=\"10\""));
     }
 
     @Test
-    public void testPopoverWithOpen()
-    {
+    public void testPopoverWithOpen() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-open");
 
@@ -93,13 +82,11 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("open"));
+        assertTrue(popover.toString(true).contains("open"));
     }
 
     @Test
-    public void testPopoverWithCustomStyles()
-    {
+    public void testPopoverWithCustomStyles() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-styles");
 
@@ -122,8 +109,7 @@ public class WaPopoverTest
     }
 
     @Test
-    public void testPopoverWithEvents()
-    {
+    public void testPopoverWithEvents() {
         Button anchor = new Button("Show Popover");
         anchor.setID("popover-events");
 
@@ -137,13 +123,9 @@ public class WaPopoverTest
 
         System.out.println(popover.toString(true));
 
-        assertTrue(popover.toString(true)
-                          .contains("(wa-show)=\"console.log('Popover showing')\""));
-        assertTrue(popover.toString(true)
-                          .contains("(wa-after-show)=\"console.log('Popover shown')\""));
-        assertTrue(popover.toString(true)
-                          .contains("(wa-hide)=\"console.log('Popover hiding')\""));
-        assertTrue(popover.toString(true)
-                          .contains("(wa-after-hide)=\"console.log('Popover hidden')\""));
+        assertTrue(popover.toString(true).contains("(wa-show)=\"console.log('Popover showing')\""));
+        assertTrue(popover.toString(true).contains("(wa-after-show)=\"console.log('Popover shown')\""));
+        assertTrue(popover.toString(true).contains("(wa-hide)=\"console.log('Popover hiding')\""));
+        assertTrue(popover.toString(true).contains("(wa-after-hide)=\"console.log('Popover hidden')\""));
     }
 }

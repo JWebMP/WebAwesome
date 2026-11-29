@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.colorpicker;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
@@ -14,7 +13,6 @@ import com.jwebmp.webawesome.components.Size;
 import lombok.Getter;
 import java.util.List;
 import java.util.stream.Collectors;
-
 
 /**
  * WaColorPicker is a customizable web component for selecting colors with specific configurations.
@@ -43,8 +41,8 @@ import java.util.stream.Collectors;
 @Getter
 @NgImportReference(value = "WaColorPickerDirective", reference = "angular-awesome")
 @NgImportModule("WaColorPickerDirective")
-public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * The label displayed alongside the color picker.
      * It provides users with a description or context of what the color picker is for.
@@ -137,6 +135,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * Custom styling properties
      */
     private String swatchSize;
+
     private String swatchSpacing;
     private String borderRadius;
     private String dropdownWidth;
@@ -147,117 +146,138 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * Sets up the component with the required tag for integration.
      */
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabelSlot(IComponentHierarchyBase<?, ?> labelSlot) {
         this.labelSlot = labelSlot;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormat(String format)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormat(String format) {
         this.format = format;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNoFormatToggle(Boolean noFormatToggle)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoFormatToggle(Boolean noFormatToggle) {
         this.noFormatToggle = noFormatToggle;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSwatches(List<String> swatches)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSwatches(List<String> swatches) {
         this.swatches = swatches;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOpacity(Boolean opacity)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOpacity(Boolean opacity) {
         this.opacity = opacity;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setUppercase(Boolean uppercase)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setUppercase(Boolean uppercase) {
         this.uppercase = uppercase;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHintSlot(IComponentHierarchyBase<?, ?> hintSlot) {
         this.hintSlot = hintSlot;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlacement(String placement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlacement(String placement) {
         this.placement = placement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSwatchSize(String swatchSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSwatchSize(String swatchSize) {
         this.swatchSize = swatchSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSwatchSpacing(String swatchSpacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSwatchSpacing(String swatchSpacing) {
         this.swatchSpacing = swatchSpacing;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderRadius(String borderRadius)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDropdownWidth(String dropdownWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDropdownWidth(String dropdownWidth) {
         this.dropdownWidth = dropdownWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDropdownHeight(String dropdownHeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDropdownHeight(String dropdownHeight) {
         this.dropdownHeight = dropdownHeight;
         return (J) this;
-    }    public WaColorPicker()
-    {
+    }
+
+    public WaColorPicker() {
         setTag("wa-color-picker");
     }
 
@@ -267,8 +287,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J focus()
-    {
+    public J focus() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -280,8 +299,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J blur()
-    {
+    public J blur() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -293,8 +311,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * @param format The format to return the color value in (hex, rgb, hsl, hsv)
      * @return The formatted color string
      */
-    public String getFormattedValue(String format)
-    {
+    public String getFormattedValue(String format) {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return "";
@@ -306,8 +323,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J reportValidity()
-    {
+    public J reportValidity() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -322,126 +338,93 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
      * @param a Alpha value
      * @return The hex color string
      */
-    public String getHexString(double h, double s, double v, double a)
-    {
+    public String getHexString(double h, double s, double v, double a) {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return "";
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
+    protected void init() {
+        if (!isInitialized()) {
             // Handle label
-            if (labelSlot != null)
-            {
-                labelSlot.asAttributeBase()
-                         .addAttribute("slot", "label");
+            if (labelSlot != null) {
+                labelSlot.asAttributeBase().addAttribute("slot", "label");
                 add(labelSlot);
-            }
-            else if (label != null)
-            {
+            } else if (label != null) {
                 addAttribute("label", label);
             }
 
             // Handle hint
-            if (hintSlot != null)
-            {
-                hintSlot.asAttributeBase()
-                        .addAttribute("slot", "hint");
+            if (hintSlot != null) {
+                hintSlot.asAttributeBase().addAttribute("slot", "hint");
                 add(hintSlot);
-            }
-            else if (!Strings.isNullOrEmpty(hint))
-            {
+            } else if (!Strings.isNullOrEmpty(hint)) {
                 addAttribute("hint", hint);
             }
 
             // Handle other attributes
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value);
             }
-            if (format != null)
-            {
+            if (format != null) {
                 addAttribute("format", format);
             }
-            if (noFormatToggle != null && noFormatToggle)
-            {
+            if (noFormatToggle != null && noFormatToggle) {
                 addAttribute("no-format-toggle", "");
             }
-            if (swatches != null)
-            {
-                var text = swatches.stream()
-                                   .collect(Collectors.joining(";"));
+            if (swatches != null) {
+                var text = swatches.stream().collect(Collectors.joining(";"));
                 addAttribute("swatches", text);
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (opacity != null && opacity)
-            {
+            if (opacity != null && opacity) {
                 addAttribute("opacity", "");
             }
-            if (form != null)
-            {
+            if (form != null) {
                 addAttribute("form", form);
             }
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 String defaultName = getClass().getName().replace('.', '_');
-                if (!getName().equals(defaultName))
-                {
+                if (!getName().equals(defaultName)) {
                     addAttribute("name", getName());
                 }
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (uppercase != null && uppercase)
-            {
+            if (uppercase != null && uppercase) {
                 addAttribute("uppercase", "");
             }
-            if (!Strings.isNullOrEmpty(placement))
-            {
+            if (!Strings.isNullOrEmpty(placement)) {
                 addAttribute("placement", placement);
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
 
             // Handle custom styling properties (maintain order per docs/tests)
-            if (borderRadius != null)
-            {
+            if (borderRadius != null) {
                 addStyle("--border-radius", borderRadius);
             }
-            if (dropdownHeight != null)
-            {
+            if (dropdownHeight != null) {
                 addStyle("--dropdown-height", dropdownHeight);
             }
-            if (dropdownWidth != null)
-            {
+            if (dropdownWidth != null) {
                 addStyle("--dropdown-width", dropdownWidth);
             }
-            if (swatchSize != null)
-            {
+            if (swatchSize != null) {
                 addStyle("--swatch-size", swatchSize);
             }
-            if (swatchSpacing != null)
-            {
+            if (swatchSpacing != null) {
                 addStyle("--swatch-spacing", swatchSpacing);
             }
         }
@@ -450,8 +433,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J> impl
 
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }

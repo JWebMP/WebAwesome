@@ -6,8 +6,7 @@ package com.jwebmp.webawesome.components.timeinput;
  * Both the shorthand ({@code xs}, {@code s}, {@code m}, {@code l}, {@code xl}) and the long forms
  * ({@code small}, {@code medium}, {@code large}) are valid. Default is {@code m}.
  */
-public enum TimeInputSize
-{
+public enum TimeInputSize {
     Xs("xs"),
     S("s"),
     M("m"),
@@ -19,15 +18,12 @@ public enum TimeInputSize
 
     private final String value;
 
-    TimeInputSize(String value)
-    {
+    TimeInputSize(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-

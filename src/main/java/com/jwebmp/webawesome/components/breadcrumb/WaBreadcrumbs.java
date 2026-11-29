@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.breadcrumb;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TypographyTokenCapable;
 import com.jwebmp.core.base.html.DivSimple;
@@ -13,8 +12,8 @@ import lombok.Getter;
  * use WaBreadcrumb + WaBreadcrumbItem directly.
  */
 @Getter
-public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     /**
      * Optional global separator projected before items
      */
@@ -24,41 +23,37 @@ public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J> impl
      * Screen-reader label for accessibility
      */
     private String label;
+
     @SuppressWarnings("unchecked")
-    public J setSeparator(IComponentHierarchyBase<?, ?> separator)
-    {
+    public J setSeparator(IComponentHierarchyBase<?, ?> separator) {
         this.separator = separator;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
-    public WaBreadcrumbs()
-    {
+
+    public WaBreadcrumbs() {
         setTag("wa-breadcrumbs");
     }
 
-    public WaBreadcrumbs(String label)
-    {
+    public WaBreadcrumbs(String label) {
         this();
         this.label = label;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (separator != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (separator != null) {
                 separator.asAttributeBase().addAttribute("slot", "separator");
                 // Ensure the separator appears before any items
                 add(0, separator);
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
         }

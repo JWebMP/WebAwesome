@@ -10,11 +10,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaOtpInputTest
-{
+class WaOtpInputTest {
     @Test
-    void rendersBasicOtpInputTag()
-    {
+    void rendersBasicOtpInputTag() {
         var s = new WaOtpInput<>().toString(true);
         System.out.println(s);
 
@@ -23,12 +21,8 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersLengthAndFormat()
-    {
-        var s = new WaOtpInput<>()
-                .setLength(6)
-                .setFormat("###-###")
-                .toString(true);
+    void rendersLengthAndFormat() {
+        var s = new WaOtpInput<>().setLength(6).setFormat("###-###").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("length=\"6\""), "Length expected");
@@ -36,8 +30,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersEnumAttributes()
-    {
+    void rendersEnumAttributes() {
         var s = new WaOtpInput<>()
                 .setAppearance(OtpAppearance.Filled_Outlined)
                 .setType(OtpType.Alphanumeric)
@@ -53,8 +46,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaOtpInput<>()
                 .setMask(true)
                 .setWithMask(true)
@@ -76,12 +68,8 @@ class WaOtpInputTest
     }
 
     @Test
-    void omitsFalseBooleansAndDefaultAutocomplete()
-    {
-        var s = new WaOtpInput<>()
-                .setRequired(false)
-                .setDisabled(false)
-                .toString(true);
+    void omitsFalseBooleansAndDefaultAutocomplete() {
+        var s = new WaOtpInput<>().setRequired(false).setDisabled(false).toString(true);
         System.out.println(s);
 
         assertFalse(s.contains("required"), "required should not render when false");
@@ -90,8 +78,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersLabelHintNameAndForm()
-    {
+    void rendersLabelHintNameAndForm() {
         var s = new WaOtpInput<>("Verification code")
                 .setHint("Check your email")
                 .setName("otp")
@@ -108,8 +95,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersCssCustomProperties()
-    {
+    void rendersCssCustomProperties() {
         var s = new WaOtpInput<>()
                 .setSegmentSize("3rem")
                 .setSegmentGap("0.5rem")
@@ -118,15 +104,16 @@ class WaOtpInputTest
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("--segment-size:3rem") || s.contains("--segment-size: 3rem"), "Segment size custom property expected");
+        assertTrue(
+                s.contains("--segment-size:3rem") || s.contains("--segment-size: 3rem"),
+                "Segment size custom property expected");
         assertTrue(s.contains("--segment-gap"), "Segment gap custom property expected");
         assertTrue(s.contains("--segment-border-radius"), "Segment border radius custom property expected");
         assertTrue(s.contains("--mask-char"), "Mask char custom property expected");
     }
 
     @Test
-    void rendersEvents()
-    {
+    void rendersEvents() {
         var s = new WaOtpInput<>()
                 .setInputEvent("onInput($event)")
                 .setChangeEvent("onChange($event)")
@@ -144,8 +131,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersFormBindings()
-    {
+    void rendersFormBindings() {
         var s = new WaOtpInput<>()
                 .setFormControlName("otp")
                 .bindValue("otpValue")
@@ -157,8 +143,7 @@ class WaOtpInputTest
     }
 
     @Test
-    void rendersSlots()
-    {
+    void rendersSlots() {
         var s = new WaOtpInput<>()
                 .setLabelSlot(new Span<>().setText("Code"))
                 .setHintSlot(new Span<>().setText("6 digits"))
@@ -169,4 +154,3 @@ class WaOtpInputTest
         assertTrue(s.contains("slot=\"hint\""), "Hint slot expected");
     }
 }
-

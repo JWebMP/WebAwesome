@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.badge;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ColourCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -49,8 +48,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaBadgeDirective", reference = "angular-awesome")
 @NgImportModule("WaBadgeDirective")
-public class WaBadge<J extends WaBadge<J>> extends DivSimple<J> implements VariantCapable<J>, BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>, ColourCapable<J>
-{
+public class WaBadge<J extends WaBadge<J>> extends DivSimple<J>
+        implements VariantCapable<J>,
+                BorderTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                TypographyTokenCapable<J>,
+                ColourCapable<J> {
     private Variant variant;
     private Appearance appearance;
 
@@ -69,77 +72,66 @@ public class WaBadge<J extends WaBadge<J>> extends DivSimple<J> implements Varia
     private String pulseColor;
     private String fontSize;
 
-    public WaBadge()
-    {
+    public WaBadge() {
         setTag("wa-badge");
     }
 
     @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAppearance(Appearance appearance)
-    {
+    public J setAppearance(Appearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPill(Boolean pill)
-    {
+    public J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPulse(Boolean pulse)
-    {
+    public J setPulse(Boolean pulse) {
         this.pulse = pulse;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAttention(BadgeAttention attention)
-    {
+    public J setAttention(BadgeAttention attention) {
         this.attention = attention;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBorderColor(String borderColor)
-    {
+    public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setTextColor(String textColor)
-    {
+    public J setTextColor(String textColor) {
         this.textColor = textColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPulseColor(String pulseColor)
-    {
+    public J setPulseColor(String pulseColor) {
         this.pulseColor = pulseColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
@@ -149,59 +141,44 @@ public class WaBadge<J extends WaBadge<J>> extends DivSimple<J> implements Varia
      */
     @SuppressWarnings("unchecked")
     @Override
-    public J setFontSize(WaTypographyToken token)
-    {
+    public J setFontSize(WaTypographyToken token) {
         this.fontSize = token.var();
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (variant != null)
-            {
-                addAttribute("variant", variant.toString()
-                                               .toLowerCase());
+    protected void init() {
+        if (!isInitialized()) {
+            if (variant != null) {
+                addAttribute("variant", variant.toString().toLowerCase());
             }
-            if (pill != null && pill)
-            {
+            if (pill != null && pill) {
                 addAttribute("pill", "");
             }
-            if (pulse != null && pulse)
-            {
+            if (pulse != null && pulse) {
                 addAttribute("pulse", "");
             }
-            if (attention != null)
-            {
+            if (attention != null) {
                 addAttribute("attention", attention.toString());
             }
-            if (appearance != null)
-            {
-                addAttribute("appearance", appearance.toString()
-                                                     .toLowerCase());
+            if (appearance != null) {
+                addAttribute("appearance", appearance.toString().toLowerCase());
             }
 
             // Apply custom style properties
-            if (backgroundColor != null)
-            {
+            if (backgroundColor != null) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (borderColor != null)
-            {
+            if (borderColor != null) {
                 addStyle("--border-color", borderColor);
             }
-            if (textColor != null)
-            {
+            if (textColor != null) {
                 addStyle("--text-color", textColor);
             }
-            if (pulseColor != null)
-            {
+            if (pulseColor != null) {
                 addStyle("--pulse-color", pulseColor);
             }
-            if (fontSize != null)
-            {
+            if (fontSize != null) {
                 addStyle("font-size", fontSize);
             }
         }

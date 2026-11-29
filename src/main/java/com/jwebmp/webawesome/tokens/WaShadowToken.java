@@ -4,8 +4,7 @@ package com.jwebmp.webawesome.tokens;
  * Web Awesome shadow design tokens.
  * Controls elevation via box-shadow across components.
  */
-public enum WaShadowToken
-{
+public enum WaShadowToken {
     // Composite shadows
     /** Small elevation shadow. */
     ShadowS("--wa-shadow-s"),
@@ -56,22 +55,19 @@ public enum WaShadowToken
 
     private final String token;
 
-    WaShadowToken(String token)
-    {
+    WaShadowToken(String token) {
         this.token = token;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return token;
     }
 
     /**
      * Returns the token wrapped as a CSS {@code var()} reference.
      */
-    public String var()
-    {
+    public String var() {
         return "var(" + token + ")";
     }
 }

@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.callout;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -21,8 +20,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaCalloutDirective", reference = "angular-awesome")
 @NgImportModule("WaCalloutDirective")
-public class WaCallout<J extends WaCallout<J>> extends DivSimple<J> implements VariantCapable<J>, BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaCallout<J extends WaCallout<J>> extends DivSimple<J>
+        implements VariantCapable<J>,
+                BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                TypographyTokenCapable<J> {
     /**
      * Optional icon slot
      */
@@ -42,58 +45,51 @@ public class WaCallout<J extends WaCallout<J>> extends DivSimple<J> implements V
      * The size of the callout
      */
     private Size size;
+
     @SuppressWarnings("unchecked")
-    public J setIcon(IComponentHierarchyBase<?, ?> icon)
-    {
+    public J setIcon(IComponentHierarchyBase<?, ?> icon) {
         this.icon = icon;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(Appearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(Appearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
-    public WaCallout()
-    {
+
+    public WaCallout() {
         setTag("wa-callout");
         setRenderTextBeforeChildren(false);
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (icon != null)
-            {
-                icon.asAttributeBase()
-                    .addAttribute("slot", "icon");
+    protected void init() {
+        if (!isInitialized()) {
+            if (icon != null) {
+                icon.asAttributeBase().addAttribute("slot", "icon");
                 add(icon);
             }
-            if (variant != null)
-            {
-                addAttribute("variant", variant.toString()
-                                               .toLowerCase());
+            if (variant != null) {
+                addAttribute("variant", variant.toString().toLowerCase());
             }
-            if (appearance != null)
-            {
-                addAttribute("appearance", appearance.toString()
-                                                     .toLowerCase());
+            if (appearance != null) {
+                addAttribute("appearance", appearance.toString().toLowerCase());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
         }
         super.init();

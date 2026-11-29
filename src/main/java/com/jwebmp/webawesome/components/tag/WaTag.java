@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tag;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TypographyTokenCapable;
@@ -22,8 +21,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaTagDirective", reference = "angular-awesome")
 @NgImportModule("WaTagDirective")
-public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCapable<J>, BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaTag<J extends WaTag<J>> extends DivSimple<J>
+        implements VariantCapable<J>, BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     /**
      * The theme of the tag (brand, neutral, success, warning, danger, inherit)
      */
@@ -53,28 +52,31 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * Creates a new WaTag with the tag "wa-tag"
      */
     @SuppressWarnings("unchecked")
-    public J setVariant(Variant variant)
-    {
+    public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(TagAppearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(TagAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPill(Boolean pill)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRemovable(Boolean removable)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRemovable(Boolean removable) {
         this.removable = removable;
         return (J) this;
     }
@@ -88,41 +90,30 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @param withRemove Whether the tag renders a remove button
      * @return This component
      */
-    public J setWithRemove(Boolean withRemove)
-    {
+    public J setWithRemove(Boolean withRemove) {
         return setRemovable(withRemove);
     }
 
-    public WaTag()
-    {
+    public WaTag() {
         setTag("wa-tag");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (variant != null)
-            {
-                addAttribute("variant", variant.toString()
-                                               .toLowerCase());
+    protected void init() {
+        if (!isInitialized()) {
+            if (variant != null) {
+                addAttribute("variant", variant.toString().toLowerCase());
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.toString()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.toString().toLowerCase());
             }
-            if (pill != null && pill)
-            {
+            if (pill != null && pill) {
                 addAttribute("pill", "");
             }
-            if (removable != null && removable)
-            {
+            if (removable != null && removable) {
                 addAttribute("with-remove", "");
             }
         }
@@ -136,8 +127,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindVariant(String variableName)
-    {
+    public J bindVariant(String variableName) {
         addAttribute("[variant]", variableName);
         return (J) this;
     }
@@ -149,8 +139,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindAppearance(String variableName)
-    {
+    public J bindAppearance(String variableName) {
         addAttribute("[appearance]", variableName);
         return (J) this;
     }
@@ -162,8 +151,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSize(String variableName)
-    {
+    public J bindSize(String variableName) {
         addAttribute("[size]", variableName);
         return (J) this;
     }
@@ -175,8 +163,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPill(String variableName)
-    {
+    public J bindPill(String variableName) {
         addAttribute("[pill]", variableName);
         return (J) this;
     }
@@ -188,8 +175,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindRemovable(String variableName)
-    {
+    public J bindRemovable(String variableName) {
         addAttribute("[removable]", variableName);
         return (J) this;
     }
@@ -201,8 +187,7 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J> implements VariantCa
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onRemove(String handlerScript)
-    {
+    public J onRemove(String handlerScript) {
         addAttribute("(waRemove)", handlerScript);
         return (J) this;
     }

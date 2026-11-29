@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tooltip;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -22,8 +21,12 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaTooltipDirective", reference = "angular-awesome")
 @NgImportModule("WaTooltipDirective")
-public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J>, TypographyTokenCapable<J>
-{
+public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>,
+                ShadowTokenCapable<J>,
+                SpaceTokenCapable<J>,
+                TransitionTokenCapable<J>,
+                TypographyTokenCapable<J> {
     /**
      * The id of the target element this tooltip is attached to
      */
@@ -103,82 +106,96 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * Creates a new WaTooltip with the tag "wa-tooltip"
      */
     @SuppressWarnings("unchecked")
-    public J setForId(String forId)
-    {
+    public J setForId(String forId) {
         this.forId = forId;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlacement(TooltipPlacement placement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlacement(TooltipPlacement placement) {
         this.placement = placement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNoArrow(Boolean noArrow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoArrow(Boolean noArrow) {
         this.noArrow = noArrow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMaxWidth(String maxWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMaxWidth(String maxWidth) {
         this.maxWidth = maxWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHoist(Boolean hoist)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHoist(Boolean hoist) {
         this.hoist = hoist;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDistance(Integer distance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDistance(Integer distance) {
         this.distance = distance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSkidding(Integer skidding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSkidding(Integer skidding) {
         this.skidding = skidding;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setShowDelay(Integer showDelay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setShowDelay(Integer showDelay) {
         this.showDelay = showDelay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHideDelay(Integer hideDelay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHideDelay(Integer hideDelay) {
         this.hideDelay = hideDelay;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrigger(String trigger)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrigger(String trigger) {
         this.trigger = trigger;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBorderRadius(String borderRadius)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPadding(String padding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPadding(String padding) {
         this.padding = padding;
         return (J) this;
-    }    public WaTooltip()
-    {
+    }
+
+    public WaTooltip() {
         setTag("wa-tooltip");
     }
 
@@ -187,77 +204,57 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      *
      * @param component The component to attach the tooltip to
      */
-    public WaTooltip(IComponentHierarchyBase<?, ?> component)
-    {
+    public WaTooltip(IComponentHierarchyBase<?, ?> component) {
         setTag("wa-tooltip");
-        setForId(component.asBase()
-                          .getID());
+        setForId(component.asBase().getID());
     }
 
-
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (forId != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (forId != null) {
                 addAttribute("for", forId);
             }
-            if (placement != null)
-            {
+            if (placement != null) {
                 addAttribute("placement", placement.toString());
             }
-            if (noArrow != null && noArrow)
-            {
+            if (noArrow != null && noArrow) {
                 addStyle("--wa-tooltip-arrow-size", "0");
             }
-            if (maxWidth != null)
-            {
+            if (maxWidth != null) {
                 addStyle("--max-width", maxWidth);
             }
-            if (hoist != null && hoist)
-            {
+            if (hoist != null && hoist) {
                 addAttribute("hoist", "");
             }
-            if (distance != null)
-            {
+            if (distance != null) {
                 addAttribute("distance", distance.toString());
             }
-            if (open != null && open)
-            {
+            if (open != null && open) {
                 addAttribute("open", "");
             }
-            if (skidding != null)
-            {
+            if (skidding != null) {
                 addAttribute("skidding", skidding.toString());
             }
-            if (showDelay != null)
-            {
+            if (showDelay != null) {
                 addAttribute("show-delay", showDelay.toString());
             }
-            if (hideDelay != null)
-            {
+            if (hideDelay != null) {
                 addAttribute("hide-delay", hideDelay.toString());
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (!Strings.isNullOrEmpty(trigger))
-            {
+            if (!Strings.isNullOrEmpty(trigger)) {
                 addAttribute("trigger", trigger);
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(borderRadius))
-            {
+            if (!Strings.isNullOrEmpty(borderRadius)) {
                 addStyle("--border-radius", borderRadius);
             }
-            if (!Strings.isNullOrEmpty(padding))
-            {
+            if (!Strings.isNullOrEmpty(padding)) {
                 addStyle("--padding", padding);
             }
         }
@@ -271,8 +268,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindForId(String variableName)
-    {
+    public J bindForId(String variableName) {
         addAttribute("[for]", variableName);
         return (J) this;
     }
@@ -284,8 +280,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPlacement(String variableName)
-    {
+    public J bindPlacement(String variableName) {
         addAttribute("[placement]", variableName);
         return (J) this;
     }
@@ -297,8 +292,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDistance(String variableName)
-    {
+    public J bindDistance(String variableName) {
         addAttribute("[distance]", variableName);
         return (J) this;
     }
@@ -310,8 +304,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSkidding(String variableName)
-    {
+    public J bindSkidding(String variableName) {
         addAttribute("[skidding]", variableName);
         return (J) this;
     }
@@ -323,8 +316,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindOpen(String variableName)
-    {
+    public J bindOpen(String variableName) {
         addAttribute("[open]", variableName);
         return (J) this;
     }
@@ -336,8 +328,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindShowDelay(String variableName)
-    {
+    public J bindShowDelay(String variableName) {
         addAttribute("[show-delay]", variableName);
         return (J) this;
     }
@@ -349,8 +340,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHideDelay(String variableName)
-    {
+    public J bindHideDelay(String variableName) {
         addAttribute("[hide-delay]", variableName);
         return (J) this;
     }
@@ -362,8 +352,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisabled(String variableName)
-    {
+    public J bindDisabled(String variableName) {
         addAttribute("[disabled]", variableName);
         return (J) this;
     }
@@ -375,8 +364,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTrigger(String variableName)
-    {
+    public J bindTrigger(String variableName) {
         addAttribute("[trigger]", variableName);
         return (J) this;
     }
@@ -388,8 +376,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindHoist(String variableName)
-    {
+    public J bindHoist(String variableName) {
         addAttribute("[hoist]", variableName);
         return (J) this;
     }
@@ -401,8 +388,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBackgroundColor(String variableName)
-    {
+    public J bindBackgroundColor(String variableName) {
         addAttribute("[style.--background-color]", variableName);
         return (J) this;
     }
@@ -414,8 +400,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindBorderRadius(String variableName)
-    {
+    public J bindBorderRadius(String variableName) {
         addAttribute("[style.--border-radius]", variableName);
         return (J) this;
     }
@@ -427,8 +412,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindMaxWidth(String variableName)
-    {
+    public J bindMaxWidth(String variableName) {
         addAttribute("[style.--max-width]", variableName);
         return (J) this;
     }
@@ -440,8 +424,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPadding(String variableName)
-    {
+    public J bindPadding(String variableName) {
         addAttribute("[style.--padding]", variableName);
         return (J) this;
     }
@@ -453,8 +436,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onShow(String handlerScript)
-    {
+    public J onShow(String handlerScript) {
         addAttribute("(waShow)", handlerScript);
         return (J) this;
     }
@@ -466,8 +448,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onAfterShow(String handlerScript)
-    {
+    public J onAfterShow(String handlerScript) {
         addAttribute("(waAfterShow)", handlerScript);
         return (J) this;
     }
@@ -479,8 +460,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onHide(String handlerScript)
-    {
+    public J onHide(String handlerScript) {
         addAttribute("(waHide)", handlerScript);
         return (J) this;
     }
@@ -492,8 +472,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J> implements B
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J onAfterHide(String handlerScript)
-    {
+    public J onAfterHide(String handlerScript) {
         addAttribute("(waAfterHide)", handlerScript);
         return (J) this;
     }

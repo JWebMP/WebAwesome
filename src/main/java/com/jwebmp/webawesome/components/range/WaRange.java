@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.range;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.jwebmp.webawesome.components.ComponentGroupTokenCapable;
@@ -20,8 +19,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaSliderDirective", reference = "angular-awesome")
 @NgImportModule("WaSliderDirective")
-public class WaRange<J extends WaRange<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+public class WaRange<J extends WaRange<J>> extends DivSimple<J>
+        implements SpaceTokenCapable<J>, FocusTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * Hint text to display below the slider
      */
@@ -223,388 +222,382 @@ public class WaRange<J extends WaRange<J>> extends DivSimple<J> implements Space
      * Custom formatter for the tooltip value
      */
     private String tooltipFormatter;
+
     @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDefaultValue(Number defaultValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDefaultValue(Number defaultValue) {
         this.defaultValue = defaultValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setValue(Number value)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setValue(Number value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setReadonly(Boolean readonly)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRange(Boolean range)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRange(Boolean range) {
         this.range = range;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMinValue(Number minValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMinValue(Number minValue) {
         this.minValue = minValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMaxValue(Number maxValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMaxValue(Number maxValue) {
         this.maxValue = maxValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(String orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(String size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(String size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIndicatorOffset(Number indicatorOffset)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIndicatorOffset(Number indicatorOffset) {
         this.indicatorOffset = indicatorOffset;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithMarkers(Boolean withMarkers)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithMarkers(Boolean withMarkers) {
         this.withMarkers = withMarkers;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithTooltip(Boolean withTooltip)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithTooltip(Boolean withTooltip) {
         this.withTooltip = withTooltip;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipDistance(Number tooltipDistance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipDistance(Number tooltipDistance) {
         this.tooltipDistance = tooltipDistance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipPlacement(RangeTooltipPosition tooltipPlacement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipPlacement(RangeTooltipPosition tooltipPlacement) {
         this.tooltipPlacement = tooltipPlacement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAutofocus(Boolean autofocus)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAutofocus(Boolean autofocus) {
         this.autofocus = autofocus;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMin(Number min)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMin(Number min) {
         this.min = min;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMax(Number max)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMax(Number max) {
         this.max = max;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStep(Number step)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStep(Number step) {
         this.step = step;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipPosition(RangeTooltipPosition tooltipPosition)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipPosition(RangeTooltipPosition tooltipPosition) {
         this.tooltipPosition = tooltipPosition;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackColourActive(String trackColourActive)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackColourActive(String trackColourActive) {
         this.trackColourActive = trackColourActive;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackColourInactive(String trackColourInactive)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackColourInactive(String trackColourInactive) {
         this.trackColourInactive = trackColourInactive;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackHeight(String trackHeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackHeight(String trackHeight) {
         this.trackHeight = trackHeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackActiveOffset(Number trackActiveOffset)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackActiveOffset(Number trackActiveOffset) {
         this.trackActiveOffset = trackActiveOffset;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbColor(String thumbColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbColor(String thumbColor) {
         this.thumbColor = thumbColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbSize(String thumbSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbSize(String thumbSize) {
         this.thumbSize = thumbSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbShadow(String thumbShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbShadow(String thumbShadow) {
         this.thumbShadow = thumbShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbGap(String thumbGap)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbGap(String thumbGap) {
         this.thumbGap = thumbGap;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipOffset(String tooltipOffset)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipOffset(String tooltipOffset) {
         this.tooltipOffset = tooltipOffset;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTrackSize(String trackSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTrackSize(String trackSize) {
         this.trackSize = trackSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMarkerWidth(String markerWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMarkerWidth(String markerWidth) {
         this.markerWidth = markerWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMarkerHeight(String markerHeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMarkerHeight(String markerHeight) {
         this.markerHeight = markerHeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbWidth(String thumbWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbWidth(String thumbWidth) {
         this.thumbWidth = thumbWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setThumbHeight(String thumbHeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setThumbHeight(String thumbHeight) {
         this.thumbHeight = thumbHeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTooltipFormatter(String tooltipFormatter)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTooltipFormatter(String tooltipFormatter) {
         this.tooltipFormatter = tooltipFormatter;
         return (J) this;
     }
-    public WaRange()
-    {
+
+    public WaRange() {
         setTag("wa-slider");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (hint != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 addAttribute("name", getName());
             }
-            if (!Strings.isNullOrEmpty(form))
-            {
+            if (!Strings.isNullOrEmpty(form)) {
                 addAttribute("form", form);
             }
-            if (defaultValue != null)
-            {
+            if (defaultValue != null) {
                 addAttribute("default-value", defaultValue.toString());
             }
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value.toString());
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
-            if (range != null && range)
-            {
+            if (range != null && range) {
                 addAttribute("range", "");
             }
-            if (minValue != null)
-            {
+            if (minValue != null) {
                 addAttribute("min-value", minValue.toString());
             }
-            if (maxValue != null)
-            {
+            if (maxValue != null) {
                 addAttribute("max-value", maxValue.toString());
             }
-            if (!Strings.isNullOrEmpty(orientation))
-            {
+            if (!Strings.isNullOrEmpty(orientation)) {
                 addAttribute("orientation", orientation);
             }
-            if (!Strings.isNullOrEmpty(size))
-            {
+            if (!Strings.isNullOrEmpty(size)) {
                 addAttribute("size", size);
             }
-            if (indicatorOffset != null)
-            {
+            if (indicatorOffset != null) {
                 addAttribute("indicator-offset", indicatorOffset.toString());
             }
-            if (withMarkers != null && withMarkers)
-            {
+            if (withMarkers != null && withMarkers) {
                 addAttribute("with-markers", "");
             }
-            if (withTooltip != null && withTooltip)
-            {
+            if (withTooltip != null && withTooltip) {
                 addAttribute("with-tooltip", "");
             }
-            if (tooltipDistance != null)
-            {
+            if (tooltipDistance != null) {
                 addAttribute("tooltip-distance", tooltipDistance.toString());
             }
-            if (tooltipPlacement != null)
-            {
+            if (tooltipPlacement != null) {
                 addAttribute("tooltip-placement", tooltipPlacement.toString());
             }
-            if (autofocus != null && autofocus)
-            {
+            if (autofocus != null && autofocus) {
                 addAttribute("autofocus", "");
             }
-            if (min != null)
-            {
+            if (min != null) {
                 addAttribute("min", min.toString());
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", max.toString());
             }
-            if (step != null)
-            {
+            if (step != null) {
                 addAttribute("step", step.toString());
             }
             // Handle deprecated tooltipPosition for backward compatibility
-            if (tooltipPosition != null)
-            {
-                if (tooltipPosition != RangeTooltipPosition.None)
-                {
-                    if (withTooltip == null)
-                    {
+            if (tooltipPosition != null) {
+                if (tooltipPosition != RangeTooltipPosition.None) {
+                    if (withTooltip == null) {
                         addAttribute("with-tooltip", "");
                     }
-                    if (tooltipPlacement == null)
-                    {
+                    if (tooltipPlacement == null) {
                         addAttribute("tooltip-placement", tooltipPosition.toString());
                     }
                 }
                 // For backward compatibility
                 addAttribute("tooltip", tooltipPosition.toString());
             }
-            if (!Strings.isNullOrEmpty(trackColourActive))
-            {
+            if (!Strings.isNullOrEmpty(trackColourActive)) {
                 addStyle("--track-color-active", trackColourActive);
             }
-            if (!Strings.isNullOrEmpty(trackColourInactive))
-            {
+            if (!Strings.isNullOrEmpty(trackColourInactive)) {
                 addStyle("--track-color-inactive", trackColourInactive);
             }
-            if (!Strings.isNullOrEmpty(trackHeight))
-            {
+            if (!Strings.isNullOrEmpty(trackHeight)) {
                 addStyle("--track-height", trackHeight);
             }
-            if (trackActiveOffset != null)
-            {
+            if (trackActiveOffset != null) {
                 addStyle("--track-active-offset", trackActiveOffset.toString());
             }
-            if (!Strings.isNullOrEmpty(thumbColor))
-            {
+            if (!Strings.isNullOrEmpty(thumbColor)) {
                 addStyle("--thumb-color", thumbColor);
             }
-            if (!Strings.isNullOrEmpty(thumbSize))
-            {
+            if (!Strings.isNullOrEmpty(thumbSize)) {
                 addStyle("--thumb-size", thumbSize);
             }
-            if (!Strings.isNullOrEmpty(thumbShadow))
-            {
+            if (!Strings.isNullOrEmpty(thumbShadow)) {
                 addStyle("--thumb-shadow", thumbShadow);
             }
-            if (!Strings.isNullOrEmpty(thumbGap))
-            {
+            if (!Strings.isNullOrEmpty(thumbGap)) {
                 addStyle("--thumb-gap", thumbGap);
             }
-            if (!Strings.isNullOrEmpty(tooltipOffset))
-            {
+            if (!Strings.isNullOrEmpty(tooltipOffset)) {
                 addStyle("--tooltip-offset", tooltipOffset);
             }
-            if (!Strings.isNullOrEmpty(trackSize))
-            {
+            if (!Strings.isNullOrEmpty(trackSize)) {
                 addStyle("--track-size", trackSize);
             }
-            if (!Strings.isNullOrEmpty(markerWidth))
-            {
+            if (!Strings.isNullOrEmpty(markerWidth)) {
                 addStyle("--marker-width", markerWidth);
             }
-            if (!Strings.isNullOrEmpty(markerHeight))
-            {
+            if (!Strings.isNullOrEmpty(markerHeight)) {
                 addStyle("--marker-height", markerHeight);
             }
-            if (!Strings.isNullOrEmpty(thumbWidth))
-            {
+            if (!Strings.isNullOrEmpty(thumbWidth)) {
                 addStyle("--thumb-width", thumbWidth);
             }
-            if (!Strings.isNullOrEmpty(thumbHeight))
-            {
+            if (!Strings.isNullOrEmpty(thumbHeight)) {
                 addStyle("--thumb-height", thumbHeight);
             }
         }
@@ -612,15 +605,12 @@ public class WaRange<J extends WaRange<J>> extends DivSimple<J> implements Space
     }
 
     @Override
-    protected StringBuilder renderAfterTag()
-    {
+    protected StringBuilder renderAfterTag() {
         var sb = super.renderAfterTag();
-        if (sb == null)
-        {
+        if (sb == null) {
             sb = new StringBuilder();
         }
-        if (tooltipFormatter == null)
-        {
+        if (tooltipFormatter == null) {
             return sb;
         }
 

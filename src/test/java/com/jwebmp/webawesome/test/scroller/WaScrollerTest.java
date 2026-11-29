@@ -5,11 +5,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaScrollerTest
-{
+public class WaScrollerTest {
     @Test
-    public void rendersBasicScrollerWithProps()
-    {
+    public void rendersBasicScrollerWithProps() {
         var html = new WaScroller<>()
                 .setOrientation("vertical")
                 .setWithoutScrollbar(true)
@@ -29,8 +27,7 @@ public class WaScrollerTest
     }
 
     @Test
-    public void rendersBindings()
-    {
+    public void rendersBindings() {
         var html = new WaScroller<>()
                 .bindOrientation("dir")
                 .bindWithoutScrollbar("noBar")

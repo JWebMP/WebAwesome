@@ -40,8 +40,7 @@ import lombok.experimental.Accessors;
 @Accessors(chain = true)
 @NgImportReference(value = "WaDropdownItemDirective", reference = "angular-awesome")
 @NgImportModule("WaDropdownItemDirective")
-public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
-{
+public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J> {
     /**
      * The value associated with this dropdown item.
      */
@@ -106,43 +105,49 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * Creates a new dropdown item with the given text.
      */
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setChecked(Boolean checked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setChecked(Boolean checked) {
         this.checked = checked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStartContent(IComponentHierarchyBase<?, ?> startContent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStartContent(IComponentHierarchyBase<?, ?> startContent) {
         this.startContent = startContent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEndContent(IComponentHierarchyBase<?, ?> endContent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEndContent(IComponentHierarchyBase<?, ?> endContent) {
         this.endContent = endContent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSubmenu(WaDropDown<?> submenu)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSubmenu(WaDropDown<?> submenu) {
         this.submenu = submenu;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSubmenuOpen(Boolean submenuOpen)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSubmenuOpen(Boolean submenuOpen) {
         this.submenuOpen = submenuOpen;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setVariant(DropdownItemVariant variant)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setVariant(DropdownItemVariant variant) {
         this.variant = variant;
         return (J) this;
     }
@@ -156,8 +161,7 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J setHref(String href)
-    {
+    public J setHref(String href) {
         this.href = href;
         syncLinkAttributes();
         return (J) this;
@@ -170,8 +174,7 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J setTarget(DropdownItemTarget target)
-    {
+    public J setTarget(DropdownItemTarget target) {
         this.target = target;
         syncLinkAttributes();
         return (J) this;
@@ -184,8 +187,7 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J setRel(String rel)
-    {
+    public J setRel(String rel) {
         this.rel = rel;
         syncLinkAttributes();
         return (J) this;
@@ -199,15 +201,13 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J setDownload(String download)
-    {
+    public J setDownload(String download) {
         this.download = download;
         syncLinkAttributes();
         return (J) this;
     }
 
-    public WaDropdownItem()
-    {
+    public WaDropdownItem() {
         setTag("wa-dropdown-item");
     }
 
@@ -216,34 +216,27 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      *
      * @param text The text content of the dropdown item
      */
-    public WaDropdownItem(String text)
-    {
+    public WaDropdownItem(String text) {
         this();
         setText(text);
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", value);
             }
 
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
 
-            if (checked != null && checked)
-            {
+            if (checked != null && checked) {
                 addAttribute("checked", "");
             }
 
-            if (startContent != null)
-            {
+            if (startContent != null) {
                 // Create a wrapper div with the slot attribute
                 DivSimple<?> startWrapper = new DivSimple<>();
                 startWrapper.addAttribute("slot", "start");
@@ -251,8 +244,7 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
                 add(startWrapper);
             }
 
-            if (endContent != null)
-            {
+            if (endContent != null) {
                 // Create a wrapper div with the slot attribute
                 DivSimple<?> endWrapper = new DivSimple<>();
                 endWrapper.addAttribute("slot", "end");
@@ -260,17 +252,14 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
                 add(endWrapper);
             }
 
-            if (submenu != null)
-            {
+            if (submenu != null) {
                 submenu.addAttribute("slot", "submenu");
                 add(submenu);
             }
-            if (submenuOpen != null && submenuOpen)
-            {
+            if (submenuOpen != null && submenuOpen) {
                 addAttribute("submenu-open", "");
             }
-            if (variant != null)
-            {
+            if (variant != null) {
                 addAttribute("variant", variant.toString());
             }
             syncLinkAttributes();
@@ -282,10 +271,8 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
      * angular-awesome emits link-only attributes only when a destination exists. Keeping the
      * server markup aligned also removes stale attributes when callers clear {@code href}.
      */
-    private void syncLinkAttributes()
-    {
-        if (href == null)
-        {
+    private void syncLinkAttributes() {
+        if (href == null) {
             removeAttribute("href");
             removeAttribute("target");
             removeAttribute("rel");
@@ -299,14 +286,10 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J>
         syncLinkAttribute("download", download);
     }
 
-    private void syncLinkAttribute(String name, String value)
-    {
-        if (value == null)
-        {
+    private void syncLinkAttribute(String name, String value) {
+        if (value == null) {
             removeAttribute(name);
-        }
-        else
-        {
+        } else {
             addAttribute(name, value);
         }
     }

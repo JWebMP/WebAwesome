@@ -41,10 +41,8 @@ class WaButtonTest {
     @Test
     void omitsFalseBooleans() {
         Page<?> p = new Page<>();
-        WaButton<?> button = new WaButton<>("Click")
-                .setPill(false)
-                .setDisabled(false)
-                .setLoading(false);
+        WaButton<?> button =
+                new WaButton<>("Click").setPill(false).setDisabled(false).setLoading(false);
         p.getBody().add(button);
         String html = p.toString(true);
         Assertions.assertFalse(html.contains(" pill=\"\""), "Pill should not render when false");

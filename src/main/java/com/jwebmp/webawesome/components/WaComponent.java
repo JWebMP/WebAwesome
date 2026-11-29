@@ -2,8 +2,7 @@ package com.jwebmp.webawesome.components;
 
 import com.jwebmp.core.base.html.interfaces.GlobalChildren;
 
-public interface WaComponent<J>
-{
+public interface WaComponent<J> {
     /**
      * Adds a component to this one
      *
@@ -41,6 +40,4 @@ public interface WaComponent<J>
      * @return
      */
     J addAttribute(String attribute, String value);
-
-
 }

@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.text;
 
-
 import com.jwebmp.core.base.servlets.enumarations.ComponentTypes;
 import com.jwebmp.webawesome.components.AlignVerticalCapable;
 import com.jwebmp.webawesome.components.JustifyContentCapable;
@@ -27,22 +26,21 @@ import lombok.Getter;
 @NgImportReference(value = "WaTextDirective", reference = "angular-awesome")
 @NgImportModule("WaTextDirective")
 public class WaText<J extends WaText<J>> extends DivSimple<J>
-        implements SpaceTokenCapable<J>, TypographyTokenCapable<J>, AlignVerticalCapable<J>, JustifyContentCapable<J>
-{
+        implements SpaceTokenCapable<J>, TypographyTokenCapable<J>, AlignVerticalCapable<J>, JustifyContentCapable<J> {
     // Presence of the directive
     private boolean waText = true;
 
     // Size presets (string variant or boolean flag)
-    private String waBody;          // e.g., "s", "m", "l", "xl", etc.
-    private Boolean waBodyFlag;     // when true, renders waBody as a boolean attribute
+    private String waBody; // e.g., "s", "m", "l", "xl", etc.
+    private Boolean waBodyFlag; // when true, renders waBody as a boolean attribute
 
-    private String waHeading;       // e.g., "m", "2xl"
+    private String waHeading; // e.g., "m", "2xl"
     private Boolean waHeadingFlag;
 
-    private String waCaption;       // e.g., "xs", "l"
+    private String waCaption; // e.g., "xs", "l"
     private Boolean waCaptionFlag;
 
-    private String waLongform;      // e.g., "m"
+    private String waLongform; // e.g., "m"
     private Boolean waLongformFlag;
 
     // Link style: can be boolean or a string like "plain"
@@ -50,100 +48,114 @@ public class WaText<J extends WaText<J>> extends DivSimple<J>
     private Boolean waLinkFlag;
 
     // List and form control helpers
-    private Boolean waListPlain;            // boolean flag
-    private String waFormControlText;       // "label" | "value" | "placeholder" | "hint"
+    private Boolean waListPlain; // boolean flag
+    private String waFormControlText; // "label" | "value" | "placeholder" | "hint"
 
     // Typographic utilities
-    private String waFontSize;              // e.g., "xs", "wa-font-size-2xl"
-    private String waFontWeight;            // e.g., "light", "semibold"
-    private String waColorText;             // e.g., "quiet", "link"
+    private String waFontSize; // e.g., "xs", "wa-font-size-2xl"
+    private String waFontWeight; // e.g., "light", "semibold"
+    private String waColorText; // e.g., "quiet", "link"
 
     // Truncation helper (boolean)
     private Boolean waTextTruncate;
 
     @SuppressWarnings("unchecked")
-    public J setWaBody(String waBody)
-    {
+    public J setWaBody(String waBody) {
         this.waBody = waBody;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaBodyFlag(Boolean waBodyFlag)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaBodyFlag(Boolean waBodyFlag) {
         this.waBodyFlag = waBodyFlag;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaHeading(String waHeading)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaHeading(String waHeading) {
         this.waHeading = waHeading;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaHeadingFlag(Boolean waHeadingFlag)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaHeadingFlag(Boolean waHeadingFlag) {
         this.waHeadingFlag = waHeadingFlag;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaCaption(String waCaption)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaCaption(String waCaption) {
         this.waCaption = waCaption;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaCaptionFlag(Boolean waCaptionFlag)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaCaptionFlag(Boolean waCaptionFlag) {
         this.waCaptionFlag = waCaptionFlag;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaLongform(String waLongform)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaLongform(String waLongform) {
         this.waLongform = waLongform;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaLongformFlag(Boolean waLongformFlag)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaLongformFlag(Boolean waLongformFlag) {
         this.waLongformFlag = waLongformFlag;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaLink(String waLink)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaLink(String waLink) {
         this.waLink = waLink;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaLinkFlag(Boolean waLinkFlag)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaLinkFlag(Boolean waLinkFlag) {
         this.waLinkFlag = waLinkFlag;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaListPlain(Boolean waListPlain)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaListPlain(Boolean waListPlain) {
         this.waListPlain = waListPlain;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaFormControlText(String waFormControlText)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaFormControlText(String waFormControlText) {
         this.waFormControlText = waFormControlText;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaFontSize(String waFontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaFontSize(String waFontSize) {
         this.waFontSize = waFontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaFontWeight(String waFontWeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaFontWeight(String waFontWeight) {
         this.waFontWeight = waFontWeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaColorText(String waColorText)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaColorText(String waColorText) {
         this.waColorText = waColorText;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWaTextTruncate(Boolean waTextTruncate)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWaTextTruncate(Boolean waTextTruncate) {
         this.waTextTruncate = waTextTruncate;
         return (J) this;
     }
-    public WaText()
-    {
+
+    public WaText() {
         // Default tag is <div>. Tests can change the tag with setTag("p"), etc.
         // No extra initialization required.
     }
@@ -157,94 +169,70 @@ public class WaText<J extends WaText<J>> extends DivSimple<J>
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (waText)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (waText) {
                 addAttribute("waText", "");
             }
 
             // Body
-            if (!Strings.isNullOrEmpty(waBody))
-            {
+            if (!Strings.isNullOrEmpty(waBody)) {
                 addAttribute("waBody", waBody);
-            }
-            else if (Boolean.TRUE.equals(waBodyFlag))
-            {
+            } else if (Boolean.TRUE.equals(waBodyFlag)) {
                 addAttribute("waBody", "");
             }
 
             // Heading
-            if (!Strings.isNullOrEmpty(waHeading))
-            {
+            if (!Strings.isNullOrEmpty(waHeading)) {
                 addAttribute("waHeading", waHeading);
-            }
-            else if (Boolean.TRUE.equals(waHeadingFlag))
-            {
+            } else if (Boolean.TRUE.equals(waHeadingFlag)) {
                 addAttribute("waHeading", "");
             }
 
             // Caption
-            if (!Strings.isNullOrEmpty(waCaption))
-            {
+            if (!Strings.isNullOrEmpty(waCaption)) {
                 addAttribute("waCaption", waCaption);
-            }
-            else if (Boolean.TRUE.equals(waCaptionFlag))
-            {
+            } else if (Boolean.TRUE.equals(waCaptionFlag)) {
                 addAttribute("waCaption", "");
             }
 
             // Longform
-            if (!Strings.isNullOrEmpty(waLongform))
-            {
+            if (!Strings.isNullOrEmpty(waLongform)) {
                 addAttribute("waLongform", waLongform);
-            }
-            else if (Boolean.TRUE.equals(waLongformFlag))
-            {
+            } else if (Boolean.TRUE.equals(waLongformFlag)) {
                 addAttribute("waLongform", "");
             }
 
             // Link
-            if (!Strings.isNullOrEmpty(waLink))
-            {
+            if (!Strings.isNullOrEmpty(waLink)) {
                 addAttribute("waLink", waLink);
-            }
-            else if (Boolean.TRUE.equals(waLinkFlag))
-            {
+            } else if (Boolean.TRUE.equals(waLinkFlag)) {
                 addAttribute("waLink", "");
             }
 
             // List plain
-            if (Boolean.TRUE.equals(waListPlain))
-            {
+            if (Boolean.TRUE.equals(waListPlain)) {
                 addAttribute("waListPlain", "");
             }
 
             // Form control text
-            if (!Strings.isNullOrEmpty(waFormControlText))
-            {
+            if (!Strings.isNullOrEmpty(waFormControlText)) {
                 addAttribute("waFormControlText", waFormControlText);
             }
 
             // Font helpers
-            if (!Strings.isNullOrEmpty(waFontSize))
-            {
+            if (!Strings.isNullOrEmpty(waFontSize)) {
                 addAttribute("waFontSize", waFontSize);
             }
-            if (!Strings.isNullOrEmpty(waFontWeight))
-            {
+            if (!Strings.isNullOrEmpty(waFontWeight)) {
                 addAttribute("waFontWeight", waFontWeight);
             }
-            if (!Strings.isNullOrEmpty(waColorText))
-            {
+            if (!Strings.isNullOrEmpty(waColorText)) {
                 addAttribute("waColorText", waColorText);
             }
 
             // Truncate
-            if (Boolean.TRUE.equals(waTextTruncate))
-            {
+            if (Boolean.TRUE.equals(waTextTruncate)) {
                 addAttribute("waTextTruncate", "");
             }
         }
@@ -252,9 +240,28 @@ public class WaText<J extends WaText<J>> extends DivSimple<J>
     }
 
     // Convenience boolean setters for fluent API
-    public @org.jspecify.annotations.NonNull J setWaBodyFlag(boolean flag) { this.waBodyFlag = flag; return (J) this; }
-    public @org.jspecify.annotations.NonNull J setWaHeadingFlag(boolean flag) { this.waHeadingFlag = flag; return (J) this; }
-    public @org.jspecify.annotations.NonNull J setWaCaptionFlag(boolean flag) { this.waCaptionFlag = flag; return (J) this; }
-    public @org.jspecify.annotations.NonNull J setWaLongformFlag(boolean flag) { this.waLongformFlag = flag; return (J) this; }
-    public @org.jspecify.annotations.NonNull J setWaLinkFlag(boolean flag) { this.waLinkFlag = flag; return (J) this; }
+    public @org.jspecify.annotations.NonNull J setWaBodyFlag(boolean flag) {
+        this.waBodyFlag = flag;
+        return (J) this;
+    }
+
+    public @org.jspecify.annotations.NonNull J setWaHeadingFlag(boolean flag) {
+        this.waHeadingFlag = flag;
+        return (J) this;
+    }
+
+    public @org.jspecify.annotations.NonNull J setWaCaptionFlag(boolean flag) {
+        this.waCaptionFlag = flag;
+        return (J) this;
+    }
+
+    public @org.jspecify.annotations.NonNull J setWaLongformFlag(boolean flag) {
+        this.waLongformFlag = flag;
+        return (J) this;
+    }
+
+    public @org.jspecify.annotations.NonNull J setWaLinkFlag(boolean flag) {
+        this.waLinkFlag = flag;
+        return (J) this;
+    }
 }

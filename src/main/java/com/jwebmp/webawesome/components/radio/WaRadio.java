@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.radio;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.FocusTokenCapable;
 import com.google.common.base.Strings;
@@ -69,8 +68,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaRadioDirective", reference = "angular-awesome")
 @NgImportModule("WaRadioDirective")
-public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J>
-{
+public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements SpaceTokenCapable<J>, FocusTokenCapable<J> {
     /**
      * The value of the radio component.
      * This can be null if not set.
@@ -214,122 +212,144 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
      * Initializes the component with a default tag of `wa-radio`.
      */
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormId(String formId)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormId(String formId) {
         this.formId = formId;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAppearance(RadioAppearance appearance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAppearance(RadioAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAsPill(Boolean asPill)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAsPill(Boolean asPill) {
         this.asPill = asPill;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithStart(Boolean withStart)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithStart(Boolean withStart) {
         this.withStart = withStart;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithEnd(Boolean withEnd)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithEnd(Boolean withEnd) {
         this.withEnd = withEnd;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBackgroundColor(String styleBackgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBackgroundColor(String styleBackgroundColor) {
         this.styleBackgroundColor = styleBackgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBackgroundColorChecked(String styleBackgroundColorChecked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBackgroundColorChecked(String styleBackgroundColorChecked) {
         this.styleBackgroundColorChecked = styleBackgroundColorChecked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBorderColor(String styleBorderColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBorderColor(String styleBorderColor) {
         this.styleBorderColor = styleBorderColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBorderColorChecked(String styleBorderColorChecked)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBorderColorChecked(String styleBorderColorChecked) {
         this.styleBorderColorChecked = styleBorderColorChecked;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBorderStyle(String styleBorderStyle)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBorderStyle(String styleBorderStyle) {
         this.styleBorderStyle = styleBorderStyle;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBorderWidth(String styleBorderWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBorderWidth(String styleBorderWidth) {
         this.styleBorderWidth = styleBorderWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleBoxShadow(String styleBoxShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleBoxShadow(String styleBoxShadow) {
         this.styleBoxShadow = styleBoxShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleCheckedIconColor(String styleCheckedIconColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleCheckedIconColor(String styleCheckedIconColor) {
         this.styleCheckedIconColor = styleCheckedIconColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleCheckedIconScale(String styleCheckedIconScale)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleCheckedIconScale(String styleCheckedIconScale) {
         this.styleCheckedIconScale = styleCheckedIconScale;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleToggleSize(String styleToggleSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleToggleSize(String styleToggleSize) {
         this.styleToggleSize = styleToggleSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleIndicatorColor(String styleIndicatorColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleIndicatorColor(String styleIndicatorColor) {
         this.styleIndicatorColor = styleIndicatorColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleIndicatorWidth(String styleIndicatorWidth)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleIndicatorWidth(String styleIndicatorWidth) {
         this.styleIndicatorWidth = styleIndicatorWidth;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleDisplay(String styleDisplay)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleDisplay(String styleDisplay) {
         this.styleDisplay = styleDisplay;
         return (J) this;
-    }    public WaRadio()
-    {
+    }
+
+    public WaRadio() {
         setTag("wa-radio");
     }
 
@@ -338,8 +358,7 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
      *
      * @param value The value of the radio
      */
-    public WaRadio(String value)
-    {
+    public WaRadio(String value) {
         this();
         this.value = value;
     }
@@ -350,8 +369,7 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
      * @param value The value of the radio
      * @param text  The text content of the radio
      */
-    public WaRadio(String value, String text)
-    {
+    public WaRadio(String value, String text) {
         this(value);
         setText(text);
     }
@@ -361,107 +379,79 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
      * Adds the attributes to the component.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(value))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (size != null)
-            {
-                addAttribute("size", size.name()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.name().toLowerCase());
             }
-            if (!Strings.isNullOrEmpty(formId))
-            {
+            if (!Strings.isNullOrEmpty(formId)) {
                 addAttribute("form", formId);
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (asPill != null && asPill)
-            {
+            if (asPill != null && asPill) {
                 addAttribute("as-pill", "");
             }
-            if (start != null)
-            {
-                start.asAttributeBase()
-                     .addAttribute("slot", "start");
+            if (start != null) {
+                start.asAttributeBase().addAttribute("slot", "start");
                 add(start);
             }
-            if (end != null)
-            {
-                end.asAttributeBase()
-                   .addAttribute("slot", "end");
+            if (end != null) {
+                end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
-            if (withStart != null && withStart)
-            {
+            if (withStart != null && withStart) {
                 addAttribute("with-start", "");
             }
-            if (withEnd != null && withEnd)
-            {
+            if (withEnd != null && withEnd) {
                 addAttribute("with-end", "");
             }
 
             // Add CSS custom properties if specified
-            if (!Strings.isNullOrEmpty(styleBackgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(styleBackgroundColor)) {
                 addStyle("--background-color", styleBackgroundColor);
             }
-            if (!Strings.isNullOrEmpty(styleBackgroundColorChecked))
-            {
+            if (!Strings.isNullOrEmpty(styleBackgroundColorChecked)) {
                 addStyle("--background-color-checked", styleBackgroundColorChecked);
             }
-            if (!Strings.isNullOrEmpty(styleBorderColor))
-            {
+            if (!Strings.isNullOrEmpty(styleBorderColor)) {
                 addStyle("--border-color", styleBorderColor);
             }
-            if (!Strings.isNullOrEmpty(styleBorderColorChecked))
-            {
+            if (!Strings.isNullOrEmpty(styleBorderColorChecked)) {
                 addStyle("--border-color-checked", styleBorderColorChecked);
             }
-            if (!Strings.isNullOrEmpty(styleBorderStyle))
-            {
+            if (!Strings.isNullOrEmpty(styleBorderStyle)) {
                 addStyle("--border-style", styleBorderStyle);
             }
-            if (!Strings.isNullOrEmpty(styleBorderWidth))
-            {
+            if (!Strings.isNullOrEmpty(styleBorderWidth)) {
                 addStyle("--border-width", styleBorderWidth);
             }
-            if (!Strings.isNullOrEmpty(styleBoxShadow))
-            {
+            if (!Strings.isNullOrEmpty(styleBoxShadow)) {
                 addStyle("--box-shadow", styleBoxShadow);
             }
-            if (!Strings.isNullOrEmpty(styleCheckedIconColor))
-            {
+            if (!Strings.isNullOrEmpty(styleCheckedIconColor)) {
                 addStyle("--checked-icon-color", styleCheckedIconColor);
             }
-            if (!Strings.isNullOrEmpty(styleCheckedIconScale))
-            {
+            if (!Strings.isNullOrEmpty(styleCheckedIconScale)) {
                 addStyle("--checked-icon-scale", styleCheckedIconScale);
             }
-            if (!Strings.isNullOrEmpty(styleToggleSize))
-            {
+            if (!Strings.isNullOrEmpty(styleToggleSize)) {
                 addStyle("--toggle-size", styleToggleSize);
             }
-            if (!Strings.isNullOrEmpty(styleIndicatorColor))
-            {
+            if (!Strings.isNullOrEmpty(styleIndicatorColor)) {
                 addStyle("--indicator-color", styleIndicatorColor);
             }
-            if (!Strings.isNullOrEmpty(styleIndicatorWidth))
-            {
+            if (!Strings.isNullOrEmpty(styleIndicatorWidth)) {
                 addStyle("--indicator-width", styleIndicatorWidth);
             }
-            if (!Strings.isNullOrEmpty(styleDisplay))
-            {
+            if (!Strings.isNullOrEmpty(styleDisplay)) {
                 addStyle("--display", styleDisplay);
             }
         }
@@ -474,18 +464,12 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setAppearance(String appearance)
-    {
-        if (Strings.isNullOrEmpty(appearance))
-        {
+    public @org.jspecify.annotations.NonNull J setAppearance(String appearance) {
+        if (Strings.isNullOrEmpty(appearance)) {
             this.appearance = null;
-        }
-        else if ("button".equalsIgnoreCase(appearance))
-        {
+        } else if ("button".equalsIgnoreCase(appearance)) {
             this.appearance = RadioAppearance.Button;
-        }
-        else
-        {
+        } else {
             this.appearance = null;
         }
         return (J) this;

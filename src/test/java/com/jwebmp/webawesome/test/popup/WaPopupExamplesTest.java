@@ -14,27 +14,25 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Comprehensive examples for the WaPopup component
- * 
+ *
  * Popup is a utility that lets you declaratively anchor "popup" containers to another element.
- * It uses Floating UI under the hood to provide a well-tested, lightweight, and fully declarative 
+ * It uses Floating UI under the hood to provide a well-tested, lightweight, and fully declarative
  * positioning utility for tooltips, dropdowns, and more.
- * 
- * Popup doesn't provide any styles — just positioning! The popup's preferred placement, distance, 
- * and skidding (offset) can be configured using attributes. An arrow that points to the anchor can 
+ *
+ * Popup doesn't provide any styles — just positioning! The popup's preferred placement, distance,
+ * and skidding (offset) can be configured using attributes. An arrow that points to the anchor can
  * be shown and customized to your liking.
  */
-public class WaPopupExamplesTest
-{
+public class WaPopupExamplesTest {
     /**
      * Basic popup example with an anchor element
-     * 
-     * Popups are inactive and hidden until the active attribute is applied. Removing the attribute 
-     * will tear down all positioning logic and listeners, meaning you can have many idle popups 
+     *
+     * Popups are inactive and hidden until the active attribute is applied. Removing the attribute
+     * will tear down all positioning logic and listeners, meaning you can have many idle popups
      * on the page without affecting performance.
      */
     @Test
-    public void testBasicPopupExample()
-    {
+    public void testBasicPopupExample() {
         var anchor = new Button<>().setID("popupAnchor").setText("Click me");
         var popup = new WaPopup<>(anchor)
                 .add(new Div<>().setText("This is a basic popup"))
@@ -50,47 +48,41 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing different placement options
-     * 
+     *
      * Use the placement attribute to tell the popup the preferred placement of the popup.
      * Note that the actual position will vary to ensure the panel remains in the viewport
      * if you're using positioning features such as flip and shift.
      */
     @Test
-    public void testPopupPlacementExample()
-    {
+    public void testPopupPlacementExample() {
         var anchor = new Div<>().setID("placementAnchor");
 
         // Top placement
-        var topPopup = new WaPopup<>(anchor)
-                .setPlacement(WaPopupPlacements.Top)
-                .add(new Div<>().setText("Top Popup"));
+        var topPopup = new WaPopup<>(anchor).setPlacement(WaPopupPlacements.Top).add(new Div<>().setText("Top Popup"));
 
         var topHtml = topPopup.toString(true);
         System.out.println("Top Placement: " + topHtml);
         assertTrue(topHtml.contains("placement=\"top\""));
 
         // Bottom placement
-        var bottomPopup = new WaPopup<>(anchor)
-                .setPlacement(WaPopupPlacements.Bottom)
-                .add(new Div<>().setText("Bottom Popup"));
+        var bottomPopup =
+                new WaPopup<>(anchor).setPlacement(WaPopupPlacements.Bottom).add(new Div<>().setText("Bottom Popup"));
 
         var bottomHtml = bottomPopup.toString(true);
         System.out.println("Bottom Placement: " + bottomHtml);
         assertTrue(bottomHtml.contains("placement=\"bottom\""));
 
         // Left placement
-        var leftPopup = new WaPopup<>(anchor)
-                .setPlacement(WaPopupPlacements.Left)
-                .add(new Div<>().setText("Left Popup"));
+        var leftPopup =
+                new WaPopup<>(anchor).setPlacement(WaPopupPlacements.Left).add(new Div<>().setText("Left Popup"));
 
         var leftHtml = leftPopup.toString(true);
         System.out.println("Left Placement: " + leftHtml);
         assertTrue(leftHtml.contains("placement=\"left\""));
 
         // Right placement
-        var rightPopup = new WaPopup<>(anchor)
-                .setPlacement(WaPopupPlacements.Right)
-                .add(new Div<>().setText("Right Popup"));
+        var rightPopup =
+                new WaPopup<>(anchor).setPlacement(WaPopupPlacements.Right).add(new Div<>().setText("Right Popup"));
 
         var rightHtml = rightPopup.toString(true);
         System.out.println("Right Placement: " + rightHtml);
@@ -108,16 +100,15 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing distance and skidding options
-     * 
+     *
      * Use the distance attribute to change the distance between the popup and its anchor.
      * A positive value will move the popup further away and a negative value will move it closer.
-     * 
+     *
      * The skidding attribute is similar to distance, but instead allows you to offset the popup
      * along the anchor's axis. Both positive and negative values are allowed.
      */
     @Test
-    public void testDistanceAndSkiddingExample()
-    {
+    public void testDistanceAndSkiddingExample() {
         var anchor = new Div<>().setID("distanceAnchor");
 
         // Distance example
@@ -155,18 +146,17 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing arrow customization
-     * 
+     *
      * Add an arrow to your popup with the arrow attribute. It's usually a good idea to set
      * a distance to make room for the arrow. To adjust the arrow's color and size, use the
      * --arrow-color and --arrow-size custom properties, respectively.
-     * 
+     *
      * By default, the arrow will be aligned as close to the center of the anchor as possible,
      * considering available space and arrow-padding. You can use the arrow-placement attribute
      * to force the arrow to align to the start, end, or center of the popup instead.
      */
     @Test
-    public void testArrowExample()
-    {
+    public void testArrowExample() {
         var anchor = new Div<>().setID("arrowAnchor");
 
         // Basic arrow
@@ -208,11 +198,11 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing sync with anchor dimensions
-     * 
-     * Note: In a real implementation, you would use the sync attribute to make the popup 
-     * the same width or height as the anchor element. This is useful for controls that 
+     *
+     * Note: In a real implementation, you would use the sync attribute to make the popup
+     * the same width or height as the anchor element. This is useful for controls that
      * need the popup to stay the same width or height as the trigger.
-     * 
+     *
      * This test is commented out as the current implementation doesn't support the sync attribute directly.
      */
     // @Test
@@ -223,17 +213,16 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing flip behavior
-     * 
+     *
      * When the popup doesn't have enough room in its preferred placement, it can automatically
      * flip to keep it in view and visually connected to its anchor. To enable this, use the
      * flip attribute.
-     * 
+     *
      * By default, the popup will flip to the opposite placement, but you can configure preferred
      * fallback placements using flip-fallback-placement and flip-fallback-strategy.
      */
     @Test
-    public void testFlipExample()
-    {
+    public void testFlipExample() {
         var anchor = new Div<>().setID("flipAnchor");
 
         // Basic flip
@@ -263,13 +252,12 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing shift behavior
-     * 
+     *
      * When a popup is longer than its anchor, it risks overflowing. In this case, use the
      * shift attribute to shift the popup along its axis and back into view.
      */
     @Test
-    public void testShiftExample()
-    {
+    public void testShiftExample() {
         var anchor = new Div<>().setID("shiftAnchor");
 
         // Basic shift
@@ -297,13 +285,12 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing auto-size behavior
-     * 
+     *
      * Use the auto-size attribute to tell the popup to resize when necessary to prevent
      * it from overflowing. Possible values are horizontal, vertical, and both.
      */
     @Test
-    public void testAutoSizeExample()
-    {
+    public void testAutoSizeExample() {
         var anchor = new Div<>().setID("autoSizeAnchor");
 
         // Horizontal auto-size
@@ -341,15 +328,14 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing hover bridge
-     * 
+     *
      * When a gap exists between the anchor and the popup element, this option will add a
      * "hover bridge" that fills the gap using an invisible element. This makes listening
      * for events such as mouseover and mouseout more sane because the pointer never
      * technically leaves the element.
      */
     @Test
-    public void testHoverBridgeExample()
-    {
+    public void testHoverBridgeExample() {
         var anchor = new Div<>().setID("hoverBridgeAnchor");
 
         var hoverBridgePopup = new WaPopup<>(anchor)
@@ -366,13 +352,12 @@ public class WaPopupExamplesTest
 
     /**
      * Example showing combined features
-     * 
+     *
      * This example demonstrates how multiple features can be combined to create a
      * fully-featured popup.
      */
     @Test
-    public void testCombinedFeaturesExample()
-    {
+    public void testCombinedFeaturesExample() {
         var anchor = new Div<>().setID("combinedAnchor");
 
         var combinedPopup = new WaPopup(anchor)

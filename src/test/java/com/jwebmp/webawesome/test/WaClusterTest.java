@@ -6,20 +6,15 @@ import com.jwebmp.webawesome.components.WaCluster;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-class WaClusterTest
-{
+class WaClusterTest {
 
     @Test
-    void rendersWaClusterWithGapAndNoWrap()
-    {
+    void rendersWaClusterWithGapAndNoWrap() {
         Page<?> p = new Page<>();
 
-        WaCluster cluster = new WaCluster<>()
-                .setGap(PageSize.Small)
-                .setNoWrap();
+        WaCluster cluster = new WaCluster<>().setGap(PageSize.Small).setNoWrap();
 
-        p.getBody()
-         .add(cluster);
+        p.getBody().add(cluster);
 
         String html = p.toString(true);
         System.out.println(html);

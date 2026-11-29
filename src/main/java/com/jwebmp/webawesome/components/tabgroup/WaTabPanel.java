@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.tabgroup;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
@@ -18,8 +17,7 @@ import lombok.Getter;
  * through properties and CSS custom properties.
  */
 @Getter
-public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements SpaceTokenCapable<J>
-{
+public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements SpaceTokenCapable<J> {
     /**
      * Whether this panel is visible
      */
@@ -29,40 +27,39 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
      * Padding of the panel
      */
     private String padding;
+
     private DivSimple<?> panelTemplate;
 
     /**
      * Creates a new WaTabPanel with the tag "wa-tab-panel"
      */
     @SuppressWarnings("unchecked")
-    public J setActive(Boolean active)
-    {
+    public J setActive(Boolean active) {
         this.active = active;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPadding(String padding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPadding(String padding) {
         this.padding = padding;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPanelTemplate(DivSimple<?> panelTemplate)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPanelTemplate(DivSimple<?> panelTemplate) {
         this.panelTemplate = panelTemplate;
         return (J) this;
-    }    public WaTabPanel()
-    {
+    }
+
+    public WaTabPanel() {
         setTag("wa-tab-panel");
-        panelTemplate = new DivSimple<>()
-                .setTag("ng-template")
-                .addAttribute("waTabContent", "");
+        panelTemplate = new DivSimple<>().setTag("ng-template").addAttribute("waTabContent", "");
         super.add(panelTemplate);
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
+    protected void init() {
+        if (!isInitialized()) {
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabGroupComponent"));
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabPanelComponent"));
             addConfiguration(AnnotationUtils.getNgImportModule("WaTabContent"));
@@ -72,17 +69,14 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabContent", "angular-awesome"));
             addConfiguration(AnnotationUtils.getNgImportReference("WaTabComponent", "angular-awesome"));
 
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 addAttribute("name", getName());
                 setID(getName());
             }
-            if (active != null && active)
-            {
+            if (active != null && active) {
                 addAttribute("active", "");
             }
-            if (!Strings.isNullOrEmpty(padding))
-            {
+            if (!Strings.isNullOrEmpty(padding)) {
                 addStyle("--padding", padding);
             }
         }
@@ -93,28 +87,28 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
     @SuppressWarnings("unchecked")
     public J add(String textToAdd) {
         this.panelTemplate.add(textToAdd);
-        return (J)this;
+        return (J) this;
     }
 
     @Override
     @SuppressWarnings("unchecked")
     public J add(GlobalChildren newChild) {
         this.panelTemplate.add(newChild);
-        return (J)this;
+        return (J) this;
     }
 
     @Override
     @SuppressWarnings("unchecked")
     public J add(String textToAdd, boolean inline) {
         this.panelTemplate.add(textToAdd, inline);
-        return (J)this;
+        return (J) this;
     }
 
     @Override
     @SuppressWarnings("unchecked")
     public J add(Integer position, GlobalChildren newChild) {
         panelTemplate.getChildren().add(position, newChild);
-        return (J)this;
+        return (J) this;
     }
 
     /**
@@ -124,8 +118,7 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPanelName(String variableName)
-    {
+    public J bindPanelName(String variableName) {
         addAttribute("[name]", variableName);
         addAttribute("[id]", variableName);
         return (J) this;
@@ -138,8 +131,7 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindActive(String variableName)
-    {
+    public J bindActive(String variableName) {
         addAttribute("[active]", variableName);
         return (J) this;
     }
@@ -151,8 +143,7 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindPadding(String variableName)
-    {
+    public J bindPadding(String variableName) {
         addAttribute("[style.--padding]", variableName);
         return (J) this;
     }

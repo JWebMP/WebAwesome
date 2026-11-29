@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.drawer;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -20,8 +19,8 @@ import java.util.List;
 @Getter
 @NgImportReference(value = "WaDrawerDirective", reference = "angular-awesome")
 @NgImportModule("WaDrawerDirective")
-public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * Accessible label shown in the header.
      */
@@ -51,6 +50,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * SSR boolean — renders with-footer attribute when truthy.
      */
     private Boolean withFooterAttr;
+
     private Boolean withLabelAttr;
 
     /**
@@ -92,156 +92,150 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * Closing animation duration.
      */
     private String hideDuration;
+
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithoutHeader(Boolean withoutHeader)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithoutHeader(Boolean withoutHeader) {
         this.withoutHeader = withoutHeader;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLightDismiss(Boolean lightDismiss)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLightDismiss(Boolean lightDismiss) {
         this.lightDismiss = lightDismiss;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setScrolling(Boolean scrolling)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setScrolling(Boolean scrolling) {
         this.scrolling = scrolling;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithFooterAttr(Boolean withFooterAttr)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithFooterAttr(Boolean withFooterAttr) {
         this.withFooterAttr = withFooterAttr;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    public J setWithLabel(Boolean withLabel) {
         this.withLabelAttr = withLabel;
         return (J) this;
     }
+
     @SuppressWarnings("unchecked")
-    public J setPlacement(Placement placement)
-    {
+    public J setPlacement(Placement placement) {
         this.placement = placement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDialogHeaderDenyClose(Boolean dialogHeaderDenyClose)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDialogHeaderDenyClose(Boolean dialogHeaderDenyClose) {
         this.dialogHeaderDenyClose = dialogHeaderDenyClose;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBoxShadow(String boxShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSpacing(String spacing)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(String size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(String size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setShowDuration(String showDuration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHideDuration(String hideDuration)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;
         return (J) this;
     }
-    public WaDrawer()
-    {
+
+    public WaDrawer() {
         setTag("wa-drawer");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(label))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (open != null && open)
-            {
+            if (open != null && open) {
                 addAttribute("open", "");
             }
-            if (withoutHeader != null && withoutHeader)
-            {
+            if (withoutHeader != null && withoutHeader) {
                 addAttribute("without-header", "");
             }
-            if (scrolling != null && scrolling)
-            {
+            if (scrolling != null && scrolling) {
                 addAttribute("scrolling", "");
                 addClass("drawer-scrolling");
             }
-            if (lightDismiss != null && lightDismiss)
-            {
+            if (lightDismiss != null && lightDismiss) {
                 addAttribute("light-dismiss", "");
             }
-            if (dialogHeaderDenyClose != null && dialogHeaderDenyClose)
-            {
+            if (dialogHeaderDenyClose != null && dialogHeaderDenyClose) {
                 addAttribute("drawer-deny-close", "");
             }
-            if (withFooterAttr != null && withFooterAttr)
-            {
+            if (withFooterAttr != null && withFooterAttr) {
                 addAttribute("with-footer", "");
             }
-            if (Boolean.TRUE.equals(withLabelAttr))
-            {
+            if (Boolean.TRUE.equals(withLabelAttr)) {
                 addAttribute("with-label", "");
             }
-            if (placement != null)
-            {
-                addAttribute("placement", placement.toString()
-                                                   .toLowerCase());
+            if (placement != null) {
+                addAttribute("placement", placement.toString().toLowerCase());
             }
 
             // Apply CSS custom properties
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(boxShadow))
-            {
+            if (!Strings.isNullOrEmpty(boxShadow)) {
                 addStyle("--box-shadow", boxShadow);
             }
-            if (!Strings.isNullOrEmpty(spacing))
-            {
+            if (!Strings.isNullOrEmpty(spacing)) {
                 addStyle("--spacing", spacing);
             }
-            if (!Strings.isNullOrEmpty(size))
-            {
+            if (!Strings.isNullOrEmpty(size)) {
                 addStyle("--size", size);
             }
-            if (!Strings.isNullOrEmpty(showDuration))
-            {
+            if (!Strings.isNullOrEmpty(showDuration)) {
                 addStyle("--show-duration", showDuration);
             }
-            if (!Strings.isNullOrEmpty(hideDuration))
-            {
+            if (!Strings.isNullOrEmpty(hideDuration)) {
                 addStyle("--hide-duration", hideDuration);
             }
         }
@@ -249,8 +243,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
     }
 
     @SuppressWarnings("unchecked")
-    public J withHeader(DivSimple<?> header)
-    {
+    public J withHeader(DivSimple<?> header) {
         header.addAttribute("slot", "header");
         addAttribute("with-header", "");
         addClass("drawer-header");
@@ -266,10 +259,8 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J withHeaderActions(List<WaButton<?>> buttons)
-    {
-        for (WaButton<?> button : buttons)
-        {
+    public J withHeaderActions(List<WaButton<?>> buttons) {
+        for (WaButton<?> button : buttons) {
             button.addAttribute("slot", "header-actions");
             addAttribute("with-header", "");
             addClass("drawer-header-actions");
@@ -278,7 +269,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
 
         return (J) this;
     }
-    
+
     /**
      * Creates a button with an icon and adds it to the header actions.
      * This is a replacement for the deprecated WaIconButton.
@@ -286,8 +277,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @param iconName The name of the icon
      * @return The created button
      */
-    public WaButton<?> withHeaderActionIcon(String iconName)
-    {
+    public WaButton<?> withHeaderActionIcon(String iconName) {
         WaButton<?> button = new WaButton();
         WaIcon<?> icon = new WaIcon<>(iconName);
         button.setPrefix(icon);
@@ -299,8 +289,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
     }
 
     @SuppressWarnings("unchecked")
-    public J withFooter(DivSimple<?> footer)
-    {
+    public J withFooter(DivSimple<?> footer) {
         footer.addAttribute("slot", "footer");
         addAttribute("with-footer", "");
         addClass("drawer-footer");
@@ -315,14 +304,12 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @param addTo The container to add the button to
      * @return The created button
      */
-    public WaButton withCloseButton(DivSimple<?> addTo)
-    {
+    public WaButton withCloseButton(DivSimple<?> addTo) {
         WaButton closeButton = new WaButton("Close");
         closeButton.addAttribute("data-drawer", "close");
         addTo.add(closeButton);
         return closeButton;
     }
-
 
     /**
      * Sets the specified component to receive focus when the drawer opens.
@@ -332,10 +319,8 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J withInitialFocusOn(IComponentHierarchyBase<?, ?> component)
-    {
-        component.asAttributeBase()
-                 .addAttribute("autofocus", "");
+    public J withInitialFocusOn(IComponentHierarchyBase<?, ?> component) {
+        component.asAttributeBase().addAttribute("autofocus", "");
         return (J) this;
     }
 
@@ -345,8 +330,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J show()
-    {
+    public J show() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -358,22 +342,19 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J> implements Bor
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J hide()
-    {
+    public J hide() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
     }
 
     /** Sets the backdrop color, or clears the custom property with null. */
-    public J setBackdropColor(String color)
-    {
+    public J setBackdropColor(String color) {
         return WaTemplate.styleInput(this, "backdropColor", color);
     }
 
     /** Binds the directive's backdropColor input to an Angular expression. */
-    public J bindBackdropColor(String expression)
-    {
+    public J bindBackdropColor(String expression) {
         return WaTemplate.binding(this, "backdropColor", expression);
     }
 }

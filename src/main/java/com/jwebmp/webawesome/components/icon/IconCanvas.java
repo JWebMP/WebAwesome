@@ -9,8 +9,7 @@ package com.jwebmp.webawesome.components.icon;
  * <p>
  * The on-wire attribute value is preserved via {@link #toString()}.
  */
-public enum IconCanvas
-{
+public enum IconCanvas {
     /**
      * Fixed canvas of 1.25em &times; 1em. This is the implicit rendering when {@code canvas} is unset.
      */
@@ -33,8 +32,7 @@ public enum IconCanvas
 
     private final String value;
 
-    IconCanvas(String value)
-    {
+    IconCanvas(String value) {
         this.value = value;
     }
 
@@ -42,8 +40,7 @@ public enum IconCanvas
      * @return The on-wire attribute value.
      */
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }

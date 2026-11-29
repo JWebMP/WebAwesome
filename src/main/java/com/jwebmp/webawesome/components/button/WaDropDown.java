@@ -1,6 +1,5 @@
 package com.jwebmp.webawesome.components.button;
 
-
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -59,7 +58,7 @@ import lombok.Getter;
  * WaDropDown dropdown = new WaDropDown()
  *     .setButton(button)
  *     .setContent(content);
- * 
+ *
  * // Dropdown with placement and events
  * WaDropDown dropdown = new WaDropDown()
  *     .setButton(new WaButton("Options"))
@@ -72,8 +71,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaDropdownDirective", reference = "angular-awesome")
 @NgImportModule("WaDropdownDirective")
-public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J>
-{
+public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J>
+        implements BorderTokenCapable<J>, ShadowTokenCapable<J>, SpaceTokenCapable<J>, TransitionTokenCapable<J> {
     /**
      * The button that triggers the dropdown.
      */
@@ -84,7 +83,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * This replaces the previous WaMenu dependency which has been deprecated.
      */
     private IComponentHierarchyBase<?, ?> content;
-    
+
     /**
      * List of dropdown items.
      * This is an alternative to setting the content directly.
@@ -140,7 +139,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * The selected value from the dropdown's menu.
      */
     private String value;
-    
+
     /**
      * Whether the dropdown is open.
      */
@@ -155,226 +154,219 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * Event handler for when the dropdown opens.
      */
     private String showEvent;
-    
+
     /**
      * Event handler for after dropdown animations finish.
      */
     private String afterShowEvent;
-    
+
     /**
      * Event handler for when the dropdown begins closing.
      */
     private String hideEvent;
-    
+
     /**
      * Event handler for after dropdown is fully closed.
      */
     private String afterHideEvent;
-    
+
     /**
      * Event handler for when a dropdown item is selected.
      */
     private String selectEvent;
+
     @SuppressWarnings("unchecked")
-    public J setButton(WaButton<?> button)
-    {
+    public J setButton(WaButton<?> button) {
         this.button = button;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setContent(IComponentHierarchyBase<?, ?> content)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setContent(IComponentHierarchyBase<?, ?> content) {
         this.content = content;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPlacement(PlacementExtended placement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPlacement(PlacementExtended placement) {
         this.placement = placement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDistance(Integer distance)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDistance(Integer distance) {
         this.distance = distance;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSkidding(Integer skidding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSkidding(Integer skidding) {
         this.skidding = skidding;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHoist(Boolean hoist)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHoist(Boolean hoist) {
         this.hoist = hoist;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStayOpenOnSelect(Boolean stayOpenOnSelect)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStayOpenOnSelect(Boolean stayOpenOnSelect) {
         this.stayOpenOnSelect = stayOpenOnSelect;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setContainingElement(IComponentHierarchyBase<?, ?> containingElement)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setContainingElement(IComponentHierarchyBase<?, ?> containingElement) {
         this.containingElement = containingElement;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSync(String sync)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSync(String sync) {
         this.sync = sync;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBoxShadow(String boxShadow)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setShowEvent(String showEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAfterShowEvent(String afterShowEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAfterShowEvent(String afterShowEvent) {
         this.afterShowEvent = afterShowEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHideEvent(String hideEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAfterHideEvent(String afterHideEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAfterHideEvent(String afterHideEvent) {
         this.afterHideEvent = afterHideEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSelectEvent(String selectEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSelectEvent(String selectEvent) {
         this.selectEvent = selectEvent;
         return (J) this;
     }
-    public WaDropDown()
-    {
+
+    public WaDropDown() {
         setTag("wa-dropdown");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (button != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (button != null) {
                 button.setCaret(true);
                 button.addAttribute("slot", "trigger");
                 add(button);
             }
-            if (content != null)
-            {
+            if (content != null) {
                 add(content);
             }
             // Add all dropdown items
-            if (!items.isEmpty())
-            {
-                for (WaDropdownItem<?> item : items)
-                {
+            if (!items.isEmpty()) {
+                for (WaDropdownItem<?> item : items) {
                     add(item);
                 }
             }
-            if (Boolean.TRUE.equals(open))
-            {
+            if (Boolean.TRUE.equals(open)) {
                 addAttribute("open", "");
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString().toLowerCase());
             }
-            if (placement != null)
-            {
-                addAttribute("placement", placement.toString()
-                                                   .toLowerCase());
+            if (placement != null) {
+                addAttribute("placement", placement.toString().toLowerCase());
             }
-            if (distance != null)
-            {
+            if (distance != null) {
                 addAttribute("distance", distance + "");
             }
-            if (skidding != null)
-            {
+            if (skidding != null) {
                 addAttribute("skidding", skidding + "");
             }
-            if (hoist != null && hoist)
-            {
+            if (hoist != null && hoist) {
                 addAttribute("hoist", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (stayOpenOnSelect != null && stayOpenOnSelect)
-            {
+            if (stayOpenOnSelect != null && stayOpenOnSelect) {
                 addAttribute("stay-open-on-select", "");
             }
-            if (containingElement != null)
-            {
-                addAttribute("containing-element", containingElement.asBase()
-                                                                    .getID());
+            if (containingElement != null) {
+                addAttribute("containing-element", containingElement.asBase().getID());
             }
-            if (!Strings.isNullOrEmpty(sync))
-            {
+            if (!Strings.isNullOrEmpty(sync)) {
                 addAttribute("sync", sync);
             }
-            if (!Strings.isNullOrEmpty(boxShadow))
-            {
+            if (!Strings.isNullOrEmpty(boxShadow)) {
                 addStyle("--box-shadow", boxShadow);
             }
-            if (!Strings.isNullOrEmpty(value))
-            {
+            if (!Strings.isNullOrEmpty(value)) {
                 addAttribute("value", value);
             }
-            
+
             // Add event handlers
-            if (!Strings.isNullOrEmpty(showEvent))
-            {
+            if (!Strings.isNullOrEmpty(showEvent)) {
                 addAttribute("wa-show", showEvent);
             }
-            if (!Strings.isNullOrEmpty(afterShowEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterShowEvent)) {
                 addAttribute("wa-after-show", afterShowEvent);
             }
-            if (!Strings.isNullOrEmpty(hideEvent))
-            {
+            if (!Strings.isNullOrEmpty(hideEvent)) {
                 addAttribute("wa-hide", hideEvent);
             }
-            if (!Strings.isNullOrEmpty(afterHideEvent))
-            {
+            if (!Strings.isNullOrEmpty(afterHideEvent)) {
                 addAttribute("wa-after-hide", afterHideEvent);
             }
-            if (!Strings.isNullOrEmpty(selectEvent))
-            {
+            if (!Strings.isNullOrEmpty(selectEvent)) {
                 addAttribute("wa-select", selectEvent);
             }
         }
         super.init();
     }
-    
+
     /**
      * Adds a dropdown item to this dropdown.
      *
@@ -382,23 +374,21 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J addItem(WaDropdownItem<?> item)
-    {
+    public J addItem(WaDropdownItem<?> item) {
         items.add(item);
         return (J) this;
     }
-    
+
     /**
      * Adds a dropdown item with the given text.
      *
      * @param text The text for the dropdown item
      * @return This object for method chaining
      */
-    public J addItem(String text)
-    {
+    public J addItem(String text) {
         return addItem(new WaDropdownItem<>(text));
     }
-    
+
     /**
      * Adds a dropdown item with the given text and value.
      *
@@ -406,8 +396,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @param value The value for the dropdown item
      * @return This object for method chaining
      */
-    public J addItem(String text, String value)
-    {
+    public J addItem(String text, String value) {
         return addItem(new WaDropdownItem<>(text).setValue(value));
     }
 
@@ -417,8 +406,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J show()
-    {
+    public J show() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -430,8 +418,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J hide()
-    {
+    public J hide() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -444,8 +431,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J reposition()
-    {
+    public J reposition() {
         // This would be implemented in JavaScript in the actual component
         // Here we just provide the method signature for documentation
         return (J) this;
@@ -458,14 +444,13 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      * @param content    The content to display in the dropdown
      * @return The created dropdown
      */
-    public static WaDropDown create(String buttonText, IComponentHierarchyBase<?, ?> content)
-    {
+    public static WaDropDown create(String buttonText, IComponentHierarchyBase<?, ?> content) {
         WaDropDown dropdown = new WaDropDown();
         dropdown.setButton(new WaButton(buttonText));
         dropdown.setContent(content);
         return dropdown;
     }
-    
+
     /**
      * Overrides the bind method to support two-way binding with ngModel.
      * This allows the dropdown to be used with [(ngModel)] in Angular templates.
@@ -475,8 +460,7 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J> implements
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         addConfiguration(AnnotationUtils.getNgImportReference("FormsModule", "@angular/forms"));
         addConfiguration(AnnotationUtils.getNgImportModule("FormsModule"));

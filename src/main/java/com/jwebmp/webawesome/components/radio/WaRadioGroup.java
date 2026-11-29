@@ -17,8 +17,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaRadioGroupDirective", reference = "angular-awesome")
 @NgImportModule("WaRadioGroupDirective")
 public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
-        implements SpaceTokenCapable<J>, ComponentGroupTokenCapable<J>
-{
+        implements SpaceTokenCapable<J>, ComponentGroupTokenCapable<J> {
     /**
      * The initial value of the radio group.
      * This can be null if not set.
@@ -110,82 +109,96 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
      * Initializes the component with a default tag of `wa-radio-group`.
      */
     @SuppressWarnings("unchecked")
-    public J setInitialValue(String initialValue)
-    {
+    public J setInitialValue(String initialValue) {
         this.initialValue = initialValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setOrientation(RadioOrientation orientation)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOrientation(RadioOrientation orientation) {
         this.orientation = orientation;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithLabel(Boolean withLabel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWithHint(Boolean withHint)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setStyleRadiosGap(String styleRadiosGap)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setStyleRadiosGap(String styleRadiosGap) {
         this.styleRadiosGap = styleRadiosGap;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInputEvent(String inputEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setChangeEvent(String changeEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setInvalidEvent(String invalidEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setInvalidEvent(String invalidEvent) {
         this.invalidEvent = invalidEvent;
         return (J) this;
-    }    public WaRadioGroup()
-    {
+    }
+
+    public WaRadioGroup() {
         setTag("wa-radio-group");
     }
 
@@ -194,77 +207,58 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
      * Adds the attributes and styles to the component.
      */
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (!Strings.isNullOrEmpty(initialValue))
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (!Strings.isNullOrEmpty(initialValue)) {
                 addAttribute("value", initialValue);
             }
-            if (!Strings.isNullOrEmpty(getName()))
-            {
+            if (!Strings.isNullOrEmpty(getName())) {
                 addAttribute("name", getName());
             }
-            if (!Strings.isNullOrEmpty(hint))
-            {
+            if (!Strings.isNullOrEmpty(hint)) {
                 addAttribute("hint", hint);
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (orientation != null)
-            {
+            if (orientation != null) {
                 addAttribute("orientation", orientation.toString());
             }
-            if (size != null)
-            {
-                addAttribute("size", size.name()
-                                         .toLowerCase());
+            if (size != null) {
+                addAttribute("size", size.name().toLowerCase());
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (withLabel != null && withLabel)
-            {
+            if (withLabel != null && withLabel) {
                 addAttribute("with-label", "");
             }
-            if (withHint != null && withHint)
-            {
+            if (withHint != null && withHint) {
                 addAttribute("with-hint", "");
             }
 
             // Add CSS custom properties if specified
-            if (!Strings.isNullOrEmpty(styleRadiosGap))
-            {
+            if (!Strings.isNullOrEmpty(styleRadiosGap)) {
                 addStyle("--gap", styleRadiosGap);
             }
 
             // Add event handlers if specified
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("blur", blurEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("focus", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(inputEvent))
-            {
+            if (!Strings.isNullOrEmpty(inputEvent)) {
                 addAttribute("input", inputEvent);
             }
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("change", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(invalidEvent))
-            {
+            if (!Strings.isNullOrEmpty(invalidEvent)) {
                 addAttribute("wa-invalid", invalidEvent);
             }
         }
@@ -280,8 +274,7 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
      */
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }
@@ -293,8 +286,7 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindValue(String variableName)
-    {
+    public J bindValue(String variableName) {
         addAttribute("[value]", variableName);
         return (J) this;
     }
@@ -307,22 +299,14 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
      * @return this
      */
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setOrientation(String orientation)
-    {
-        if (Strings.isNullOrEmpty(orientation))
-        {
+    public @org.jspecify.annotations.NonNull J setOrientation(String orientation) {
+        if (Strings.isNullOrEmpty(orientation)) {
             this.orientation = null;
-        }
-        else if ("horizontal".equalsIgnoreCase(orientation))
-        {
+        } else if ("horizontal".equalsIgnoreCase(orientation)) {
             this.orientation = RadioOrientation.Horizontal;
-        }
-        else if ("vertical".equalsIgnoreCase(orientation))
-        {
+        } else if ("vertical".equalsIgnoreCase(orientation)) {
             this.orientation = RadioOrientation.Vertical;
-        }
-        else
-        {
+        } else {
             this.orientation = null;
         }
         return (J) this;

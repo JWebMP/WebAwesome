@@ -7,11 +7,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaDetailsTest
-{
+public class WaDetailsTest {
     @Test
-    public void testRenderBasicDetailsHtml()
-    {
+    public void testRenderBasicDetailsHtml() {
         var s = new WaDetails<>()
                 .setText("This is the content of the details element.")
                 .toString(true);
@@ -23,8 +21,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithSummaryHtml()
-    {
+    public void testRenderDetailsWithSummaryHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setText("This is the content of the details element.")
                 .toString(true);
@@ -36,8 +33,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithSummarySlotHtml()
-    {
+    public void testRenderDetailsWithSummarySlotHtml() {
         var summaryDiv = new DivSimple<>();
         summaryDiv.setText("Custom Summary Content");
 
@@ -53,8 +49,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithOpenStateHtml()
-    {
+    public void testRenderDetailsWithOpenStateHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setOpen(true)
                 .setText("This is the content of the details element.")
@@ -67,8 +62,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithDisabledStateHtml()
-    {
+    public void testRenderDetailsWithDisabledStateHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setDisabled(true)
                 .setText("This is the content of the details element.")
@@ -81,8 +75,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithAppearanceHtml()
-    {
+    public void testRenderDetailsWithAppearanceHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setAppearance("filled outlined")
                 .setText("This is the content of the details element.")
@@ -95,8 +88,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithIconsHtml()
-    {
+    public void testRenderDetailsWithIconsHtml() {
         var expandIcon = new WaIcon<>().setName("chevron-right");
         var collapseIcon = new WaIcon<>().setName("chevron-down");
 
@@ -115,8 +107,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithStylingPropertiesHtml()
-    {
+    public void testRenderDetailsWithStylingPropertiesHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setIconColor("#ff0000")
                 .setSpacing("16px")
@@ -140,8 +131,7 @@ public class WaDetailsTest
     }
 
     @Test
-    public void testRenderDetailsWithAllFeaturesHtml()
-    {
+    public void testRenderDetailsWithAllFeaturesHtml() {
         var summaryDiv = new DivSimple<>();
         summaryDiv.setText("Custom Summary with HTML");
 
@@ -173,10 +163,9 @@ public class WaDetailsTest
         assertTrue(s.contains("<wa-icon name=\"chevron-down\" slot=\"collapse-icon\"></wa-icon>"));
         assertTrue(s.contains("This is the content of the details element."));
     }
-    
+
     @Test
-    public void testRenderDetailsWithIconPositionHtml()
-    {
+    public void testRenderDetailsWithIconPositionHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setIconPosition("start")
                 .setText("This is the content of the details element.")
@@ -187,10 +176,9 @@ public class WaDetailsTest
         assertTrue(s.contains("<wa-details icon-placement=\"start\" summary=\"Summary Text\">"));
         assertTrue(s.contains("This is the content of the details element."));
     }
-    
+
     @Test
-    public void testRenderDetailsWithNameHtml()
-    {
+    public void testRenderDetailsWithNameHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setName("group-1")
                 .setText("This is the content of the details element.")
@@ -201,10 +189,9 @@ public class WaDetailsTest
         assertTrue(s.contains("<wa-details name=\"group-1\" summary=\"Summary Text\">"));
         assertTrue(s.contains("This is the content of the details element."));
     }
-    
+
     @Test
-    public void testRenderDetailsWithEventHandlersHtml()
-    {
+    public void testRenderDetailsWithEventHandlersHtml() {
         var s = new WaDetails<>("Summary Text")
                 .setShowEvent("onShow()")
                 .setAfterShowEvent("onAfterShow()")
@@ -223,10 +210,9 @@ public class WaDetailsTest
         assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
         assertTrue(s.contains("This is the content of the details element."));
     }
-    
+
     @Test
-    public void testRenderDetailsWithCompleteConfigurationHtml()
-    {
+    public void testRenderDetailsWithCompleteConfigurationHtml() {
         var summaryDiv = new DivSimple<>();
         summaryDiv.setText("Custom Summary with HTML");
 

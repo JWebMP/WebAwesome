@@ -6,46 +6,33 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaSwitchTest
-{
+public class WaSwitchTest {
     @Test
-    public void testRenderBasicSwitchHtml()
-    {
-        var s = new WaSwitch<>()
-                .setText("Basic Switch")
-                .toString(true);
+    public void testRenderBasicSwitchHtml() {
+        var s = new WaSwitch<>().setText("Basic Switch").toString(true);
         System.out.println(s);
 
         assertEquals("<wa-switch>Basic Switch</wa-switch>", s);
     }
 
     @Test
-    public void testRenderCheckedSwitchHtml()
-    {
-        var s = new WaSwitch<>()
-                .setText("Checked Switch")
-                .setChecked(true)
-                .toString(true);
+    public void testRenderCheckedSwitchHtml() {
+        var s = new WaSwitch<>().setText("Checked Switch").setChecked(true).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-switch checked>Checked Switch</wa-switch>", s);
     }
 
     @Test
-    public void testRenderDisabledSwitchHtml()
-    {
-        var s = new WaSwitch<>()
-                .setText("Disabled Switch")
-                .setDisabled(true)
-                .toString(true);
+    public void testRenderDisabledSwitchHtml() {
+        var s = new WaSwitch<>().setText("Disabled Switch").setDisabled(true).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-switch disabled>Disabled Switch</wa-switch>", s);
     }
 
     @Test
-    public void testRenderSwitchWithHintHtml()
-    {
+    public void testRenderSwitchWithHintHtml() {
         var s = new WaSwitch<>()
                 .setText("Switch with Hint")
                 .setHint("This is a hint")
@@ -56,20 +43,15 @@ public class WaSwitchTest
     }
 
     @Test
-    public void testRenderSwitchWithSizeHtml()
-    {
-        var s = new WaSwitch<>()
-                .setText("Large Switch")
-                .setSize(Size.Large)
-                .toString(true);
+    public void testRenderSwitchWithSizeHtml() {
+        var s = new WaSwitch<>().setText("Large Switch").setSize(Size.Large).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-switch size=\"large\">Large Switch</wa-switch>", s);
     }
 
     @Test
-    public void testRenderSwitchWithCustomStylingHtml()
-    {
+    public void testRenderSwitchWithCustomStylingHtml() {
         var s = new WaSwitch<>()
                 .setText("Custom Styled Switch")
                 .setBackgroundColor("#f0f0f0")
@@ -82,12 +64,13 @@ public class WaSwitchTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-switch style=\"--background-color:#f0f0f0;--background-color-checked:#4CAF50;--height:30px;--thumb-color:#ffffff;--thumb-color-checked:#ffffff;--thumb-size:16px;--width:60px;\">Custom Styled Switch</wa-switch>", s);
+        assertEquals(
+                "<wa-switch style=\"--background-color:#f0f0f0;--background-color-checked:#4CAF50;--height:30px;--thumb-color:#ffffff;--thumb-color-checked:#ffffff;--thumb-size:16px;--width:60px;\">Custom Styled Switch</wa-switch>",
+                s);
     }
 
     @Test
-    public void testRenderSwitchWithAllPropertiesHtml()
-    {
+    public void testRenderSwitchWithAllPropertiesHtml() {
         var s = new WaSwitch<>()
                 .setText("Complete Switch")
                 .setChecked(true)
@@ -130,8 +113,7 @@ public class WaSwitchTest
     }
 
     @Test
-    public void testRenderSwitchWithBindingsHtml()
-    {
+    public void testRenderSwitchWithBindingsHtml() {
         var s = new WaSwitch<>()
                 .setText("Binding Switch")
                 .bindChecked("isChecked")

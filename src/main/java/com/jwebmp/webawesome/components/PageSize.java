@@ -1,7 +1,6 @@
 package com.jwebmp.webawesome.components;
 
-public enum PageSize
-{
+public enum PageSize {
     ExtraSmall("xs"),
     Small("s"),
     Medium("m"),
@@ -10,13 +9,11 @@ public enum PageSize
 
     private final String size;
 
-    PageSize(String size)
-    {
+    PageSize(String size) {
         this.size = size;
     }
 
-    public String getSize()
-    {
+    public String getSize() {
         return size;
     }
 }

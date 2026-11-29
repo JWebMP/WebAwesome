@@ -6,11 +6,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class WaImageTest
-{
+class WaImageTest {
     @Test
-    void rendersNativeImageWithAlternativeTextAndTokens()
-    {
+    void rendersNativeImageWithAlternativeTextAndTokens() {
         String html = new WaImage<>("/images/field.jpg", "A field at sunrise")
                 .setMargin(WaSpaceToken.SpaceM)
                 .toString(true);

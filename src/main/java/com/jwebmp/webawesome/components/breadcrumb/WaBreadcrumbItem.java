@@ -24,7 +24,7 @@ import lombok.Getter;
  * // Basic breadcrumb item
  * WaBreadcrumbItem item = new WaBreadcrumbItem("Home");
  * item.setHref("/home");
- * 
+ *
  * // With icon
  * WaBreadcrumbItem item = new WaBreadcrumbItem("Products");
  * item.setHref("/products");
@@ -32,8 +32,7 @@ import lombok.Getter;
  * </pre>
  */
 @Getter
-public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J>
-{
+public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J> {
     /**
      * Icon or element before the label
      */
@@ -68,37 +67,42 @@ public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J
      * Creates a new WaBreadcrumbItem component
      */
     @SuppressWarnings("unchecked")
-    public J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHref(String href)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHref(String href) {
         this.href = href;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTarget(String target)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTarget(String target) {
         this.target = target;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setRel(String rel)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setRel(String rel) {
         this.rel = rel;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSeparator(IComponentHierarchyBase<?, ?> separator)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSeparator(IComponentHierarchyBase<?, ?> separator) {
         this.separator = separator;
         return (J) this;
-    }    public WaBreadcrumbItem()
-    {
+    }
+
+    public WaBreadcrumbItem() {
         setTag("wa-breadcrumb-item");
     }
 
@@ -107,8 +111,7 @@ public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J
      *
      * @param text The label text
      */
-    public WaBreadcrumbItem(String text)
-    {
+    public WaBreadcrumbItem(String text) {
         this();
         setText(text);
     }
@@ -119,45 +122,33 @@ public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J
      * @param text The label text
      * @param href Link to navigate to when clicked
      */
-    public WaBreadcrumbItem(String text, String href)
-    {
+    public WaBreadcrumbItem(String text, String href) {
         this(text);
         this.href = href;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (start != null)
-            {
-                start.asAttributeBase()
-                     .addAttribute("slot", "start");
+    protected void init() {
+        if (!isInitialized()) {
+            if (start != null) {
+                start.asAttributeBase().addAttribute("slot", "start");
                 add(start);
             }
-            if (end != null)
-            {
-                end.asAttributeBase()
-                   .addAttribute("slot", "end");
+            if (end != null) {
+                end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
-            if (separator != null)
-            {
-                separator.asAttributeBase()
-                         .addAttribute("slot", "separator");
+            if (separator != null) {
+                separator.asAttributeBase().addAttribute("slot", "separator");
                 add(separator);
             }
-            if (!Strings.isNullOrEmpty(href))
-            {
+            if (!Strings.isNullOrEmpty(href)) {
                 addAttribute("href", href);
             }
-            if (!Strings.isNullOrEmpty(target))
-            {
+            if (!Strings.isNullOrEmpty(target)) {
                 addAttribute("target", target);
             }
-            if (!Strings.isNullOrEmpty(rel))
-            {
+            if (!Strings.isNullOrEmpty(rel)) {
                 addAttribute("rel", rel);
             }
         }

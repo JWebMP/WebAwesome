@@ -9,11 +9,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaButtonGroupTest
-{
+public class WaButtonGroupTest {
     @Test
-    public void rendersBasicGroup()
-    {
+    public void rendersBasicGroup() {
         var html = new WaButtonGroup<>()
                 .add(new WaButton("One"))
                 .add(new WaButton("Two"))
@@ -26,8 +24,7 @@ public class WaButtonGroupTest
     }
 
     @Test
-    public void rendersProps()
-    {
+    public void rendersProps() {
         var html = new WaButtonGroup<>()
                 .setSize(Size.Medium)
                 .setLabel("Actions")

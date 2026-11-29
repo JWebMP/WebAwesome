@@ -21,8 +21,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaMutationObserverDirective", reference = "angular-awesome")
 @NgImportModule("WaMutationObserverDirective")
-public class WaMutationObserver<J extends WaMutationObserver<J>> extends DivSimple<J>
-{
+public class WaMutationObserver<J extends WaMutationObserver<J>> extends DivSimple<J> {
     private String attr;
     private Boolean childList;
     private Boolean charData;
@@ -39,78 +38,75 @@ public class WaMutationObserver<J extends WaMutationObserver<J>> extends DivSimp
     private Boolean charDataOldValue;
 
     private String mutationEvent;
+
     @SuppressWarnings("unchecked")
-    public J setAttr(String attr)
-    {
+    public J setAttr(String attr) {
         this.attr = attr;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setChildList(Boolean childList)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setChildList(Boolean childList) {
         this.childList = childList;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCharData(Boolean charData)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCharData(Boolean charData) {
         this.charData = charData;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAttrOldValue(Boolean attrOldValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAttrOldValue(Boolean attrOldValue) {
         this.attrOldValue = attrOldValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setCharDataOldValue(Boolean charDataOldValue)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setCharDataOldValue(Boolean charDataOldValue) {
         this.charDataOldValue = charDataOldValue;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMutationEvent(String mutationEvent)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMutationEvent(String mutationEvent) {
         this.mutationEvent = mutationEvent;
         return (J) this;
     }
-    public WaMutationObserver()
-    {
+
+    public WaMutationObserver() {
         setTag("wa-mutation-observer");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (attr != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (attr != null) {
                 addAttribute("attr", attr);
             }
-            if (childList != null && childList)
-            {
+            if (childList != null && childList) {
                 addAttribute("child-list", "");
             }
-            if (charData != null && charData)
-            {
+            if (charData != null && charData) {
                 addAttribute("char-data", "");
             }
-            if (attrOldValue != null && attrOldValue)
-            {
+            if (attrOldValue != null && attrOldValue) {
                 addAttribute("attr-old-value", "");
             }
-            if (charDataOldValue != null && charDataOldValue)
-            {
+            if (charDataOldValue != null && charDataOldValue) {
                 addAttribute("char-data-old-value", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (!Strings.isNullOrEmpty(mutationEvent))
-            {
+            if (!Strings.isNullOrEmpty(mutationEvent)) {
                 addAttribute("(wa-mutation)", mutationEvent);
             }
         }

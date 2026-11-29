@@ -11,8 +11,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaAnimatedImageDirective", reference = "angular-awesome")
 @NgImportModule("WaAnimatedImageDirective")
-public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J>
-{
+public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J> {
     /**
      * Plays the animation. When this attribute is removed, the animation will pause.
      */
@@ -42,32 +41,36 @@ public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J>
      * Creates a new WaAnimatedImage component
      */
     @SuppressWarnings("unchecked")
-    public J setPlay(boolean play)
-    {
+    public J setPlay(boolean play) {
         this.play = play;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSrc(String src)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSrc(String src) {
         this.src = src;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setAlt(String alt)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setAlt(String alt) {
         this.alt = alt;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setIconSize(String iconSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setIconSize(String iconSize) {
         this.iconSize = iconSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setControlBoxSize(String controlBoxSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setControlBoxSize(String controlBoxSize) {
         this.controlBoxSize = controlBoxSize;
         return (J) this;
-    }    public WaAnimatedImage()
-    {
+    }
+
+    public WaAnimatedImage() {
         setTag("wa-animated-image");
     }
 
@@ -76,8 +79,7 @@ public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J>
      *
      * @param src The URL of the image (GIF or WEBP)
      */
-    public WaAnimatedImage(String src)
-    {
+    public WaAnimatedImage(String src) {
         this();
         this.src = src;
     }
@@ -88,35 +90,27 @@ public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J>
      * @param src The URL of the image (GIF or WEBP)
      * @param alt Alternative text for accessibility
      */
-    public WaAnimatedImage(String src, String alt)
-    {
+    public WaAnimatedImage(String src, String alt) {
         this(src);
         this.alt = alt;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (src != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (src != null) {
                 addAttribute("src", src);
             }
-            if (alt != null)
-            {
+            if (alt != null) {
                 addAttribute("alt", alt);
             }
-            if (play)
-            {
+            if (play) {
                 addAttribute("play", "");
             }
-            if (iconSize != null)
-            {
+            if (iconSize != null) {
                 addStyle("--icon-size", iconSize);
             }
-            if (controlBoxSize != null)
-            {
+            if (controlBoxSize != null) {
                 addStyle("--control-box-size", controlBoxSize);
             }
         }

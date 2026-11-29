@@ -18,8 +18,7 @@ import java.time.format.DateTimeFormatter;
 @Getter
 @NgImportReference(value = "WaRelativeTimeDirective", reference = "angular-awesome")
 @NgImportModule("WaRelativeTimeDirective")
-public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
-{
+public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
     /**
      * When true, updates the output automatically as time passes
      */
@@ -49,34 +48,38 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * Display style for layout control
      */
     private String display;
+
     @SuppressWarnings("unchecked")
-    public J setSync(Boolean sync)
-    {
+    public J setSync(Boolean sync) {
         this.sync = sync;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFormat(String format)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFormat(String format) {
         this.format = format;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setNumeric(String numeric)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNumeric(String numeric) {
         this.numeric = numeric;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLang(String lang)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLang(String lang) {
         this.lang = lang;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
-    public WaRelativeTime()
-    {
+
+    public WaRelativeTime() {
         setTag("wa-relative-time");
     }
 
@@ -87,8 +90,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component for chaining
      */
     @SuppressWarnings("unchecked")
-    public J setDate(String date)
-    {
+    public J setDate(String date) {
         this.date = date;
         return (J) this;
     }
@@ -100,39 +102,30 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component for chaining
      */
     @SuppressWarnings("unchecked")
-    public J setDate(LocalDateTime date)
-    {
+    public J setDate(LocalDateTime date) {
         this.date = date.format(DateTimeFormatter.ISO_LOCAL_DATE_TIME);
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (sync != null && sync)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (sync != null && sync) {
                 addAttribute("sync", "");
             }
-            if (!Strings.isNullOrEmpty(date))
-            {
+            if (!Strings.isNullOrEmpty(date)) {
                 addAttribute("date", date);
             }
-            if (!Strings.isNullOrEmpty(format))
-            {
+            if (!Strings.isNullOrEmpty(format)) {
                 addAttribute("format", format);
             }
-            if (!Strings.isNullOrEmpty(numeric))
-            {
+            if (!Strings.isNullOrEmpty(numeric)) {
                 addAttribute("numeric", numeric);
             }
-            if (!Strings.isNullOrEmpty(lang))
-            {
+            if (!Strings.isNullOrEmpty(lang)) {
                 addAttribute("lang", lang);
             }
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addStyle("--display", display);
             }
         }
@@ -141,8 +134,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
 
     @Override
     @SuppressWarnings("unchecked")
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         addAttribute("[attrs.date]", variableName);
         return (J) this;
     }
@@ -154,8 +146,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindFormat(String variableName)
-    {
+    public J bindFormat(String variableName) {
         addAttribute("[attrs.format]", variableName);
         return (J) this;
     }
@@ -167,8 +158,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindNumeric(String variableName)
-    {
+    public J bindNumeric(String variableName) {
         addAttribute("[attrs.numeric]", variableName);
         return (J) this;
     }
@@ -180,8 +170,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindLang(String variableName)
-    {
+    public J bindLang(String variableName) {
         addAttribute("[attrs.lang]", variableName);
         return (J) this;
     }
@@ -193,8 +182,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSync(String variableName)
-    {
+    public J bindSync(String variableName) {
         addAttribute("[attrs.sync]", variableName);
         return (J) this;
     }
@@ -206,10 +194,8 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDisplay(String variableName)
-    {
+    public J bindDisplay(String variableName) {
         addAttribute("[display]", variableName);
         return (J) this;
     }
-
 }

@@ -14,8 +14,7 @@ import java.util.Date;
 @Getter
 @NgImportReference(value = "WaFormatDateDirective", reference = "angular-awesome")
 @NgImportModule("WaFormatDateDirective")
-public class WaFormatDate<J extends WaFormatDate<J>> extends DivSimple<J>
-{
+public class WaFormatDate<J extends WaFormatDate<J>> extends DivSimple<J> {
     /**
      * Date/time to format. Accepts ISO 8601 or a JS Date object.
      */
@@ -116,109 +115,128 @@ public class WaFormatDate<J extends WaFormatDate<J>> extends DivSimple<J>
      * Display property of the formatted date.
      */
     private String display;
+
     @SuppressWarnings("unchecked")
-    public J setDate(Object date)
-    {
+    public J setDate(Object date) {
         this.date = date;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setWeekday(String weekday)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setWeekday(String weekday) {
         this.weekday = weekday;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setEra(String era)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEra(String era) {
         this.era = era;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setYear(String year)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setYear(String year) {
         this.year = year;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMonth(String month)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMonth(String month) {
         this.month = month;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDay(String day)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDay(String day) {
         this.day = day;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHour(String hour)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHour(String hour) {
         this.hour = hour;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMinute(String minute)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMinute(String minute) {
         this.minute = minute;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setSecond(String second)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setSecond(String second) {
         this.second = second;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTimeZoneName(String timeZoneName)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTimeZoneName(String timeZoneName) {
         this.timeZoneName = timeZoneName;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setTimeZone(String timeZone)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setTimeZone(String timeZone) {
         this.timeZone = timeZone;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setHourFormat(String hourFormat)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setHourFormat(String hourFormat) {
         this.hourFormat = hourFormat;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setLang(String lang)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setLang(String lang) {
         this.lang = lang;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setColor(String color)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setColor(String color) {
         this.color = color;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontSize(String fontSize)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setFontWeight(String fontWeight)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setFontWeight(String fontWeight) {
         this.fontWeight = fontWeight;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setPadding(String padding)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setPadding(String padding) {
         this.padding = padding;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setMargin(String margin)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setMargin(String margin) {
         this.margin = margin;
         return (J) this;
-    }    @SuppressWarnings("unchecked")
-    public J setDisplay(String display)
-    {
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
-    public WaFormatDate()
-    {
+
+    public WaFormatDate() {
         setTag("wa-format-date");
     }
 
@@ -227,8 +245,7 @@ public class WaFormatDate<J extends WaFormatDate<J>> extends DivSimple<J>
      *
      * @param date The date to format
      */
-    public WaFormatDate(Date date)
-    {
+    public WaFormatDate(Date date) {
         this();
         this.date = date;
     }
@@ -238,105 +255,78 @@ public class WaFormatDate<J extends WaFormatDate<J>> extends DivSimple<J>
      *
      * @param dateString The date string to format (ISO 8601 format recommended)
      */
-    public WaFormatDate(String dateString)
-    {
+    public WaFormatDate(String dateString) {
         this();
         this.date = dateString;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (date != null)
-            {
-                if (date instanceof Date)
-                {
-                    addAttribute("date", ((Date) date).toInstant()
-                                                      .toString());
-                }
-                else
-                {
+    protected void init() {
+        if (!isInitialized()) {
+            if (date != null) {
+                if (date instanceof Date) {
+                    addAttribute("date", ((Date) date).toInstant().toString());
+                } else {
                     addAttribute("date", date.toString());
                 }
             }
-            if (!Strings.isNullOrEmpty(weekday))
-            {
+            if (!Strings.isNullOrEmpty(weekday)) {
                 addAttribute("weekday", weekday);
             }
-            if (!Strings.isNullOrEmpty(era))
-            {
+            if (!Strings.isNullOrEmpty(era)) {
                 addAttribute("era", era);
             }
-            if (!Strings.isNullOrEmpty(year))
-            {
+            if (!Strings.isNullOrEmpty(year)) {
                 addAttribute("year", year);
             }
-            if (!Strings.isNullOrEmpty(month))
-            {
+            if (!Strings.isNullOrEmpty(month)) {
                 addAttribute("month", month);
             }
-            if (!Strings.isNullOrEmpty(day))
-            {
+            if (!Strings.isNullOrEmpty(day)) {
                 addAttribute("day", day);
             }
-            if (!Strings.isNullOrEmpty(hour))
-            {
+            if (!Strings.isNullOrEmpty(hour)) {
                 addAttribute("hour", hour);
             }
-            if (!Strings.isNullOrEmpty(minute))
-            {
+            if (!Strings.isNullOrEmpty(minute)) {
                 addAttribute("minute", minute);
             }
-            if (!Strings.isNullOrEmpty(second))
-            {
+            if (!Strings.isNullOrEmpty(second)) {
                 addAttribute("second", second);
             }
-            if (!Strings.isNullOrEmpty(timeZoneName))
-            {
+            if (!Strings.isNullOrEmpty(timeZoneName)) {
                 addAttribute("time-zone-name", timeZoneName);
             }
-            if (!Strings.isNullOrEmpty(timeZone))
-            {
+            if (!Strings.isNullOrEmpty(timeZone)) {
                 addAttribute("time-zone", timeZone);
             }
-            if (!Strings.isNullOrEmpty(hourFormat))
-            {
+            if (!Strings.isNullOrEmpty(hourFormat)) {
                 addAttribute("hour-format", hourFormat);
             }
-            if (!Strings.isNullOrEmpty(lang))
-            {
+            if (!Strings.isNullOrEmpty(lang)) {
                 addAttribute("lang", lang);
             }
 
             // Apply styling
-            if (!Strings.isNullOrEmpty(color))
-            {
+            if (!Strings.isNullOrEmpty(color)) {
                 addStyle("color", color);
             }
-            if (!Strings.isNullOrEmpty(fontSize))
-            {
+            if (!Strings.isNullOrEmpty(fontSize)) {
                 addStyle("font-size", fontSize);
             }
-            if (!Strings.isNullOrEmpty(fontWeight))
-            {
+            if (!Strings.isNullOrEmpty(fontWeight)) {
                 addStyle("font-weight", fontWeight);
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(padding))
-            {
+            if (!Strings.isNullOrEmpty(padding)) {
                 addStyle("padding", padding);
             }
-            if (!Strings.isNullOrEmpty(margin))
-            {
+            if (!Strings.isNullOrEmpty(margin)) {
                 addStyle("margin", margin);
             }
-            if (!Strings.isNullOrEmpty(display))
-            {
+            if (!Strings.isNullOrEmpty(display)) {
                 addStyle("display", display);
             }
         }

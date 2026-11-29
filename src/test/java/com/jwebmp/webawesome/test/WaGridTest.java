@@ -6,21 +6,16 @@ import com.jwebmp.webawesome.components.WaGrid;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-class WaGridTest
-{
+class WaGridTest {
 
     @Test
-    void rendersWaGridWithMinColumnSizeAndGap()
-    {
+    void rendersWaGridWithMinColumnSizeAndGap() {
         Page<?> p = new Page<>();
 
-        WaGrid grid = new WaGrid<>()
-                .setMinColumnSize("15rem")
-                .setGap(PageSize.Small)
-                .spanFullRow();
+        WaGrid grid =
+                new WaGrid<>().setMinColumnSize("15rem").setGap(PageSize.Small).spanFullRow();
 
-        p.getBody()
-         .add(grid);
+        p.getBody().add(grid);
 
         String html = p.toString(true);
         System.out.println(html);

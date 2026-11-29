@@ -25,7 +25,8 @@ class WaIconTest {
         Assertions.assertTrue(html.toLowerCase().contains("variant=\"solid\""), "Should include variant attribute");
         // legacy fixed-width maps to Web Awesome 3.10 canvas="fixed"
         Assertions.assertTrue(html.contains("canvas=\"fixed\""), "fixed-width should map to canvas=\"fixed\"");
-        Assertions.assertTrue(html.contains("color: #222") || html.contains("color:#222"), "Inline color style should be applied");
+        Assertions.assertTrue(
+                html.contains("color: #222") || html.contains("color:#222"), "Inline color style should be applied");
         Assertions.assertTrue(html.contains("label=\"Favorite\""), "Accessible label should be present");
     }
 

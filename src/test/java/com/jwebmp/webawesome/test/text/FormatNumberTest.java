@@ -5,32 +5,25 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class FormatNumberTest
-{
+public class FormatNumberTest {
     @Test
-    public void testRenderBasicFormatNumberHtml()
-    {
-        var s = new FormatNumber<>()
-                .setValue(1234.56)
-                .toString(true);
+    public void testRenderBasicFormatNumberHtml() {
+        var s = new FormatNumber<>().setValue(1234.56).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-number value=\"1234.56\"></wa-format-number>", s);
     }
 
     @Test
-    public void testRenderFormatNumberWithConstructorHtml()
-    {
-        var s = new FormatNumber(1234.56)
-                .toString(true);
+    public void testRenderFormatNumberWithConstructorHtml() {
+        var s = new FormatNumber(1234.56).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-number value=\"1234.56\"></wa-format-number>", s);
     }
 
     @Test
-    public void testRenderFormatNumberWithTypeDecimalHtml()
-    {
+    public void testRenderFormatNumberWithTypeDecimalHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setType(FormatNumber.NumberType.DECIMAL)
@@ -41,8 +34,7 @@ public class FormatNumberTest
     }
 
     @Test
-    public void testRenderFormatNumberWithTypeCurrencyHtml()
-    {
+    public void testRenderFormatNumberWithTypeCurrencyHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setType(FormatNumber.NumberType.CURRENCY)
@@ -54,8 +46,7 @@ public class FormatNumberTest
     }
 
     @Test
-    public void testRenderFormatNumberWithTypePercentHtml()
-    {
+    public void testRenderFormatNumberWithTypePercentHtml() {
         var s = new FormatNumber<>()
                 .setValue(0.75)
                 .setType(FormatNumber.NumberType.PERCENT)
@@ -66,8 +57,7 @@ public class FormatNumberTest
     }
 
     @Test
-    public void testRenderFormatNumberWithCurrencyDisplayHtml()
-    {
+    public void testRenderFormatNumberWithCurrencyDisplayHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setType(FormatNumber.NumberType.CURRENCY)
@@ -76,12 +66,13 @@ public class FormatNumberTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number currency=\"USD\" currency-display=\"code\" type=\"currency\" value=\"1234.56\"></wa-format-number>", s);
+        assertEquals(
+                "<wa-format-number currency=\"USD\" currency-display=\"code\" type=\"currency\" value=\"1234.56\"></wa-format-number>",
+                s);
     }
 
     @Test
-    public void testRenderFormatNumberWithFractionDigitsHtml()
-    {
+    public void testRenderFormatNumberWithFractionDigitsHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setMinFractionDigits(2)
@@ -89,36 +80,29 @@ public class FormatNumberTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number maximum-fraction-digits=\"4\" minimum-fraction-digits=\"2\" value=\"1234.56\"></wa-format-number>", s);
+        assertEquals(
+                "<wa-format-number maximum-fraction-digits=\"4\" minimum-fraction-digits=\"2\" value=\"1234.56\"></wa-format-number>",
+                s);
     }
 
     @Test
-    public void testRenderFormatNumberWithIntegerDigitsHtml()
-    {
-        var s = new FormatNumber<>()
-                .setValue(1234.56)
-                .setMinIntegerDigits(5)
-                .toString(true);
+    public void testRenderFormatNumberWithIntegerDigitsHtml() {
+        var s = new FormatNumber<>().setValue(1234.56).setMinIntegerDigits(5).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-number minimum-integer-digits=\"5\" value=\"1234.56\"></wa-format-number>", s);
     }
 
     @Test
-    public void testRenderFormatNumberWithNoGroupingHtml()
-    {
-        var s = new FormatNumber<>()
-                .setValue(1234567.89)
-                .setNoGrouping(true)
-                .toString(true);
+    public void testRenderFormatNumberWithNoGroupingHtml() {
+        var s = new FormatNumber<>().setValue(1234567.89).setNoGrouping(true).toString(true);
         System.out.println(s);
 
         assertEquals("<wa-format-number no-grouping value=\"1234567.89\"></wa-format-number>", s);
     }
 
     @Test
-    public void testRenderFormatNumberWithLangHtml()
-    {
+    public void testRenderFormatNumberWithLangHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setType(FormatNumber.NumberType.CURRENCY)
@@ -127,12 +111,13 @@ public class FormatNumberTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number currency=\"EUR\" lang=\"de\" type=\"currency\" value=\"1234.56\"></wa-format-number>", s);
+        assertEquals(
+                "<wa-format-number currency=\"EUR\" lang=\"de\" type=\"currency\" value=\"1234.56\"></wa-format-number>",
+                s);
     }
 
     @Test
-    public void testRenderFormatNumberWithStylingHtml()
-    {
+    public void testRenderFormatNumberWithStylingHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setColor("#3f51b5")
@@ -144,12 +129,13 @@ public class FormatNumberTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number style=\"color:#3f51b5;display:inline;font-size:1.5rem;font-weight:bold;padding:0.5rem;text-align:right;\" value=\"1234.56\"></wa-format-number>", s);
+        assertEquals(
+                "<wa-format-number style=\"color:#3f51b5;display:inline;font-size:1.5rem;font-weight:bold;padding:0.5rem;text-align:right;\" value=\"1234.56\"></wa-format-number>",
+                s);
     }
 
     @Test
-    public void testRenderFormatNumberWithAllOptionsHtml()
-    {
+    public void testRenderFormatNumberWithAllOptionsHtml() {
         var s = new FormatNumber<>()
                 .setValue(1234.56)
                 .setType(FormatNumber.NumberType.CURRENCY)
@@ -166,6 +152,8 @@ public class FormatNumberTest
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number currency=\"EUR\" currency-display=\"name\" lang=\"fr\" maximum-fraction-digits=\"2\" minimum-fraction-digits=\"2\" minimum-integer-digits=\"1\" no-grouping style=\"color:#3f51b5;font-size:1.2rem;font-weight:bold;\" type=\"currency\" value=\"1234.56\"></wa-format-number>", s);
+        assertEquals(
+                "<wa-format-number currency=\"EUR\" currency-display=\"name\" lang=\"fr\" maximum-fraction-digits=\"2\" minimum-fraction-digits=\"2\" minimum-integer-digits=\"1\" no-grouping style=\"color:#3f51b5;font-size:1.2rem;font-weight:bold;\" type=\"currency\" value=\"1234.56\"></wa-format-number>",
+                s);
     }
 }

@@ -5,15 +5,14 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class WaTagInputTest
-{
-    @Test void rendersLiveValueBinding()
-    {
+class WaTagInputTest {
+    @Test
+    void rendersLiveValueBinding() {
         assertTrue(new WaTagInput<>().bindValue("tags").toString(true).contains("[value]=\"tags\""));
     }
 
-    @Test void rendersEmptyDelimiterForEnterOnlyMode()
-    {
+    @Test
+    void rendersEmptyDelimiterForEnterOnlyMode() {
         assertTrue(new WaTagInput<>().setDelimiter("").toString(true).contains("[delimiter]=\"''\""));
     }
 }

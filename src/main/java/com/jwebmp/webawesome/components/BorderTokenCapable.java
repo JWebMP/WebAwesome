@@ -8,31 +8,26 @@ import com.jwebmp.webawesome.tokens.WaBorderToken;
  * Controls border style, width, and radius via CSS custom properties.
  */
 @SuppressWarnings("unchecked")
-public interface BorderTokenCapable<J extends IComponentHierarchyBase<?, J> & BorderTokenCapable<J>>
-{
-    default J setBorderStyle(WaBorderToken token)
-    {
+public interface BorderTokenCapable<J extends IComponentHierarchyBase<?, J> & BorderTokenCapable<J>> {
+    default J setBorderStyle(WaBorderToken token) {
         J me = (J) this;
         me.addStyle("border-style", token.var());
         return me;
     }
 
-    default J setBorderWidth(WaBorderToken token)
-    {
+    default J setBorderWidth(WaBorderToken token) {
         J me = (J) this;
         me.addStyle("border-width", token.var());
         return me;
     }
 
-    default J setBorderRadius(WaBorderToken token)
-    {
+    default J setBorderRadius(WaBorderToken token) {
         J me = (J) this;
         me.addStyle("border-radius", token.var());
         return me;
     }
 
-    default J setBorder(WaBorderToken width, WaBorderToken style, WaBorderToken radius)
-    {
+    default J setBorder(WaBorderToken width, WaBorderToken style, WaBorderToken radius) {
         setBorderWidth(width);
         setBorderStyle(style);
         setBorderRadius(radius);
