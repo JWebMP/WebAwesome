@@ -24,8 +24,6 @@ import lombok.Setter;
         pluginSourceUrl = "https://github.com/JWebMP/WebAwesome",
         pluginWikiUrl = "https://github.com/JWebMP/WebAwesome/wiki",
         pluginGitUrl = "https://github.com/JWebMP/WebAwesome",
-        /*        pluginIconUrl = "bower_components/waypoints/waypointsicon.jpg",
-        pluginIconImageUrl = "bower_components/waypoints/waypointslogo.jpg",*/
         pluginOriginalHomepage = "https://backers.webawesome.com/docs/installation",
         pluginDownloadUrl = "https://mvnrepository.com/artifact/com.jwebmp.plugins/webawesome",
         pluginGroupId = "com.jwebmp.plugins",
