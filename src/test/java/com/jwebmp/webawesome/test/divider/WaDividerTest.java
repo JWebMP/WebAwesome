@@ -19,7 +19,7 @@ public class WaDividerTest {
         var s = new WaDivider().setVertical(true).toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-divider vertical></wa-divider>", s);
+        assertEquals("<wa-divider orientation=\"vertical\"></wa-divider>", s);
     }
 
     @Test
@@ -56,7 +56,7 @@ public class WaDividerTest {
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-divider style=\"--color:#e91e63;--spacing:1.5rem;--width:3px;\" vertical></wa-divider>", s);
+        assertEquals("<wa-divider orientation=\"vertical\" style=\"--color:#e91e63;--spacing:1.5rem;--width:3px;\"></wa-divider>", s);
     }
 
     @Test

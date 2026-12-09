@@ -339,8 +339,6 @@ public class WaSplitPanel<J extends WaSplitPanel<J>> extends DivSimple<J>
                 if (Strings.isNullOrEmpty(orientation)) {
                     addAttribute("orientation", "vertical");
                 }
-                // For backward compatibility
-                addAttribute("vertical", "");
             }
             if (!Strings.isNullOrEmpty(snap)) {
                 addAttribute("snap", snap);

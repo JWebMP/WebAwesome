@@ -53,7 +53,7 @@ public class WaBadgeTest {
 
         System.out.println(s);
 
-        assertEquals("<wa-badge pulse variant=\"danger\">Pulsating Badge</wa-badge>", s);
+        assertEquals("<wa-badge attention=\"pulse\" variant=\"danger\">Pulsating Badge</wa-badge>", s);
     }
 
     @Test
@@ -68,6 +68,6 @@ public class WaBadgeTest {
 
         System.out.println(s);
 
-        assertEquals("<wa-badge appearance=\"filled\" pill pulse variant=\"success\">Complex Badge</wa-badge>", s);
+        assertEquals("<wa-badge appearance=\"filled\" attention=\"pulse\" pill variant=\"success\">Complex Badge</wa-badge>", s);
     }
 }

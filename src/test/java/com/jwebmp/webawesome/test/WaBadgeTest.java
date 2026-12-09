@@ -31,7 +31,7 @@ class WaBadgeTest {
         Assertions.assertTrue(openingTag.contains("variant=\"brand\""), "Variant should be brand");
         Assertions.assertTrue(openingTag.contains("appearance=\"outlined\""), "Appearance outlined expected");
         Assertions.assertTrue(hasAttribute(openingTag, "pill"), "Pill boolean attribute should be present");
-        Assertions.assertTrue(hasAttribute(openingTag, "pulse"), "Pulse boolean attribute should be present");
+        Assertions.assertTrue(openingTag.contains("attention=\"pulse\""), "Pulse is the attention animation in Web Awesome 3");
         Assertions.assertTrue(
                 openingTag.contains("--text-color: #333") || openingTag.contains("--text-color:#333"),
                 "Custom style should be applied");

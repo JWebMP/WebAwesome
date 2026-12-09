@@ -31,8 +31,7 @@ class WaSelectTest {
         Assertions.assertTrue(html.contains("placeholder=\"Choose...\""), "Placeholder expected");
         Assertions.assertTrue(html.contains("label=\"Pick one\""), "Label expected");
         // Boolean attributes may render as bare attributes or with empty value
-        Assertions.assertTrue(
-                html.contains(" clearable=\"\"") || html.contains(" clearable "), "clearable boolean should render");
+        Assertions.assertTrue(html.contains(" with-clear"), "with-clear boolean should render");
         Assertions.assertTrue(
                 html.contains(" multiple=\"\"") || html.contains(" multiple "), "multiple boolean should render");
         Assertions.assertTrue(

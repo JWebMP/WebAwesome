@@ -162,7 +162,8 @@ public class WaBadge<J extends WaBadge<J>> extends DivSimple<J>
                 addAttribute("pill", "");
             }
             if (pulse != null && pulse) {
-                addAttribute("pulse", "");
+                // Web Awesome 3 has no pulse attribute: the pulsing animation is attention="pulse"
+                addAttribute("attention", "pulse");
             }
             if (attention != null) {
                 addAttribute("attention", attention.toString());

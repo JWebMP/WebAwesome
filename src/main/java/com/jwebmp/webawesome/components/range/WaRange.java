@@ -795,8 +795,6 @@ public class WaRange<J extends WaRange<J>> extends DivSimple<J>
                         addAttribute("tooltip-placement", tooltipPosition.toString());
                     }
                 }
-                // For backward compatibility
-                addAttribute("tooltip", tooltipPosition.toString());
             }
             if (!Strings.isNullOrEmpty(trackColourActive)) {
                 addStyle("--track-color-active", trackColourActive);

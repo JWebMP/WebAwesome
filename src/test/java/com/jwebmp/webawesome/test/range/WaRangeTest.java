@@ -43,7 +43,7 @@ public class WaRangeTest {
 
         assertTrue(s.contains("<wa-slider"));
         assertTrue(s.contains("label=\"Tooltip on Bottom\""));
-        assertTrue(s.contains("tooltip=\"bottom\""));
+        assertTrue(s.contains("tooltip-placement=\"bottom\""));
         assertTrue(s.contains("</wa-slider>"));
     }
 

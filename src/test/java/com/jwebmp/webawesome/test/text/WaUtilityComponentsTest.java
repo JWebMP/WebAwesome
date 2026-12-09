@@ -40,7 +40,7 @@ class WaUtilityComponentsTest {
         assertTrue(html.contains("min=\"1\"") && html.contains("max=\"10\"") && html.contains("step=\"1\""), html);
         assertTrue(html.contains("value=\"5\""), html);
         assertTrue(html.contains("hint=\"pick one\""), html);
-        assertTrue(html.contains("no-spin-buttons"), html);
+        assertTrue(html.contains("without-steppers"), html);
         assertTrue(html.contains("required"), html);
     }
 

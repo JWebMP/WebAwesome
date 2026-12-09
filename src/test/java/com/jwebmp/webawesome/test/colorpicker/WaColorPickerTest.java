@@ -107,7 +107,7 @@ public class WaColorPickerTest {
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-color-picker label=\"No Format Toggle\" no-format-toggle>"));
+        assertTrue(s.contains("<wa-color-picker label=\"No Format Toggle\" without-format-toggle>"));
     }
 
     @Test

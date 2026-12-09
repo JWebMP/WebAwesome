@@ -204,7 +204,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J>
                 addAttribute("activation", activation.toString());
             }
             if (noScrollControls != null && noScrollControls) {
-                addAttribute("no-scroll-controls", "");
+                addAttribute("without-scroll-controls", "");
             }
             if (!Strings.isNullOrEmpty(indicatorColor)) {
                 addStyle("--indicator-color", indicatorColor);

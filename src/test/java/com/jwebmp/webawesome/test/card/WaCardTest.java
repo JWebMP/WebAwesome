@@ -94,7 +94,7 @@ public class WaCardTest {
 
         // Check individual components instead of the exact string
         assertTrue(s.contains("<wa-card"));
-        assertTrue(s.contains("with-image"));
+        assertTrue(s.contains("with-media"));
         assertTrue(s.contains("<img"));
         assertTrue(s.contains("alt=\"Example Image\""));
         assertTrue(s.contains("slot=\"image\""));
@@ -131,7 +131,7 @@ public class WaCardTest {
         assertTrue(s.contains("size=\"medium\""));
         assertTrue(s.contains("with-footer"));
         assertTrue(s.contains("with-header"));
-        assertTrue(s.contains("with-image"));
+        assertTrue(s.contains("with-media"));
         assertTrue(s.contains("<img"));
         assertTrue(s.contains("alt=\"Cat image\""));
         assertTrue(s.contains("slot=\"image\""));

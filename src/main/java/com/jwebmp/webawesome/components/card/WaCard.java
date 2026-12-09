@@ -445,7 +445,7 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J>
                 addAttribute("with-header", "");
             }
             if (withImage != null && withImage) {
-                addAttribute("with-image", "");
+                addAttribute("with-media", "");
             }
             if (withFooter != null && withFooter) {
                 addAttribute("with-footer", "");

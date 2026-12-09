@@ -269,7 +269,7 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J>
                 addAttribute("hint", hint);
             }
             if (clearable != null && clearable) {
-                addAttribute("clearable", "");
+                addAttribute("with-clear", "");
             }
             if (placeholder != null) {
                 addAttribute("placeholder", placeholder);

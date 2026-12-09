@@ -4,6 +4,7 @@ module web.awesome.test {
     requires org.junit.jupiter.api;
     requires com.jwebmp.core;
     requires com.jwebmp.core.base.angular.client;
+    requires com.jwebmp.testing;
 
     opens com.jwebmp.webawesome.test to
             tools.jackson.databind,

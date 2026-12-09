@@ -726,7 +726,7 @@ public class WaSelect<J extends WaSelect<J>> extends DivSimple<J>
                 addAttribute("placeholder", placeholder);
             }
             if (clearable != null && clearable) {
-                addAttribute("clearable", "");
+                addAttribute("with-clear", "");
             }
             if (appearance != null) {
                 addAttribute("appearance", appearance.toString());

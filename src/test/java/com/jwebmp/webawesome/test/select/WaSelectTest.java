@@ -118,7 +118,7 @@ public class WaSelectTest {
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("clearable"));
+        assertTrue(s.contains("with-clear"));
     }
 
     @Test

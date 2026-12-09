@@ -269,7 +269,7 @@ public class WaNumberInput<J extends WaNumberInput<J>> extends DivSimple<J>
                 addAttribute("required", "");
             }
             if (noSpinButtons != null && noSpinButtons) {
-                addAttribute("no-spin-buttons", "");
+                addAttribute("without-steppers", "");
             }
             if (form != null) {
                 addAttribute("form", form);

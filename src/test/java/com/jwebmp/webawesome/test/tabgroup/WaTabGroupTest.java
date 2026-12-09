@@ -169,7 +169,7 @@ public class WaTabGroupTest {
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("no-scroll-controls"));
+        assertTrue(s.contains("without-scroll-controls"));
     }
 
     @Test

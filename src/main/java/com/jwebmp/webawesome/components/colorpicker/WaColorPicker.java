@@ -473,7 +473,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J>
                 addAttribute("format", format);
             }
             if (noFormatToggle != null && noFormatToggle) {
-                addAttribute("no-format-toggle", "");
+                addAttribute("without-format-toggle", "");
             }
             if (swatches != null) {
                 var text = swatches.stream().collect(Collectors.joining(";"));

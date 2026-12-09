@@ -185,9 +185,9 @@ public class WaDivider<J extends WaDivider<J>> extends DivSimple<J>
             if (!Strings.isNullOrEmpty(orientation)) {
                 addAttribute("orientation", orientation);
             }
-            // Apply deprecated vertical attribute for backward compatibility
+            // The deprecated vertical flag is written as the orientation Web Awesome 3 reads
             else if (vertical != null && vertical) {
-                addAttribute("vertical", "");
+                addAttribute("orientation", "vertical");
             }
             if (Boolean.TRUE.equals(withLabel)) {
                 addAttribute("with-label", "");
