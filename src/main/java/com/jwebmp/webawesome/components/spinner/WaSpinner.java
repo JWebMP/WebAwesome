@@ -53,24 +53,48 @@ public class WaSpinner<J extends WaSpinner<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the track width property: sets the width of the spinner track.
+     *
+     * @param trackWidth sets the width of the spinner track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackWidth(String trackWidth) {
         this.trackWidth = trackWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the track color property: sets the color of the spinner track.
+     *
+     * @param trackColor sets the color of the spinner track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackColor(String trackColor) {
         this.trackColor = trackColor;
         return (J) this;
     }
 
+    /**
+     * Sets the indicator color property: sets the color of the moving indicator.
+     *
+     * @param indicatorColor sets the color of the moving indicator
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
     }
 
+    /**
+     * Sets the speed property: sets the animation speed of the spinner.
+     *
+     * @param speed sets the animation speed of the spinner
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpeed(String speed) {
         this.speed = speed;

@@ -57,24 +57,48 @@ public class WaTag<J extends WaTag<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the visual style of the tag (accent, outlined accent, filled, outlined, outlined filled).
+     *
+     * @param appearance the visual style of the tag (accent, outlined accent, filled, outlined, outlined filled)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(TagAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the tag (small, medium, large, inherit).
+     *
+     * @param size the size of the tag (small, medium, large, inherit)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the pill property: whether the tag has a pill (rounded) appearance.
+     *
+     * @param pill whether the tag has a pill (rounded) appearance
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
     }
 
+    /**
+     * Sets the removable property: whether the tag has a remove button.
+     *
+     * @param removable whether the tag has a remove button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRemovable(Boolean removable) {
         this.removable = removable;

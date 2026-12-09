@@ -11,6 +11,12 @@ import com.jwebmp.webawesome.components.Shapes;
 import com.jwebmp.webawesome.components.icon.WaIcon;
 import lombok.Getter;
 
+/**
+ * Fluent JWebMP wrapper for the Web Awesome {@code <wa-avatar>} custom element, rendered through the
+ * angular-awesome directives.
+ *
+ * @param <J> the self type, for fluent chaining
+ */
 @Getter
 @NgImportReference(value = "WaAvatarDirective", reference = "angular-awesome")
 @NgImportModule("WaAvatarDirective")
@@ -41,36 +47,72 @@ public class WaAvatar<J extends WaAvatar<J>> extends DivSimple<J>
      */
     private Shapes shape;
 
+    /**
+     * Sets the label property: the label to show.
+     *
+     * @param label the label to show
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the image property: the URL of the image.
+     *
+     * @param image the URL of the image
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setImage(String image) {
         this.image = image;
         return (J) this;
     }
 
+    /**
+     * Sets the lazy property: if the avatar is lazy loaded.
+     *
+     * @param lazy if the avatar is lazy loaded
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLazy(Boolean lazy) {
         this.lazy = lazy;
         return (J) this;
     }
 
+    /**
+     * Sets the initials property: if initials must be shown.
+     *
+     * @param initials if initials must be shown
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInitials(String initials) {
         this.initials = initials;
         return (J) this;
     }
 
+    /**
+     * Sets the icon property: an icon to show instead.
+     *
+     * @param icon an icon to show instead
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIcon(WaIcon icon) {
         this.icon = icon;
         return (J) this;
     }
 
+    /**
+     * Sets the shape property: change the shape of the avatar.
+     *
+     * @param shape change the shape of the avatar
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShape(Shapes shape) {
         this.shape = shape;

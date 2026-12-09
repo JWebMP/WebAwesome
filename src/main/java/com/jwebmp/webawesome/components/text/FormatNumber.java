@@ -161,12 +161,24 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the type property: the type of formatting to apply, such as DECIMAL, PERCENT, etc.
+     *
+     * @param type the type of formatting to apply, such as DECIMAL, PERCENT, etc
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setType(NumberType type) {
         this.type = type;
         return (J) this;
     }
 
+    /**
+     * Sets the no grouping property: if true, disables grouping separators (e.g., thousands separators). Default: false.
+     *
+     * @param noGrouping if true, disables grouping separators (e.g., thousands separators). Default: false
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNoGrouping(Boolean noGrouping) {
         this.noGrouping = noGrouping;
@@ -215,36 +227,72 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the color property: text color of the formatted number.
+     *
+     * @param color text color of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the font size property: font size of the formatted number.
+     *
+     * @param fontSize font size of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
 
+    /**
+     * Sets the font weight property: font weight of the formatted number.
+     *
+     * @param fontWeight font weight of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontWeight(String fontWeight) {
         this.fontWeight = fontWeight;
         return (J) this;
     }
 
+    /**
+     * Sets the display property: display property of the formatted number.
+     *
+     * @param display display property of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
 
+    /**
+     * Sets the text align property: text alignment of the formatted number.
+     *
+     * @param textAlign text alignment of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextAlign(String textAlign) {
         this.textAlign = textAlign;
         return (J) this;
     }
 
+    /**
+     * Sets the padding property: padding around the formatted number.
+     *
+     * @param padding padding around the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPadding(String padding) {
         this.padding = padding;
@@ -280,7 +328,7 @@ public class FormatNumber<J extends FormatNumber<J>> extends DivSimple<J> {
                 addAttribute("type", type.toString());
             }
             if (noGrouping != null && noGrouping) {
-                addAttribute("no-grouping", "");
+                addAttribute("without-grouping", "");
             }
             if (!Strings.isNullOrEmpty(currency)) {
                 addAttribute("currency", currency);

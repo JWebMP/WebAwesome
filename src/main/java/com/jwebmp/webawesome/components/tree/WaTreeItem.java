@@ -84,66 +84,132 @@ public class WaTreeItem<J extends WaTreeItem<J>> extends DivSimple<J>
         setRenderTextBeforeChildren(true);
     }
 
+    /**
+     * Sets the selected property: whether the item is initially selected.
+     *
+     * @param selected whether the item is initially selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelected(Boolean selected) {
         this.selected = selected;
         return (J) this;
     }
 
+    /**
+     * Sets the expanded property: whether the item is initially expanded.
+     *
+     * @param expanded whether the item is initially expanded
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setExpanded(Boolean expanded) {
         this.expanded = expanded;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: disables interaction with the item.
+     *
+     * @param disabled disables interaction with the item
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the lazy loading property: enables lazy loading.
+     *
+     * @param lazyLoading enables lazy loading
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLazyLoading(Boolean lazyLoading) {
         this.lazyLoading = lazyLoading;
         return (J) this;
     }
 
+    /**
+     * Sets the expand icon property: custom icon when item is expanded.
+     *
+     * @param expandIcon custom icon when item is expanded
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setExpandIcon(WaIcon<?> expandIcon) {
         this.expandIcon = expandIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the collapse icon property: custom icon when item is collapsed.
+     *
+     * @param collapseIcon custom icon when item is collapsed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCollapseIcon(WaIcon<?> collapseIcon) {
         this.collapseIcon = collapseIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the selection background color property: background color when item is selected.
+     *
+     * @param selectionBackgroundColor background color when item is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelectionBackgroundColor(String selectionBackgroundColor) {
         this.selectionBackgroundColor = selectionBackgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the selection indicator color property: color of the selection indicator.
+     *
+     * @param selectionIndicatorColor color of the selection indicator
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelectionIndicatorColor(String selectionIndicatorColor) {
         this.selectionIndicatorColor = selectionIndicatorColor;
         return (J) this;
     }
 
+    /**
+     * Sets the expand button color property: color of the expand button.
+     *
+     * @param expandButtonColor color of the expand button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setExpandButtonColor(String expandButtonColor) {
         this.expandButtonColor = expandButtonColor;
         return (J) this;
     }
 
+    /**
+     * Sets the show duration property: duration of the show animation.
+     *
+     * @param showDuration duration of the show animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
+    /**
+     * Sets the hide duration property: duration of the hide animation.
+     *
+     * @param hideDuration duration of the hide animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;

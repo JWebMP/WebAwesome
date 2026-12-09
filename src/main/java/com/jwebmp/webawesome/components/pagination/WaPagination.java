@@ -191,12 +191,24 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
         this.pageSize = pageSize;
     }
 
+    /**
+     * Sets the total property: the total number of items being paged.
+     *
+     * @param total the total number of items being paged
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTotal(Integer total) {
         this.total = total;
         return (J) this;
     }
 
+    /**
+     * Sets the page size property: the number of items shown per page.
+     *
+     * @param pageSize the number of items shown per page
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPageSize(Integer pageSize) {
         this.pageSize = pageSize;
@@ -225,36 +237,72 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
         return setPage(currentPage);
     }
 
+    /**
+     * Sets the sibling count property: the number of pages rendered either side of the current page.
+     *
+     * @param siblingCount the number of pages rendered either side of the current page
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSiblingCount(Integer siblingCount) {
         this.siblingCount = siblingCount;
         return (J) this;
     }
 
+    /**
+     * Sets the boundary count property: the number of pages pinned to the start and the end of the list.
+     *
+     * @param boundaryCount the number of pages pinned to the start and the end of the list
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoundaryCount(Integer boundaryCount) {
         this.boundaryCount = boundaryCount;
         return (J) this;
     }
 
+    /**
+     * Sets the format property: the rendering format - standard or compact.
+     *
+     * @param format the rendering format - standard or compact
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFormat(PaginationFormat format) {
         this.format = format;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the visual appearance - outlined, filled or plain.
+     *
+     * @param appearance the visual appearance - outlined, filled or plain
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(PaginationAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the component size.
+     *
+     * @param size the component size
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: the accessible label applied to the navigation landmark.
+     *
+     * @param label the accessible label applied to the navigation landmark
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
@@ -267,54 +315,108 @@ public class WaPagination<J extends WaPagination<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the without nav property: hides the previous / next buttons.
+     *
+     * @param withoutNav hides the previous / next buttons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutNav(Boolean withoutNav) {
         this.withoutNav = withoutNav;
         return (J) this;
     }
 
+    /**
+     * Sets the with edges property: renders the first / last buttons.
+     *
+     * @param withEdges renders the first / last buttons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithEdges(Boolean withEdges) {
         this.withEdges = withEdges;
         return (J) this;
     }
 
+    /**
+     * Sets the with summary property: renders the item range summary.
+     *
+     * @param withSummary renders the item range summary
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithSummary(Boolean withSummary) {
         this.withSummary = withSummary;
         return (J) this;
     }
 
+    /**
+     * Sets the hide single page property: hides the control entirely when there is only one page.
+     *
+     * @param hideSinglePage hides the control entirely when there is only one page
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideSinglePage(Boolean hideSinglePage) {
         this.hideSinglePage = hideSinglePage;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: disables the control.
+     *
+     * @param disabled disables the control
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the previous icon property: optional replacement icon for the "previous" button.
+     *
+     * @param previousIcon optional replacement icon for the "previous" button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon) {
         this.previousIcon = previousIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the next icon property: optional replacement icon for the "next" button.
+     *
+     * @param nextIcon optional replacement icon for the "next" button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon) {
         this.nextIcon = nextIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the first icon property: optional replacement icon for the "first" button.
+     *
+     * @param firstIcon optional replacement icon for the "first" button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFirstIcon(IComponentHierarchyBase<?, ?> firstIcon) {
         this.firstIcon = firstIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the last icon property: optional replacement icon for the "last" button.
+     *
+     * @param lastIcon optional replacement icon for the "last" button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLastIcon(IComponentHierarchyBase<?, ?> lastIcon) {
         this.lastIcon = lastIcon;

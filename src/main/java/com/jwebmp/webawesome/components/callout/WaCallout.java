@@ -46,24 +46,48 @@ public class WaCallout<J extends WaCallout<J>> extends DivSimple<J>
      */
     private Size size;
 
+    /**
+     * Sets the icon property: optional icon slot.
+     *
+     * @param icon optional icon slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIcon(IComponentHierarchyBase<?, ?> icon) {
         this.icon = icon;
         return (J) this;
     }
 
+    /**
+     * Sets the variant property: the visual style variant of the callout.
+     *
+     * @param variant the visual style variant of the callout
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVariant(Variant variant) {
         this.variant = variant;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the appearance of the callout.
+     *
+     * @param appearance the appearance of the callout
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(Appearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the callout.
+     *
+     * @param size the size of the callout
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;

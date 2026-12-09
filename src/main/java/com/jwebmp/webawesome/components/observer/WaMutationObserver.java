@@ -63,12 +63,24 @@ public class WaMutationObserver<J extends WaMutationObserver<J>> extends DivSimp
         return (J) this;
     }
 
+    /**
+     * Sets the attr old value property: whether to record the previous value of observed attributes.
+     *
+     * @param attrOldValue whether to record the previous value of observed attributes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAttrOldValue(Boolean attrOldValue) {
         this.attrOldValue = attrOldValue;
         return (J) this;
     }
 
+    /**
+     * Sets the char data old value property: whether to record the previous value of character data changes.
+     *
+     * @param charDataOldValue whether to record the previous value of character data changes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCharDataOldValue(Boolean charDataOldValue) {
         this.charDataOldValue = charDataOldValue;

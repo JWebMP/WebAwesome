@@ -35,24 +35,48 @@ public class WaFormatBytes<J extends WaFormatBytes<J>> extends DivSimple<J> {
      */
     private String lang;
 
+    /**
+     * Sets the value property: the number to format.
+     *
+     * @param value the number to format
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(Number value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the unit property: the unit to use for formatting. Defaults to 'byte'. Valid values: 'byte', 'bit'.
+     *
+     * @param unit the unit to use for formatting. Defaults to 'byte'. Valid values: 'byte', 'bit'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setUnit(String unit) {
         this.unit = unit;
         return (J) this;
     }
 
+    /**
+     * Sets the display property: controls verbosity of the output. Defaults to 'short'. Valid values: 'long', 'short', 'narrow'.
+     *
+     * @param display controls verbosity of the output. Defaults to 'short'. Valid values: 'long', 'short', 'narrow'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
 
+    /**
+     * Sets the lang property: optional locale string for localization (e.g., 'de', 'en-US').
+     *
+     * @param lang optional locale string for localization (e.g., 'de', 'en-US')
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLang(String lang) {
         this.lang = lang;

@@ -114,84 +114,168 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the hint property: the hint text for the radio group. This can be null if not set.
+     *
+     * @param hint the hint text for the radio group. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: the label for the radio group. This can be null if not set.
+     *
+     * @param label the label for the radio group. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: the orientation of the radio buttons. Valid values: 'horizontal', 'vertical' This can be null if not set.
+     *
+     * @param orientation the orientation of the radio buttons. Valid values: 'horizontal', 'vertical' This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(RadioOrientation orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the radio buttons. This can be null if not set.
+     *
+     * @param size the size of the radio buttons. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the radio group is required. This can be null if not set.
+     *
+     * @param required whether the radio group is required. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the radio group is disabled. This can be null if not set.
+     *
+     * @param disabled whether the radio group is disabled. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the with label property: SSR-friendly flag for the label. This can be null if not set.
+     *
+     * @param withLabel SSR-friendly flag for the label. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
+    /**
+     * Sets the with hint property: SSR-friendly flag for the hint. This can be null if not set.
+     *
+     * @param withHint SSR-friendly flag for the hint. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
 
+    /**
+     * Sets the style radios gap property: custom gap between radio buttons. This can be null if not set.
+     *
+     * @param styleRadiosGap custom gap between radio buttons. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleRadiosGap(String styleRadiosGap) {
         this.styleRadiosGap = styleRadiosGap;
         return (J) this;
     }
 
+    /**
+     * Sets the blur event property: event handler for when the radio group loses focus.
+     *
+     * @param blurEvent event handler for when the radio group loses focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the focus event property: event handler for when the radio group gains focus.
+     *
+     * @param focusEvent event handler for when the radio group gains focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the input event property: event handler for when the user inputs a value.
+     *
+     * @param inputEvent event handler for when the user inputs a value
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the change event property: event handler for when the selected value changes.
+     *
+     * @param changeEvent event handler for when the selected value changes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the invalid event property: event handler for when validation fails.
+     *
+     * @param invalidEvent event handler for when validation fails
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInvalidEvent(String invalidEvent) {
         this.invalidEvent = invalidEvent;

@@ -217,132 +217,264 @@ public class WaRadio<J extends WaRadio<J>> extends DivSimple<J> implements Space
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: indicates whether the radio component is disabled. This can be null if not set.
+     *
+     * @param disabled indicates whether the radio component is disabled. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the radio component. This can be null if not set.
+     *
+     * @param size the size of the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the form id property: the form ID associated with the radio component. This can be null if not set.
+     *
+     * @param formId the form ID associated with the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFormId(String formId) {
         this.formId = formId;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the appearance of the radio component. Set to "button" to use as a replacement for WaRadioButton.
+     *
+     * @param appearance the appearance of the radio component. Set to "button" to use as a replacement for WaRadioButton
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(RadioAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the as pill property: whether to display the radio button with rounded pill-shaped edges. Only applicable when appearance="button".
+     *
+     * @param asPill whether to display the radio button with rounded pill-shaped edges. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAsPill(Boolean asPill) {
         this.asPill = asPill;
         return (J) this;
     }
 
+    /**
+     * Sets the start property: icon or element before the text. Only applicable when appearance="button".
+     *
+     * @param start icon or element before the text. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
     }
 
+    /**
+     * Sets the end property: icon or element after the text. Only applicable when appearance="button".
+     *
+     * @param end icon or element after the text. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
+    /**
+     * Sets the with start property: SSR-friendly flag for the start slot. Only applicable when appearance="button".
+     *
+     * @param withStart SSR-friendly flag for the start slot. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithStart(Boolean withStart) {
         this.withStart = withStart;
         return (J) this;
     }
 
+    /**
+     * Sets the with end property: SSR-friendly flag for the end slot. Only applicable when appearance="button".
+     *
+     * @param withEnd SSR-friendly flag for the end slot. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithEnd(Boolean withEnd) {
         this.withEnd = withEnd;
         return (J) this;
     }
 
+    /**
+     * Sets the style background color property: custom background color for the radio component. This can be null if not set.
+     *
+     * @param styleBackgroundColor custom background color for the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBackgroundColor(String styleBackgroundColor) {
         this.styleBackgroundColor = styleBackgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the style background color checked property: custom background color for the radio component when checked. This can be null if not set.
+     *
+     * @param styleBackgroundColorChecked custom background color for the radio component when checked. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBackgroundColorChecked(String styleBackgroundColorChecked) {
         this.styleBackgroundColorChecked = styleBackgroundColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the style border color property: custom border color for the radio component. This can be null if not set.
+     *
+     * @param styleBorderColor custom border color for the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBorderColor(String styleBorderColor) {
         this.styleBorderColor = styleBorderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the style border color checked property: custom border color for the radio component when checked. This can be null if not set.
+     *
+     * @param styleBorderColorChecked custom border color for the radio component when checked. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBorderColorChecked(String styleBorderColorChecked) {
         this.styleBorderColorChecked = styleBorderColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the style border style property: custom border style for the radio component. This can be null if not set.
+     *
+     * @param styleBorderStyle custom border style for the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBorderStyle(String styleBorderStyle) {
         this.styleBorderStyle = styleBorderStyle;
         return (J) this;
     }
 
+    /**
+     * Sets the style border width property: custom border width for the radio component. This can be null if not set.
+     *
+     * @param styleBorderWidth custom border width for the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBorderWidth(String styleBorderWidth) {
         this.styleBorderWidth = styleBorderWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the style box shadow property: custom box shadow for the radio component. This can be null if not set.
+     *
+     * @param styleBoxShadow custom box shadow for the radio component. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleBoxShadow(String styleBoxShadow) {
         this.styleBoxShadow = styleBoxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the style checked icon color property: custom color for the checked icon. This can be null if not set.
+     *
+     * @param styleCheckedIconColor custom color for the checked icon. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleCheckedIconColor(String styleCheckedIconColor) {
         this.styleCheckedIconColor = styleCheckedIconColor;
         return (J) this;
     }
 
+    /**
+     * Sets the style checked icon scale property: custom scale for the checked icon. This can be null if not set.
+     *
+     * @param styleCheckedIconScale custom scale for the checked icon. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleCheckedIconScale(String styleCheckedIconScale) {
         this.styleCheckedIconScale = styleCheckedIconScale;
         return (J) this;
     }
 
+    /**
+     * Sets the style toggle size property: custom size for the toggle. This can be null if not set.
+     *
+     * @param styleToggleSize custom size for the toggle. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleToggleSize(String styleToggleSize) {
         this.styleToggleSize = styleToggleSize;
         return (J) this;
     }
 
+    /**
+     * Sets the style indicator color property: custom indicator color for the radio button. Only applicable when appearance="button".
+     *
+     * @param styleIndicatorColor custom indicator color for the radio button. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleIndicatorColor(String styleIndicatorColor) {
         this.styleIndicatorColor = styleIndicatorColor;
         return (J) this;
     }
 
+    /**
+     * Sets the style indicator width property: custom indicator width for the radio button. Only applicable when appearance="button".
+     *
+     * @param styleIndicatorWidth custom indicator width for the radio button. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleIndicatorWidth(String styleIndicatorWidth) {
         this.styleIndicatorWidth = styleIndicatorWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the style display property: custom display value for the radio button. Only applicable when appearance="button".
+     *
+     * @param styleDisplay custom display value for the radio button. Only applicable when appearance="button"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStyleDisplay(String styleDisplay) {
         this.styleDisplay = styleDisplay;

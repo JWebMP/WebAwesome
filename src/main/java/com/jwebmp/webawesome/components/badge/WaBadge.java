@@ -100,6 +100,12 @@ public class WaBadge<J extends WaBadge<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the attention property: attention animation style (none, pulse, bounce).
+     *
+     * @param attention attention animation style (none, pulse, bounce)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAttention(BadgeAttention attention) {
         this.attention = attention;

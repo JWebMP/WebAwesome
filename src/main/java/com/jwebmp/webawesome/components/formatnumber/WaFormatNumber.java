@@ -99,102 +99,204 @@ public class WaFormatNumber<J extends WaFormatNumber<J>> extends DivSimple<J> {
      */
     private String padding;
 
+    /**
+     * Sets the value property: the number to format.
+     *
+     * @param value the number to format
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(Number value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the type property: the number formatting style. Valid values: 'currency', 'decimal', 'percent'. Default is 'decimal'.
+     *
+     * @param type the number formatting style. Valid values: 'currency', 'decimal', 'percent'. Default is 'decimal'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setType(String type) {
         this.type = type;
         return (J) this;
     }
 
+    /**
+     * Sets the currency property: ISO 4217 code (e.g. USD, EUR). Only used when type="currency".
+     *
+     * @param currency ISO 4217 code (e.g. USD, EUR). Only used when type="currency"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCurrency(String currency) {
         this.currency = currency;
         return (J) this;
     }
 
+    /**
+     * Sets the currency display property: how currency should be displayed. Valid values: 'symbol', 'narrowSymbol', 'code', 'name'.
+     *
+     * @param currencyDisplay how currency should be displayed. Valid values: 'symbol', 'narrowSymbol', 'code', 'name'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCurrencyDisplay(String currencyDisplay) {
         this.currencyDisplay = currencyDisplay;
         return (J) this;
     }
 
+    /**
+     * Sets the lang property: locale string (e.g. en, de, ru).
+     *
+     * @param lang locale string (e.g. en, de, ru)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLang(String lang) {
         this.lang = lang;
         return (J) this;
     }
 
+    /**
+     * Sets the no grouping property: disables thousands separators.
+     *
+     * @param noGrouping disables thousands separators
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNoGrouping(Boolean noGrouping) {
         this.noGrouping = noGrouping;
         return (J) this;
     }
 
+    /**
+     * Sets the minimum integer digits property: minimum integer digits (1-21).
+     *
+     * @param minimumIntegerDigits minimum integer digits (1-21)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMinimumIntegerDigits(Integer minimumIntegerDigits) {
         this.minimumIntegerDigits = minimumIntegerDigits;
         return (J) this;
     }
 
+    /**
+     * Sets the minimum fraction digits property: minimum fraction digits (0-100).
+     *
+     * @param minimumFractionDigits minimum fraction digits (0-100)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMinimumFractionDigits(Integer minimumFractionDigits) {
         this.minimumFractionDigits = minimumFractionDigits;
         return (J) this;
     }
 
+    /**
+     * Sets the maximum fraction digits property: maximum fraction digits (0-100).
+     *
+     * @param maximumFractionDigits maximum fraction digits (0-100)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaximumFractionDigits(Integer maximumFractionDigits) {
         this.maximumFractionDigits = maximumFractionDigits;
         return (J) this;
     }
 
+    /**
+     * Sets the minimum significant digits property: minimum significant digits (1-21).
+     *
+     * @param minimumSignificantDigits minimum significant digits (1-21)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMinimumSignificantDigits(Integer minimumSignificantDigits) {
         this.minimumSignificantDigits = minimumSignificantDigits;
         return (J) this;
     }
 
+    /**
+     * Sets the maximum significant digits property: maximum significant digits (1-21).
+     *
+     * @param maximumSignificantDigits maximum significant digits (1-21)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaximumSignificantDigits(Integer maximumSignificantDigits) {
         this.maximumSignificantDigits = maximumSignificantDigits;
         return (J) this;
     }
 
+    /**
+     * Sets the color property: text color of the formatted number.
+     *
+     * @param color text color of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the font size property: font size of the formatted number.
+     *
+     * @param fontSize font size of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
 
+    /**
+     * Sets the font weight property: font weight of the formatted number.
+     *
+     * @param fontWeight font weight of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontWeight(String fontWeight) {
         this.fontWeight = fontWeight;
         return (J) this;
     }
 
+    /**
+     * Sets the display property: display property of the formatted number.
+     *
+     * @param display display property of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
 
+    /**
+     * Sets the text align property: text alignment of the formatted number.
+     *
+     * @param textAlign text alignment of the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextAlign(String textAlign) {
         this.textAlign = textAlign;
         return (J) this;
     }
 
+    /**
+     * Sets the padding property: padding around the formatted number.
+     *
+     * @param padding padding around the formatted number
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPadding(String padding) {
         this.padding = padding;
@@ -234,7 +336,7 @@ public class WaFormatNumber<J extends WaFormatNumber<J>> extends DivSimple<J> {
                 addAttribute("lang", lang);
             }
             if (noGrouping != null && noGrouping) {
-                addAttribute("no-grouping", "");
+                addAttribute("without-grouping", "");
             }
             if (minimumIntegerDigits != null) {
                 addAttribute("minimum-integer-digits", minimumIntegerDigits.toString());

@@ -106,42 +106,84 @@ public class WaSelectOption<J extends WaSelectOption<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the option is disabled and cannot be selected.
+     *
+     * @param disabled whether the option is disabled and cannot be selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the start property: component to display before the option text.
+     *
+     * @param start component to display before the option text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
     }
 
+    /**
+     * Sets the end property: component to display after the option text.
+     *
+     * @param end component to display after the option text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
+    /**
+     * Sets the background color current property: background color when the option is selected.
+     *
+     * @param backgroundColorCurrent background color when the option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorCurrent(String backgroundColorCurrent) {
         this.backgroundColorCurrent = backgroundColorCurrent;
         return (J) this;
     }
 
+    /**
+     * Sets the background color hover property: background color when hovering over the option.
+     *
+     * @param backgroundColorHover background color when hovering over the option
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorHover(String backgroundColorHover) {
         this.backgroundColorHover = backgroundColorHover;
         return (J) this;
     }
 
+    /**
+     * Sets the text color current property: text color when the option is selected.
+     *
+     * @param textColorCurrent text color when the option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextColorCurrent(String textColorCurrent) {
         this.textColorCurrent = textColorCurrent;
         return (J) this;
     }
 
+    /**
+     * Sets the text color hover property: text color when hovering over the option.
+     *
+     * @param textColorHover text color when hovering over the option
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextColorHover(String textColorHover) {
         this.textColorHover = textColorHover;

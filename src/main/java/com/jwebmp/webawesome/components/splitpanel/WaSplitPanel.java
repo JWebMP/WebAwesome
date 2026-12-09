@@ -113,90 +113,180 @@ public class WaSplitPanel<J extends WaSplitPanel<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the end property: content of the end panel.
+     *
+     * @param end content of the end panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
+    /**
+     * Sets the position property: percentage (0-100) of initial divider position.
+     *
+     * @param position percentage (0-100) of initial divider position
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPosition(Integer position) {
         this.position = position;
         return (J) this;
     }
 
+    /**
+     * Sets the position in pixels property: initial divider position in pixels.
+     *
+     * @param positionInPixels initial divider position in pixels
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPositionInPixels(Integer positionInPixels) {
         this.positionInPixels = positionInPixels;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: sets the orientation of the split panel.
+     *
+     * @param orientation sets the orientation of the split panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the vertical property: whether the split orientation is vertical.
+     *
+     * @param vertical whether the split orientation is vertical
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVertical(Boolean vertical) {
         this.vertical = vertical;
         return (J) this;
     }
 
+    /**
+     * Sets the snap property: space-separated values to which the divider can snap.
+     *
+     * @param snap space-separated values to which the divider can snap
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSnap(String snap) {
         this.snap = snap;
         return (J) this;
     }
 
+    /**
+     * Sets the snap threshold property: proximity threshold in pixels to trigger snapping.
+     *
+     * @param snapThreshold proximity threshold in pixels to trigger snapping
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSnapThreshold(Integer snapThreshold) {
         this.snapThreshold = snapThreshold;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: prevents resizing the divider.
+     *
+     * @param disabled prevents resizing the divider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the primary property: designates the primary panel that maintains size during host resize ('start' or 'end').
+     *
+     * @param primary designates the primary panel that maintains size during host resize ('start' or 'end')
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPrimary(SplitPanelPrimary primary) {
         this.primary = primary;
         return (J) this;
     }
 
+    /**
+     * Sets the min property: minimum size constraint for the primary panel.
+     *
+     * @param min minimum size constraint for the primary panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMin(String min) {
         this.min = min;
         return (J) this;
     }
 
+    /**
+     * Sets the max property: maximum size constraint for the primary panel.
+     *
+     * @param max maximum size constraint for the primary panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMax(String max) {
         this.max = max;
         return (J) this;
     }
 
+    /**
+     * Sets the divider color property: color of the divider.
+     *
+     * @param dividerColor color of the divider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDividerColor(String dividerColor) {
         this.dividerColor = dividerColor;
         return (J) this;
     }
 
+    /**
+     * Sets the divider width property: width of the divider.
+     *
+     * @param dividerWidth width of the divider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDividerWidth(String dividerWidth) {
         this.dividerWidth = dividerWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the divider hit area property: size of the hit area for the divider.
+     *
+     * @param dividerHitArea size of the hit area for the divider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDividerHitArea(String dividerHitArea) {
         this.dividerHitArea = dividerHitArea;
         return (J) this;
     }
 
+    /**
+     * Sets the divider icon property: custom divider icon or handle.
+     *
+     * @param dividerIcon custom divider icon or handle
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDividerIcon(WaIcon<?> dividerIcon) {
         this.dividerIcon = dividerIcon;

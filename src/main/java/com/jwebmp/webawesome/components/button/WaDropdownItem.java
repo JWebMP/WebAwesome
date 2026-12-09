@@ -110,42 +110,84 @@ public class WaDropdownItem<J extends WaDropdownItem<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the item is disabled.
+     *
+     * @param disabled whether the item is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the checked property: whether the item is checked (for checkbox-like behavior).
+     *
+     * @param checked whether the item is checked (for checkbox-like behavior)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setChecked(Boolean checked) {
         this.checked = checked;
         return (J) this;
     }
 
+    /**
+     * Sets the start content property: content to place at the start/left of the item.
+     *
+     * @param startContent content to place at the start/left of the item
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStartContent(IComponentHierarchyBase<?, ?> startContent) {
         this.startContent = startContent;
         return (J) this;
     }
 
+    /**
+     * Sets the end content property: content to place at the end/right of the item.
+     *
+     * @param endContent content to place at the end/right of the item
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEndContent(IComponentHierarchyBase<?, ?> endContent) {
         this.endContent = endContent;
         return (J) this;
     }
 
+    /**
+     * Sets the submenu property: A nested dropdown for hierarchical menus.
+     *
+     * @param submenu A nested dropdown for hierarchical menus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSubmenu(WaDropDown<?> submenu) {
         this.submenu = submenu;
         return (J) this;
     }
 
+    /**
+     * Sets the submenu open property: whether the submenu is open.
+     *
+     * @param submenuOpen whether the submenu is open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSubmenuOpen(Boolean submenuOpen) {
         this.submenuOpen = submenuOpen;
         return (J) this;
     }
 
+    /**
+     * Sets the variant property: visual variant of the dropdown item (default, danger).
+     *
+     * @param variant visual variant of the dropdown item (default, danger)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVariant(DropdownItemVariant variant) {
         this.variant = variant;

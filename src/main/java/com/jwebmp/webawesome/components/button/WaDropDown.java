@@ -175,114 +175,228 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J>
      */
     private String selectEvent;
 
+    /**
+     * Sets the button property: the button that triggers the dropdown.
+     *
+     * @param button the button that triggers the dropdown
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setButton(WaButton<?> button) {
         this.button = button;
         return (J) this;
     }
 
+    /**
+     * Sets the content property: the content to display in the dropdown. This replaces the previous WaMenu dependency which has been deprecated.
+     *
+     * @param content the content to display in the dropdown. This replaces the previous WaMenu dependency which has been deprecated
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setContent(IComponentHierarchyBase<?, ?> content) {
         this.content = content;
         return (J) this;
     }
 
+    /**
+     * Sets the placement property: preferred placement of the dropdown.
+     *
+     * @param placement preferred placement of the dropdown
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(PlacementExtended placement) {
         this.placement = placement;
         return (J) this;
     }
 
+    /**
+     * Sets the distance property: pixel distance offset between trigger and panel.
+     *
+     * @param distance pixel distance offset between trigger and panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDistance(Integer distance) {
         this.distance = distance;
         return (J) this;
     }
 
+    /**
+     * Sets the skidding property: pixel offset along the trigger.
+     *
+     * @param skidding pixel offset along the trigger
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSkidding(Integer skidding) {
         this.skidding = skidding;
         return (J) this;
     }
 
+    /**
+     * Sets the hoist property: whether to render the dropdown in a containing element.
+     *
+     * @param hoist whether to render the dropdown in a containing element
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHoist(Boolean hoist) {
         this.hoist = hoist;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: disables the dropdown trigger.
+     *
+     * @param disabled disables the dropdown trigger
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the stay open on select property: prevents dropdown from closing on item selection.
+     *
+     * @param stayOpenOnSelect prevents dropdown from closing on item selection
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStayOpenOnSelect(Boolean stayOpenOnSelect) {
         this.stayOpenOnSelect = stayOpenOnSelect;
         return (J) this;
     }
 
+    /**
+     * Sets the containing element property: custom element that controls close-on-outside-click behavior.
+     *
+     * @param containingElement custom element that controls close-on-outside-click behavior
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setContainingElement(IComponentHierarchyBase<?, ?> containingElement) {
         this.containingElement = containingElement;
         return (J) this;
     }
 
+    /**
+     * Sets the sync property: syncs dropdown panel dimensions with the trigger.
+     *
+     * @param sync syncs dropdown panel dimensions with the trigger
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSync(String sync) {
         this.sync = sync;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: shadow styling around dropdown.
+     *
+     * @param boxShadow shadow styling around dropdown
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: the selected value from the dropdown's menu.
+     *
+     * @param value the selected value from the dropdown's menu
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: whether the dropdown is open.
+     *
+     * @param open whether the dropdown is open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: size of the dropdown (small, medium, large).
+     *
+     * @param size size of the dropdown (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the show event property: event handler for when the dropdown opens.
+     *
+     * @param showEvent event handler for when the dropdown opens
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after show event property: event handler for after dropdown animations finish.
+     *
+     * @param afterShowEvent event handler for after dropdown animations finish
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterShowEvent(String afterShowEvent) {
         this.afterShowEvent = afterShowEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the hide event property: event handler for when the dropdown begins closing.
+     *
+     * @param hideEvent event handler for when the dropdown begins closing
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after hide event property: event handler for after dropdown is fully closed.
+     *
+     * @param afterHideEvent event handler for after dropdown is fully closed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterHideEvent(String afterHideEvent) {
         this.afterHideEvent = afterHideEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the select event property: event handler for when a dropdown item is selected.
+     *
+     * @param selectEvent event handler for when a dropdown item is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelectEvent(String selectEvent) {
         this.selectEvent = selectEvent;

@@ -157,84 +157,168 @@ public class WaCard<J extends WaCard<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the card (small, medium, large).
+     *
+     * @param size the size of the card (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the with header property: whether the card has a header.
+     *
+     * @param withHeader whether the card has a header
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithHeader(Boolean withHeader) {
         this.withHeader = withHeader;
         return (J) this;
     }
 
+    /**
+     * Sets the with image property: whether the card has an image.
+     *
+     * @param withImage whether the card has an image
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithImage(Boolean withImage) {
         this.withImage = withImage;
         return (J) this;
     }
 
+    /**
+     * Sets the with footer property: whether the card has a footer.
+     *
+     * @param withFooter whether the card has a footer
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithFooter(Boolean withFooter) {
         this.withFooter = withFooter;
         return (J) this;
     }
 
+    /**
+     * Sets the with media property: whether the card has media content.
+     *
+     * @param withMedia whether the card has media content
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithMedia(Boolean withMedia) {
         this.withMedia = withMedia;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: card layout orientation (horizontal or vertical).
+     *
+     * @param orientation card layout orientation (horizontal or vertical)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(CardOrientation orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the color property: the color of the card text.
+     *
+     * @param color the color of the card text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: the background color of the card.
+     *
+     * @param backgroundColor the background color of the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the font size property: the font size of the card text.
+     *
+     * @param fontSize the font size of the card text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
 
+    /**
+     * Sets the border radius property: the border radius of the card.
+     *
+     * @param borderRadius the border radius of the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
     }
 
+    /**
+     * Sets the border color property: the border color of the card.
+     *
+     * @param borderColor the border color of the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the inner border color property: the inner border color of the card.
+     *
+     * @param innerBorderColor the inner border color of the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInnerBorderColor(String innerBorderColor) {
         this.innerBorderColor = innerBorderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border width property: the border width of the card.
+     *
+     * @param borderWidth the border width of the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the spacing property: the spacing inside the card.
+     *
+     * @param spacing the spacing inside the card
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpacing(String spacing) {
         this.spacing = spacing;

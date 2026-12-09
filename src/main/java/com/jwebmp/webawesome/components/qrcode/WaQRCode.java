@@ -81,60 +81,120 @@ public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J> {
         setTag("wa-qr-code");
     }
 
+    /**
+     * Sets the value property: the value to encode in the QR code. This can be null if not set.
+     *
+     * @param value the value to encode in the QR code. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the fill property: the fill color of the QR code. This can be null if not set.
+     *
+     * @param fill the fill color of the QR code. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFill(String fill) {
         this.fill = fill;
         return (J) this;
     }
 
+    /**
+     * Sets the background property: the background color of the QR code. This can be null if not set.
+     *
+     * @param background the background color of the QR code. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackground(String background) {
         this.background = background;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size of the QR code. This can be null if not set.
+     *
+     * @param size the size of the QR code. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(String size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the radius property: the radius of the QR code's corners. This can be null if not set.
+     *
+     * @param radius the radius of the QR code's corners. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRadius(Double radius) {
         this.radius = radius;
         return (J) this;
     }
 
+    /**
+     * Sets the error correction property: the error correction level of the QR code. Valid values: 'L', 'M', 'Q', 'H' This can be null if not set.
+     *
+     * @param errorCorrection the error correction level of the QR code. Valid values: 'L', 'M', 'Q', 'H' This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setErrorCorrection(String errorCorrection) {
         this.errorCorrection = errorCorrection;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: the accessible label for the QR code. If not set, the value will be used as the label. This can be null if not set.
+     *
+     * @param label the accessible label for the QR code. If not set, the value will be used as the label. This can be null if not set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the focus event property: event handler for when the QR code gains focus.
+     *
+     * @param focusEvent event handler for when the QR code gains focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the blur event property: event handler for when the QR code loses focus.
+     *
+     * @param blurEvent event handler for when the QR code loses focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the prefix property: optional component to display inside the QR code.
+     *
+     * @param prefix optional component to display inside the QR code
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPrefix(IComponentHierarchyBase<?, ?> prefix) {
         this.prefix = prefix;

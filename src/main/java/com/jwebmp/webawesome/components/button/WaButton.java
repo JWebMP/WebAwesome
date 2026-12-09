@@ -155,12 +155,24 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the with start property: SSR boolean — renders with-start attribute when truthy.
+     *
+     * @param withStart SSR boolean — renders with-start attribute when truthy
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithStart(Boolean withStart) {
         this.withStart = withStart;
         return (J) this;
     }
 
+    /**
+     * Sets the with end property: SSR boolean — renders with-end attribute when truthy.
+     *
+     * @param withEnd SSR boolean — renders with-end attribute when truthy
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithEnd(Boolean withEnd) {
         this.withEnd = withEnd;

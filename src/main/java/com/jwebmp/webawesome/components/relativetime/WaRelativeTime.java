@@ -49,30 +49,60 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
      */
     private String display;
 
+    /**
+     * Sets the sync property: when true, updates the output automatically as time passes.
+     *
+     * @param sync when true, updates the output automatically as time passes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSync(Boolean sync) {
         this.sync = sync;
         return (J) this;
     }
 
+    /**
+     * Sets the format property: format of the relative time display ('long', 'short', 'narrow').
+     *
+     * @param format format of the relative time display ('long', 'short', 'narrow')
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFormat(String format) {
         this.format = format;
         return (J) this;
     }
 
+    /**
+     * Sets the numeric property: controls how precise the phrase is ('auto' for words like "yesterday", 'always' for "1 day ago").
+     *
+     * @param numeric controls how precise the phrase is ('auto' for words like "yesterday", 'always' for "1 day ago")
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNumeric(String numeric) {
         this.numeric = numeric;
         return (J) this;
     }
 
+    /**
+     * Sets the lang property: locale used for formatting (e.g., 'en-US', 'de', 'zh-CN').
+     *
+     * @param lang locale used for formatting (e.g., 'en-US', 'de', 'zh-CN')
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLang(String lang) {
         this.lang = lang;
         return (J) this;
     }
 
+    /**
+     * Sets the display property: display style for layout control.
+     *
+     * @param display display style for layout control
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisplay(String display) {
         this.display = display;

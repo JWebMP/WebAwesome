@@ -98,7 +98,7 @@ public class FormatNumberTest {
         var s = new FormatNumber<>().setValue(1234567.89).setNoGrouping(true).toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-format-number no-grouping value=\"1234567.89\"></wa-format-number>", s);
+        assertEquals("<wa-format-number value=\"1234567.89\" without-grouping></wa-format-number>", s);
     }
 
     @Test
@@ -153,7 +153,7 @@ public class FormatNumberTest {
         System.out.println(s);
 
         assertEquals(
-                "<wa-format-number currency=\"EUR\" currency-display=\"name\" lang=\"fr\" maximum-fraction-digits=\"2\" minimum-fraction-digits=\"2\" minimum-integer-digits=\"1\" no-grouping style=\"color:#3f51b5;font-size:1.2rem;font-weight:bold;\" type=\"currency\" value=\"1234.56\"></wa-format-number>",
+                "<wa-format-number currency=\"EUR\" currency-display=\"name\" lang=\"fr\" maximum-fraction-digits=\"2\" minimum-fraction-digits=\"2\" minimum-integer-digits=\"1\" style=\"color:#3f51b5;font-size:1.2rem;font-weight:bold;\" type=\"currency\" value=\"1234.56\" without-grouping></wa-format-number>",
                 s);
     }
 }

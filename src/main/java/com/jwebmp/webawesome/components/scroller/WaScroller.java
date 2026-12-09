@@ -41,30 +41,60 @@ public class WaScroller<J extends WaScroller<J>> extends DivSimple<J>
      */
     private String width;
 
+    /**
+     * Sets the orientation property: orientation of scrolling: "vertical" or "horizontal".
+     *
+     * @param orientation orientation of scrolling: "vertical" or "horizontal"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the without scrollbar property: hide the native scrollbar visuals (content still scrolls).
+     *
+     * @param withoutScrollbar hide the native scrollbar visuals (content still scrolls)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutScrollbar(Boolean withoutScrollbar) {
         this.withoutScrollbar = withoutScrollbar;
         return (J) this;
     }
 
+    /**
+     * Sets the without shadow property: hide the scroll shadow affordance.
+     *
+     * @param withoutShadow hide the scroll shadow affordance
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutShadow(Boolean withoutShadow) {
         this.withoutShadow = withoutShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the height property: optional inline height style, e.g., "200px".
+     *
+     * @param height optional inline height style, e.g., "200px"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHeight(String height) {
         this.height = height;
         return (J) this;
     }
 
+    /**
+     * Sets the width property: optional inline width style, e.g., "100%".
+     *
+     * @param width optional inline width style, e.g., "100%"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWidth(String width) {
         this.width = width;

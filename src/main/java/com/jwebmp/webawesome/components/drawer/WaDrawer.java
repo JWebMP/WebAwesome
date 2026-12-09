@@ -16,6 +16,12 @@ import com.jwebmp.webawesome.components.icon.WaIcon;
 import lombok.Getter;
 import java.util.List;
 
+/**
+ * Fluent JWebMP wrapper for the Web Awesome {@code <wa-drawer>} custom element, rendered through the
+ * angular-awesome directives.
+ *
+ * @param <J> the self type, for fluent chaining
+ */
 @Getter
 @NgImportReference(value = "WaDrawerDirective", reference = "angular-awesome")
 @NgImportModule("WaDrawerDirective")
@@ -93,36 +99,72 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
      */
     private String hideDuration;
 
+    /**
+     * Sets the label property: accessible label shown in the header.
+     *
+     * @param label accessible label shown in the header
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: whether the drawer is open.
+     *
+     * @param open whether the drawer is open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the without header property: hides the header and close button.
+     *
+     * @param withoutHeader hides the header and close button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutHeader(Boolean withoutHeader) {
         this.withoutHeader = withoutHeader;
         return (J) this;
     }
 
+    /**
+     * Sets the light dismiss property: allows clicking the overlay to close.
+     *
+     * @param lightDismiss allows clicking the overlay to close
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLightDismiss(Boolean lightDismiss) {
         this.lightDismiss = lightDismiss;
         return (J) this;
     }
 
+    /**
+     * Sets the scrolling property: enables scrolling for the drawer content.
+     *
+     * @param scrolling enables scrolling for the drawer content
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setScrolling(Boolean scrolling) {
         this.scrolling = scrolling;
         return (J) this;
     }
 
+    /**
+     * Sets the with footer attr property: SSR boolean — renders with-footer attribute when truthy.
+     *
+     * @param withFooterAttr SSR boolean — renders with-footer attribute when truthy
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithFooterAttr(Boolean withFooterAttr) {
         this.withFooterAttr = withFooterAttr;
@@ -135,48 +177,96 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the placement property: slide direction. Default is 'end'.
+     *
+     * @param placement slide direction. Default is 'end'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(Placement placement) {
         this.placement = placement;
         return (J) this;
     }
 
+    /**
+     * Sets the dialog header deny close property: prevents the drawer from being closed by the header close button.
+     *
+     * @param dialogHeaderDenyClose prevents the drawer from being closed by the header close button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDialogHeaderDenyClose(Boolean dialogHeaderDenyClose) {
         this.dialogHeaderDenyClose = dialogHeaderDenyClose;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: drawer background color.
+     *
+     * @param backgroundColor drawer background color
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: shadow styling around drawer.
+     *
+     * @param boxShadow shadow styling around drawer
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the spacing property: space around/within drawer content.
+     *
+     * @param spacing space around/within drawer content
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: width/height depending on placement.
+     *
+     * @param size width/height depending on placement
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(String size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the show duration property: opening animation duration.
+     *
+     * @param showDuration opening animation duration
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
+    /**
+     * Sets the hide duration property: closing animation duration.
+     *
+     * @param hideDuration closing animation duration
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;

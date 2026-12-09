@@ -18,7 +18,8 @@ public class WaBreadcrumbsTest {
         var html = breadcrumbs.toString(true);
         System.out.println(html);
 
-        assertTrue(html.startsWith("<wa-breadcrumbs"));
+        assertTrue(html.startsWith("<wa-breadcrumb "), html);
+        assertFalse(html.contains("<wa-breadcrumbs"), "wa-breadcrumbs is not a Web Awesome element");
         assertTrue(html.contains("label=\"Site Navigation\""));
         assertTrue(html.contains("<wa-breadcrumb-item href=\"/home\">Home</wa-breadcrumb-item>"));
         assertTrue(html.contains("<wa-breadcrumb-item href=\"/products\">Products</wa-breadcrumb-item>"));

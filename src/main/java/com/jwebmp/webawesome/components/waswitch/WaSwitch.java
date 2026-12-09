@@ -130,114 +130,228 @@ public class WaSwitch<J extends WaSwitch<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the switch is disabled.
+     *
+     * @param disabled whether the switch is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: size of the switch (small, medium, large, inherit).
+     *
+     * @param size size of the switch (small, medium, large, inherit)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the hint property: hint text displayed below the switch.
+     *
+     * @param hint hint text displayed below the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: the value of the switch for form submission.
+     *
+     * @param value the value of the switch for form submission
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the switch is required for form validation.
+     *
+     * @param required whether the switch is required for form validation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the with hint property: whether to render the hint slot.
+     *
+     * @param withHint whether to render the hint slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
 
+    /**
+     * Sets the width property: width of the switch.
+     *
+     * @param width width of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWidth(String width) {
         this.width = width;
         return (J) this;
     }
 
+    /**
+     * Sets the height property: height of the switch.
+     *
+     * @param height height of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHeight(String height) {
         this.height = height;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb size property: size of the thumb (the movable part of the switch).
+     *
+     * @param thumbSize size of the thumb (the movable part of the switch)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbSize(String thumbSize) {
         this.thumbSize = thumbSize;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb color property: color of the thumb.
+     *
+     * @param thumbColor color of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbColor(String thumbColor) {
         this.thumbColor = thumbColor;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb color checked property: color of the thumb when checked.
+     *
+     * @param thumbColorChecked color of the thumb when checked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbColorChecked(String thumbColorChecked) {
         this.thumbColorChecked = thumbColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb shadow property: shadow of the thumb.
+     *
+     * @param thumbShadow shadow of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbShadow(String thumbShadow) {
         this.thumbShadow = thumbShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: background color of the switch.
+     *
+     * @param backgroundColor background color of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the background color checked property: background color of the switch when checked.
+     *
+     * @param backgroundColorChecked background color of the switch when checked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorChecked(String backgroundColorChecked) {
         this.backgroundColorChecked = backgroundColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the border color property: border color of the switch.
+     *
+     * @param borderColor border color of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border color checked property: border color of the switch when checked.
+     *
+     * @param borderColorChecked border color of the switch when checked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColorChecked(String borderColorChecked) {
         this.borderColorChecked = borderColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the border style property: border style of the switch.
+     *
+     * @param borderStyle border style of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderStyle(String borderStyle) {
         this.borderStyle = borderStyle;
         return (J) this;
     }
 
+    /**
+     * Sets the border width property: border width of the switch.
+     *
+     * @param borderWidth border width of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: box shadow of the switch.
+     *
+     * @param boxShadow box shadow of the switch
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;

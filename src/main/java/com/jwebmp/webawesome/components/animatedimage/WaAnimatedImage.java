@@ -46,24 +46,48 @@ public class WaAnimatedImage<J extends WaAnimatedImage<J>> extends DivSimple<J> 
         return (J) this;
     }
 
+    /**
+     * Sets the src property: the URL of the image (GIF or WEBP).
+     *
+     * @param src the URL of the image (GIF or WEBP)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSrc(String src) {
         this.src = src;
         return (J) this;
     }
 
+    /**
+     * Sets the alt property: alternative text for accessibility.
+     *
+     * @param alt alternative text for accessibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAlt(String alt) {
         this.alt = alt;
         return (J) this;
     }
 
+    /**
+     * Sets the icon size property: size of the control icons.
+     *
+     * @param iconSize size of the control icons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconSize(String iconSize) {
         this.iconSize = iconSize;
         return (J) this;
     }
 
+    /**
+     * Sets the control box size property: size of the control box.
+     *
+     * @param controlBoxSize size of the control box
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setControlBoxSize(String controlBoxSize) {
         this.controlBoxSize = controlBoxSize;

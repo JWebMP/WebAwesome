@@ -5,6 +5,12 @@ import com.jwebmp.core.base.angular.client.annotations.references.NgImportRefere
 import com.jwebmp.core.base.html.DivSimple;
 import lombok.Getter;
 
+/**
+ * Fluent JWebMP wrapper for the Web Awesome {@code <wa-format-date>} custom element, rendered through the
+ * angular-awesome directives.
+ *
+ * @param <J> the self type, for fluent chaining
+ */
 @Getter
 @NgImportReference(value = "WaFormatDateDirective", reference = "angular-awesome")
 @NgImportModule("WaFormatDateDirective")
@@ -74,60 +80,120 @@ public class FormatDate<J extends FormatDate<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the era format property: specifies the format for displaying the era (e.g., "AD" or "BC").
+     *
+     * @param eraFormat specifies the format for displaying the era (e.g., "AD" or "BC")
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEraFormat(WaWeekdayFormat eraFormat) {
         this.eraFormat = eraFormat;
         return (J) this;
     }
 
+    /**
+     * Sets the year property: represents the format of the year (e.g., numeric or two-digit format).
+     *
+     * @param year represents the format of the year (e.g., numeric or two-digit format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setYear(WaTwoDigitFormat year) {
         this.year = year;
         return (J) this;
     }
 
+    /**
+     * Sets the month property: represents the format of the month (e.g., numeric, two-digit, short, long, or narrow format).
+     *
+     * @param month represents the format of the month (e.g., numeric, two-digit, short, long, or narrow format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMonth(WaMonthFormat month) {
         this.month = month;
         return (J) this;
     }
 
+    /**
+     * Sets the day property: specifies the format of the day (e.g., numeric or two-digit format).
+     *
+     * @param day specifies the format of the day (e.g., numeric or two-digit format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDay(WaTwoDigitFormat day) {
         this.day = day;
         return (J) this;
     }
 
+    /**
+     * Sets the hour property: represents the format of the hour (e.g., numeric or two-digit format).
+     *
+     * @param hour represents the format of the hour (e.g., numeric or two-digit format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHour(WaTwoDigitFormat hour) {
         this.hour = hour;
         return (J) this;
     }
 
+    /**
+     * Sets the minute property: specifies the format of the minute (e.g., numeric or two-digit format).
+     *
+     * @param minute specifies the format of the minute (e.g., numeric or two-digit format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMinute(WaTwoDigitFormat minute) {
         this.minute = minute;
         return (J) this;
     }
 
+    /**
+     * Sets the second property: represents the format of the second (e.g., numeric or two-digit format).
+     *
+     * @param second represents the format of the second (e.g., numeric or two-digit format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSecond(WaTwoDigitFormat second) {
         this.second = second;
         return (J) this;
     }
 
+    /**
+     * Sets the timezone name format property: indicates the naming convention for the timezone (e.g., short, long, etc.).
+     *
+     * @param timezoneNameFormat indicates the naming convention for the timezone (e.g., short, long, etc.)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTimezoneNameFormat(WaTimezoneNameFormat timezoneNameFormat) {
         this.timezoneNameFormat = timezoneNameFormat;
         return (J) this;
     }
 
+    /**
+     * Sets the timezone property: represents the specific timezone (e.g., "UTC", "PST").
+     *
+     * @param timezone represents the specific timezone (e.g., "UTC", "PST")
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTimezone(String timezone) {
         this.timezone = timezone;
         return (J) this;
     }
 
+    /**
+     * Sets the hour format property: specifies the convention for the hour format (e.g., 12-hour or 24-hour format).
+     *
+     * @param hourFormat specifies the convention for the hour format (e.g., 12-hour or 24-hour format)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHourFormat(WaHourFormat hourFormat) {
         this.hourFormat = hourFormat;
@@ -152,10 +218,10 @@ public class FormatDate<J extends FormatDate<J>> extends DivSimple<J> {
             {
         if (!isInitialized()) {
             if (weekdayFormat != null) {
-                addAttribute("weekday-format", weekdayFormat.toString().toLowerCase());
+                addAttribute("weekday", weekdayFormat.toString().toLowerCase());
             }
             if (eraFormat != null) {
-                addAttribute("era-format", eraFormat.toString().toLowerCase());
+                addAttribute("era", eraFormat.toString().toLowerCase());
             }
             if (year != null) {
                 switch (year) {
@@ -197,7 +263,10 @@ public class FormatDate<J extends FormatDate<J>> extends DivSimple<J> {
                 }
             }
             if (timezoneNameFormat != null) {
-                addAttribute("timezone-name", timezoneNameFormat.toString().toLowerCase());
+                addAttribute("time-zone-name", timezoneNameFormat.toString().toLowerCase());
+            }
+            if (timezone != null) {
+                addAttribute("time-zone", timezone);
             }
             if (hourFormat != null) {
                 addAttribute("hour-format", hourFormat.toString().toLowerCase());

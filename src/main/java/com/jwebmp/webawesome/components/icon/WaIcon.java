@@ -163,114 +163,228 @@ public class WaIcon<J extends WaIcon<J>> extends DivSimple<J> implements IIcon<G
      */
     private IconCanvas canvas;
 
+    /**
+     * Sets the family property: font Awesome family (e.g., classic, brands).
+     *
+     * @param family font Awesome family (e.g., classic, brands)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFamily(String family) {
         this.family = family;
         return (J) this;
     }
 
+    /**
+     * Sets the library property: name of a registered icon library.
+     *
+     * @param library name of a registered icon library
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLibrary(String library) {
         this.library = library;
         return (J) this;
     }
 
+    /**
+     * Sets the src property: URL to an SVG resource for custom icons.
+     *
+     * @param src URL to an SVG resource for custom icons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSrc(String src) {
         this.src = src;
         return (J) this;
     }
 
+    /**
+     * Sets the color property: sets the icon's text color directly.
+     *
+     * @param color sets the icon's text color directly
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: sets the icon's background color.
+     *
+     * @param backgroundColor sets the icon's background color
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the primary color property: sets a duotone icon's primary color.
+     *
+     * @param primaryColor sets a duotone icon's primary color
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPrimaryColor(String primaryColor) {
         this.primaryColor = primaryColor;
         return (J) this;
     }
 
+    /**
+     * Sets the primary opacity property: sets a duotone icon's primary opacity.
+     *
+     * @param primaryOpacity sets a duotone icon's primary opacity
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPrimaryOpacity(Double primaryOpacity) {
         this.primaryOpacity = primaryOpacity;
         return (J) this;
     }
 
+    /**
+     * Sets the secondary color property: sets a duotone icon's secondary color.
+     *
+     * @param secondaryColor sets a duotone icon's secondary color
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSecondaryColor(String secondaryColor) {
         this.secondaryColor = secondaryColor;
         return (J) this;
     }
 
+    /**
+     * Sets the secondary opacity property: sets a duotone icon's secondary opacity.
+     *
+     * @param secondaryOpacity sets a duotone icon's secondary opacity
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSecondaryOpacity(Double secondaryOpacity) {
         this.secondaryOpacity = secondaryOpacity;
         return (J) this;
     }
 
+    /**
+     * Sets the font size property: adjusts the icon's font size.
+     *
+     * @param fontSize adjusts the icon's font size
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
 
+    /**
+     * Sets the fixed width property: if true, forces a fixed 1em width.
+     *
+     * @param fixedWidth if true, forces a fixed 1em width
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFixedWidth(Boolean fixedWidth) {
         this.fixedWidth = fixedWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: accessible label for assistive technologies.
+     *
+     * @param label accessible label for assistive technologies
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the variant property: variant within a variant (e.g., regular, solid,duotone,light,sharp duotone).
+     *
+     * @param variant variant within a variant (e.g., regular, solid,duotone,light,sharp duotone)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVariant(IconVariant variant) {
         this.variant = variant;
         return (J) this;
     }
 
+    /**
+     * Sets the auto width property: whether to use auto-width sizing.
+     *
+     * @param autoWidth whether to use auto-width sizing
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoWidth(Boolean autoWidth) {
         this.autoWidth = autoWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the swap opacity property: whether to swap duotone icon opacity.
+     *
+     * @param swapOpacity whether to swap duotone icon opacity
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSwapOpacity(Boolean swapOpacity) {
         this.swapOpacity = swapOpacity;
         return (J) this;
     }
 
+    /**
+     * Sets the rotate property: rotation in degrees.
+     *
+     * @param rotate rotation in degrees
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRotate(Integer rotate) {
         this.rotate = rotate;
         return (J) this;
     }
 
+    /**
+     * Sets the flip property: flip direction (x, y, both).
+     *
+     * @param flip flip direction (x, y, both)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFlip(IconFlip flip) {
         this.flip = flip;
         return (J) this;
     }
 
+    /**
+     * Sets the animation property: animation name to apply to the icon.
+     *
+     * @param animation animation name to apply to the icon
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAnimation(String animation) {
         this.animation = animation;
         return (J) this;
     }
 
+    /**
+     * Sets the canvas property: the rendering canvas around the glyph (Web Awesome 3.10).
+     *
+     * @param canvas the rendering canvas around the glyph (Web Awesome 3.10)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCanvas(IconCanvas canvas) {
         this.canvas = canvas;

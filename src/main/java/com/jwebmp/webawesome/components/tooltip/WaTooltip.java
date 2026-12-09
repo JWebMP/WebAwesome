@@ -111,84 +111,168 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the placement property: preferred placement of the tooltip.
+     *
+     * @param placement preferred placement of the tooltip
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(TooltipPlacement placement) {
         this.placement = placement;
         return (J) this;
     }
 
+    /**
+     * Sets the no arrow property: if true, removes the arrow from the tooltip.
+     *
+     * @param noArrow if true, removes the arrow from the tooltip
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNoArrow(Boolean noArrow) {
         this.noArrow = noArrow;
         return (J) this;
     }
 
+    /**
+     * Sets the max width property: maximum width of the tooltip.
+     *
+     * @param maxWidth maximum width of the tooltip
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaxWidth(String maxWidth) {
         this.maxWidth = maxWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the hoist property: if true, the tooltip will be appended to the document body.
+     *
+     * @param hoist if true, the tooltip will be appended to the document body
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHoist(Boolean hoist) {
         this.hoist = hoist;
         return (J) this;
     }
 
+    /**
+     * Sets the distance property: distance in pixels to offset the tooltip.
+     *
+     * @param distance distance in pixels to offset the tooltip
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDistance(Integer distance) {
         this.distance = distance;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: programmatically control tooltip visibility.
+     *
+     * @param open programmatically control tooltip visibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the skidding property: skidding offset in pixels along the target.
+     *
+     * @param skidding skidding offset in pixels along the target
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSkidding(Integer skidding) {
         this.skidding = skidding;
         return (J) this;
     }
 
+    /**
+     * Sets the show delay property: delay before showing (ms).
+     *
+     * @param showDelay delay before showing (ms)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowDelay(Integer showDelay) {
         this.showDelay = showDelay;
         return (J) this;
     }
 
+    /**
+     * Sets the hide delay property: delay before hiding (ms).
+     *
+     * @param hideDelay delay before hiding (ms)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideDelay(Integer hideDelay) {
         this.hideDelay = hideDelay;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: if true, disables tooltip display.
+     *
+     * @param disabled if true, disables tooltip display
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the trigger property: trigger method: click, hover, focus, manual, or space-separated combinations.
+     *
+     * @param trigger trigger method: click, hover, focus, manual, or space-separated combinations
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrigger(String trigger) {
         this.trigger = trigger;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: background color custom property.
+     *
+     * @param backgroundColor background color custom property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border radius property: border radius custom property.
+     *
+     * @param borderRadius border radius custom property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
     }
 
+    /**
+     * Sets the padding property: padding custom property.
+     *
+     * @param padding padding custom property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPadding(String padding) {
         this.padding = padding;

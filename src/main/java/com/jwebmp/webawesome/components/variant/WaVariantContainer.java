@@ -6,8 +6,10 @@ import com.jwebmp.core.base.html.DivSimple;
 import com.jwebmp.webawesome.components.Variant;
 import lombok.Getter;
 /**
- * Web Awesome variant container component ({@code <wa-variant>}).
- * Applies a semantic colour variant to all child components.
+ * Web Awesome variant container. Renders a plain {@code <div>} carrying the angular-awesome
+ * {@code waVariant} directive attribute (there is no {@code wa-variant} custom element), which applies the
+ * matching {@code wa-brand}/{@code wa-success}/{@code wa-neutral}/{@code wa-warning}/{@code wa-danger} class so
+ * that all child components inherit the semantic colour variant.
  * <p>
  * Usage:
  * <pre>
@@ -30,7 +32,7 @@ public class WaVariantContainer<J extends WaVariantContainer<J>> extends DivSimp
     }
 
     public WaVariantContainer() {
-        setTag("wa-variant");
+        setTag("div");
     }
 
     public WaVariantContainer(Variant variant) {
@@ -42,7 +44,9 @@ public class WaVariantContainer<J extends WaVariantContainer<J>> extends DivSimp
     protected void init() {
         if (!isInitialized()) {
             if (variant != null) {
-                addAttribute("variant", variant.toString());
+                if (variant != Variant.Inherit) {
+                    addAttribute("waVariant", variant.toString());
+                }
             }
         }
         super.init();

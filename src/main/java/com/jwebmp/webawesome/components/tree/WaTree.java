@@ -56,36 +56,72 @@ public class WaTree<J extends WaTree<J>> extends DivSimple<J> implements BorderT
         setTag("wa-tree");
     }
 
+    /**
+     * Sets the selection property: controls selection mode: single, multiple, or only leaf nodes selectable.
+     *
+     * @param selection controls selection mode: single, multiple, or only leaf nodes selectable
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelection(TreeSelectionMode selection) {
         this.selection = selection;
         return (J) this;
     }
 
+    /**
+     * Sets the indent guide width property: width of the indent guide.
+     *
+     * @param indentGuideWidth width of the indent guide
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndentGuideWidth(String indentGuideWidth) {
         this.indentGuideWidth = indentGuideWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the indent guide color property: color of the indent guide.
+     *
+     * @param indentGuideColor color of the indent guide
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndentGuideColor(String indentGuideColor) {
         this.indentGuideColor = indentGuideColor;
         return (J) this;
     }
 
+    /**
+     * Sets the indent guide style property: style of the indent guide (solid, dashed, dotted, etc.).
+     *
+     * @param indentGuideStyle style of the indent guide (solid, dashed, dotted, etc.)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndentGuideStyle(String indentGuideStyle) {
         this.indentGuideStyle = indentGuideStyle;
         return (J) this;
     }
 
+    /**
+     * Sets the indent guide offset property: offset of the indent guide.
+     *
+     * @param indentGuideOffset offset of the indent guide
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndentGuideOffset(String indentGuideOffset) {
         this.indentGuideOffset = indentGuideOffset;
         return (J) this;
     }
 
+    /**
+     * Sets the indent size property: size of the indentation.
+     *
+     * @param indentSize size of the indentation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndentSize(String indentSize) {
         this.indentSize = indentSize;

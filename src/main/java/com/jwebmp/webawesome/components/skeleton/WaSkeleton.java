@@ -48,18 +48,36 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the colour property: base color of the skeleton.
+     *
+     * @param colour base color of the skeleton
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColour(String colour) {
         this.colour = colour;
         return (J) this;
     }
 
+    /**
+     * Sets the sheen colour property: color of the sheen animation effect.
+     *
+     * @param sheenColour color of the sheen animation effect
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSheenColour(String sheenColour) {
         this.sheenColour = sheenColour;
         return (J) this;
     }
 
+    /**
+     * Sets the border radius property: border radius of the skeleton.
+     *
+     * @param borderRadius border radius of the skeleton
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;

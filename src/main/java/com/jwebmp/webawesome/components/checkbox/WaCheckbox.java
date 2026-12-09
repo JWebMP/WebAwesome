@@ -119,102 +119,204 @@ public class WaCheckbox<J extends WaCheckbox<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: disables the checkbox.
+     *
+     * @param disabled disables the checkbox
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the indeterminate property: sets checkbox to indeterminate state.
+     *
+     * @param indeterminate sets checkbox to indeterminate state
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndeterminate(Boolean indeterminate) {
         this.indeterminate = indeterminate;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: marks checkbox as required.
+     *
+     * @param required marks checkbox as required
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: controls the size of the checkbox.
+     *
+     * @param size controls the size of the checkbox
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the hint property: descriptive hint text.
+     *
+     * @param hint descriptive hint text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: value attribute for the checkbox.
+     *
+     * @param value value attribute for the checkbox
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the form property: link to external form by ID.
+     *
+     * @param form link to external form by ID
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: the checkbox's background color.
+     *
+     * @param backgroundColor the checkbox's background color
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the background color checked property: the checkbox's background color when checked.
+     *
+     * @param backgroundColorChecked the checkbox's background color when checked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorChecked(String backgroundColorChecked) {
         this.backgroundColorChecked = backgroundColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the border color property: the color of the checkbox's borders.
+     *
+     * @param borderColor the color of the checkbox's borders
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border color checked property: the color of the checkbox's borders when checked.
+     *
+     * @param borderColorChecked the color of the checkbox's borders when checked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColorChecked(String borderColorChecked) {
         this.borderColorChecked = borderColorChecked;
         return (J) this;
     }
 
+    /**
+     * Sets the border radius property: the radius of the checkbox's corners.
+     *
+     * @param borderRadius the radius of the checkbox's corners
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
     }
 
+    /**
+     * Sets the border style property: the style of the checkbox's borders.
+     *
+     * @param borderStyle the style of the checkbox's borders
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderStyle(String borderStyle) {
         this.borderStyle = borderStyle;
         return (J) this;
     }
 
+    /**
+     * Sets the border width property: the width of the checkbox's borders.
+     *
+     * @param borderWidth the width of the checkbox's borders
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: the shadow effects around the edges of the checkbox.
+     *
+     * @param boxShadow the shadow effects around the edges of the checkbox
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the checked icon color property: the color of the checkbox's icon.
+     *
+     * @param checkedIconColor the color of the checkbox's icon
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCheckedIconColor(String checkedIconColor) {
         this.checkedIconColor = checkedIconColor;
         return (J) this;
     }
 
+    /**
+     * Sets the toggle size property: the size of the checkbox.
+     *
+     * @param toggleSize the size of the checkbox
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setToggleSize(String toggleSize) {
         this.toggleSize = toggleSize;

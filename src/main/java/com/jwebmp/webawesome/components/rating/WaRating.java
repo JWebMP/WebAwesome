@@ -125,114 +125,228 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J>
      */
     private String form;
 
+    /**
+     * Sets the label property: label text to describe the component for accessibility.
+     *
+     * @param label label text to describe the component for accessibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: current selected value (supports fractional values).
+     *
+     * @param value current selected value (supports fractional values)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the max property: maximum rating value (defaults to 5).
+     *
+     * @param max maximum rating value (defaults to 5)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMax(Number max) {
         this.max = max;
         return (J) this;
     }
 
+    /**
+     * Sets the precision property: precision for decimal steps (e.g., 0.5 for half-stars).
+     *
+     * @param precision precision for decimal steps (e.g., 0.5 for half-stars)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPrecision(Number precision) {
         this.precision = precision;
         return (J) this;
     }
 
+    /**
+     * Sets the readonly property: makes the component non-editable but still visually active.
+     *
+     * @param readonly makes the component non-editable but still visually active
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: fully disables the control.
+     *
+     * @param disabled fully disables the control
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: size variant (small, medium, large).
+     *
+     * @param size size variant (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the color property: color applied to base or symbols.
+     *
+     * @param color color applied to base or symbols
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: background color of the component.
+     *
+     * @param backgroundColor background color of the component
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the font size property: font size that overrides symbol sizing.
+     *
+     * @param fontSize font size that overrides symbol sizing
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFontSize(String fontSize) {
         this.fontSize = fontSize;
         return (J) this;
     }
 
+    /**
+     * Sets the icons property: A list of icons to be used in the rating for each rating.
+     *
+     * @param icons A list of icons to be used in the rating for each rating
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIcons(List<WaIcon<?>> icons) {
         this.icons = icons;
         return (J) this;
     }
 
+    /**
+     * Sets the symbol property: custom symbol to use for the rating.
+     *
+     * @param symbol custom symbol to use for the rating
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSymbol(WaIcon<?> symbol) {
         this.symbol = symbol;
         return (J) this;
     }
 
+    /**
+     * Sets the symbol colour property: inactive color for symbols (--symbol-color).
+     *
+     * @param symbolColour inactive color for symbols (--symbol-color)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSymbolColour(String symbolColour) {
         this.symbolColour = symbolColour;
         return (J) this;
     }
 
+    /**
+     * Sets the symbol colour active property: active rating color (--symbol-color-active).
+     *
+     * @param symbolColourActive active rating color (--symbol-color-active)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSymbolColourActive(String symbolColourActive) {
         this.symbolColourActive = symbolColourActive;
         return (J) this;
     }
 
+    /**
+     * Sets the symbol spacing property: space between symbols (--symbol-spacing).
+     *
+     * @param symbolSpacing space between symbols (--symbol-spacing)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSymbolSpacing(String symbolSpacing) {
         this.symbolSpacing = symbolSpacing;
         return (J) this;
     }
 
+    /**
+     * Sets the form name property: form control name.
+     *
+     * @param formName form control name
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFormName(String formName) {
         this.formName = formName;
         return (J) this;
     }
 
+    /**
+     * Sets the default value property: initial value for form resets.
+     *
+     * @param defaultValue initial value for form resets
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDefaultValue(Number defaultValue) {
         this.defaultValue = defaultValue;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the rating is a required form field.
+     *
+     * @param required whether the rating is a required form field
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the form property: associates with a form element by id.
+     *
+     * @param form associates with a form element by id
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setForm(String form) {
         this.form = form;

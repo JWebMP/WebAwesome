@@ -120,60 +120,120 @@ public class WaCarousel<J extends WaCarousel<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the navigation property: displays prev/next buttons.
+     *
+     * @param navigation displays prev/next buttons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNavigation(Boolean navigation) {
         this.navigation = navigation;
         return (J) this;
     }
 
+    /**
+     * Sets the mouse dragging property: enables click-and-drag mouse scrolling.
+     *
+     * @param mouseDragging enables click-and-drag mouse scrolling
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMouseDragging(Boolean mouseDragging) {
         this.mouseDragging = mouseDragging;
         return (J) this;
     }
 
+    /**
+     * Sets the loop property: enables infinite looping.
+     *
+     * @param loop enables infinite looping
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLoop(Boolean loop) {
         this.loop = loop;
         return (J) this;
     }
 
+    /**
+     * Sets the autoplay property: enables automatic sliding.
+     *
+     * @param autoplay enables automatic sliding
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoplay(Boolean autoplay) {
         this.autoplay = autoplay;
         return (J) this;
     }
 
+    /**
+     * Sets the autoplay interval property: time in ms between auto slides (default 3000).
+     *
+     * @param autoplayInterval time in ms between auto slides (default 3000)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoplayInterval(Integer autoplayInterval) {
         this.autoplayInterval = autoplayInterval;
         return (J) this;
     }
 
+    /**
+     * Sets the slides per page property: how many slides to show at once.
+     *
+     * @param slidesPerPage how many slides to show at once
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSlidesPerPage(Integer slidesPerPage) {
         this.slidesPerPage = slidesPerPage;
         return (J) this;
     }
 
+    /**
+     * Sets the slides per move property: how many slides to move on next/prev (default 1).
+     *
+     * @param slidesPerMove how many slides to move on next/prev (default 1)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSlidesPerMove(Integer slidesPerMove) {
         this.slidesPerMove = slidesPerMove;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: layout orientation (horizontal or vertical).
+     *
+     * @param orientation layout orientation (horizontal or vertical)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the next icon property: optional replacement icon for "next" arrow.
+     *
+     * @param nextIcon optional replacement icon for "next" arrow
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon) {
         this.nextIcon = nextIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the previous icon property: optional replacement icon for "prev" arrow.
+     *
+     * @param previousIcon optional replacement icon for "prev" arrow
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon) {
         this.previousIcon = previousIcon;

@@ -8,3 +8,10 @@ downloaded by the application build and are not redistributed in this artifact; 
 under its own licence.
 
   angular-awesome - Apache-2.0 - https://gedmarc.github.io/angular-awesome
+
+The Web Awesome runtime that angular-awesome wraps (@awesome.me/webawesome, MIT -
+https://webawesome.com) is not declared as an npm dependency by this plugin: the application serves it
+from a configured asset path, a Web Awesome Kit (https://kit.webawesome.com) or, if enabled with
+WebAwesomePageConfigurator.setUseCdn(true), the versioned public Web Awesome CDN. Web Awesome Pro components
+are commercial and require a separate licence (see the web-awesome-pro plugin). Font Awesome kits and
+icons are licensed separately by Fonticons, Inc.

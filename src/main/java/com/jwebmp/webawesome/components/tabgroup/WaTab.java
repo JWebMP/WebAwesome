@@ -41,12 +41,24 @@ public class WaTab<J extends WaTab<J>> extends DivSimple<J> implements SpaceToke
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the tab is disabled.
+     *
+     * @param disabled whether the tab is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the active tab color property: color of the tab when active.
+     *
+     * @param activeTabColor color of the tab when active
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setActiveTabColor(String activeTabColor) {
         this.activeTabColor = activeTabColor;

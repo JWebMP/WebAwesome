@@ -1,17 +1,22 @@
 package com.jwebmp.webawesome.components.breadcrumb;
 
+import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
+import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.webawesome.components.TypographyTokenCapable;
 import com.jwebmp.core.base.html.DivSimple;
 import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
 import lombok.Getter;
 /**
- * Wrapper for the <wa-breadcrumbs> component as referenced in the 3.0.0 docs.
- * This class mirrors WaBreadcrumb but uses the plural tag name expected by the docs
- * and supports an accessible label. For advanced usage such as custom separators,
- * use WaBreadcrumb + WaBreadcrumbItem directly.
+ * Wrapper for the {@code <wa-breadcrumb>} component (the element is named {@code wa-breadcrumb}, singular, in
+ * Web Awesome 3.x; there is no {@code wa-breadcrumbs} element). Supports an accessible label and an optional
+ * separator slot; items are added as {@link WaBreadcrumbItem}.
+ *
+ * @see <a href="https://webawesome.com/docs/components/breadcrumb">Web Awesome Breadcrumb</a>
  */
 @Getter
+@NgImportReference(value = "WaBreadcrumbDirective", reference = "angular-awesome")
+@NgImportModule("WaBreadcrumbDirective")
 public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J>
         implements SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     /**
@@ -24,12 +29,24 @@ public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J>
      */
     private String label;
 
+    /**
+     * Sets the separator property: optional global separator projected before items.
+     *
+     * @param separator optional global separator projected before items
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSeparator(IComponentHierarchyBase<?, ?> separator) {
         this.separator = separator;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: screen-reader label for accessibility.
+     *
+     * @param label screen-reader label for accessibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
@@ -37,7 +54,7 @@ public class WaBreadcrumbs<J extends WaBreadcrumbs<J>> extends DivSimple<J>
     }
 
     public WaBreadcrumbs() {
-        setTag("wa-breadcrumbs");
+        setTag("wa-breadcrumb");
     }
 
     public WaBreadcrumbs(String label) {

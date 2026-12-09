@@ -100,36 +100,72 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
         setTag("wa-dialog");
     }
 
+    /**
+     * Sets the label property: ARIA-accessible label. Required for accessibility.
+     *
+     * @param label ARIA-accessible label. Required for accessibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: controls the visibility of the dialog.
+     *
+     * @param open controls the visibility of the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the light dismiss property: if true, clicking the overlay closes the dialog.
+     *
+     * @param lightDismiss if true, clicking the overlay closes the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLightDismiss(Boolean lightDismiss) {
         this.lightDismiss = lightDismiss;
         return (J) this;
     }
 
+    /**
+     * Sets the without header property: if true, hides the header section.
+     *
+     * @param withoutHeader if true, hides the header section
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutHeader(Boolean withoutHeader) {
         this.withoutHeader = withoutHeader;
         return (J) this;
     }
 
+    /**
+     * Sets the scrolling property: if true, enables scrolling for the dialog content.
+     *
+     * @param scrolling if true, enables scrolling for the dialog content
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setScrolling(Boolean scrolling) {
         this.scrolling = scrolling;
         return (J) this;
     }
 
+    /**
+     * Sets the with footer attr property: SSR boolean — renders with-footer attribute when truthy.
+     *
+     * @param withFooterAttr SSR boolean — renders with-footer attribute when truthy
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithFooterAttr(Boolean withFooterAttr) {
         this.withFooterAttr = withFooterAttr;
@@ -142,48 +178,96 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the dialog header deny close property: if true, prevents the dialog from being closed by the header close button.
+     *
+     * @param dialogHeaderDenyClose if true, prevents the dialog from being closed by the header close button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDialogHeaderDenyClose(Boolean dialogHeaderDenyClose) {
         this.dialogHeaderDenyClose = dialogHeaderDenyClose;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: background color of the dialog.
+     *
+     * @param backgroundColor background color of the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border radius property: border radius of the dialog.
+     *
+     * @param borderRadius border radius of the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: box shadow of the dialog.
+     *
+     * @param boxShadow box shadow of the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the spacing property: spacing inside the dialog.
+     *
+     * @param spacing spacing inside the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
     }
 
+    /**
+     * Sets the width property: width of the dialog.
+     *
+     * @param width width of the dialog
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWidth(String width) {
         this.width = width;
         return (J) this;
     }
 
+    /**
+     * Sets the show duration property: duration of the show animation.
+     *
+     * @param showDuration duration of the show animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
+    /**
+     * Sets the hide duration property: duration of the hide animation.
+     *
+     * @param hideDuration duration of the hide animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;

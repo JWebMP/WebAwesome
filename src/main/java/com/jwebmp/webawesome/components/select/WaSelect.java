@@ -283,48 +283,96 @@ public class WaSelect<J extends WaSelect<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the label property: label text to display above the select.
+     *
+     * @param label label text to display above the select
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the placeholder property: placeholder text to display when no option is selected.
+     *
+     * @param placeholder placeholder text to display when no option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlaceholder(String placeholder) {
         this.placeholder = placeholder;
         return (J) this;
     }
 
+    /**
+     * Sets the clearable property: whether to show a clear button when an option is selected.
+     *
+     * @param clearable whether to show a clear button when an option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setClearable(Boolean clearable) {
         this.clearable = clearable;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: visual appearance style (outlined or filled).
+     *
+     * @param appearance visual appearance style (outlined or filled)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(SelectAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the pill property: whether to apply pill-style rounded borders.
+     *
+     * @param pill whether to apply pill-style rounded borders
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPill(Boolean pill) {
         this.pill = pill;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the select is disabled.
+     *
+     * @param disabled whether the select is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the multiple property: whether multiple options can be selected.
+     *
+     * @param multiple whether multiple options can be selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMultiple(Boolean multiple) {
         this.multiple = multiple;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the select is required for form validation.
+     *
+     * @param required whether the select is required for form validation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
@@ -337,162 +385,324 @@ public class WaSelect<J extends WaSelect<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the max options visible property: maximum number of visible selected options when multiple is true.
+     *
+     * @param maxOptionsVisible maximum number of visible selected options when multiple is true
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaxOptionsVisible(Integer maxOptionsVisible) {
         this.maxOptionsVisible = maxOptionsVisible;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: size variant (small, medium, large).
+     *
+     * @param size size variant (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the placement property: preferred dropdown position (top or bottom).
+     *
+     * @param placement preferred dropdown position (top or bottom)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(SelectPlacement placement) {
         this.placement = placement;
         return (J) this;
     }
 
+    /**
+     * Sets the start property: component to display before the select text.
+     *
+     * @param start component to display before the select text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
     }
 
+    /**
+     * Sets the end property: component to display after the select text.
+     *
+     * @param end component to display after the select text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
+    /**
+     * Sets the input event property: event handler for when the user selects an option.
+     *
+     * @param inputEvent event handler for when the user selects an option
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the change event property: event handler for when the value changes.
+     *
+     * @param changeEvent event handler for when the value changes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the focus event property: event handler for when the select gains focus.
+     *
+     * @param focusEvent event handler for when the select gains focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the blur event property: event handler for when the select loses focus.
+     *
+     * @param blurEvent event handler for when the select loses focus
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the clear event property: event handler for when the clear button is clicked.
+     *
+     * @param clearEvent event handler for when the clear button is clicked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setClearEvent(String clearEvent) {
         this.clearEvent = clearEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the show event property: event handler for when the dropdown opens.
+     *
+     * @param showEvent event handler for when the dropdown opens
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after show event property: event handler for after the dropdown is fully opened.
+     *
+     * @param afterShowEvent event handler for after the dropdown is fully opened
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterShowEvent(String afterShowEvent) {
         this.afterShowEvent = afterShowEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the hide event property: event handler for when the dropdown closes.
+     *
+     * @param hideEvent event handler for when the dropdown closes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after hide event property: event handler for after the dropdown is fully closed.
+     *
+     * @param afterHideEvent event handler for after the dropdown is fully closed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterHideEvent(String afterHideEvent) {
         this.afterHideEvent = afterHideEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the invalid event property: event handler for when constraint validation fails.
+     *
+     * @param invalidEvent event handler for when constraint validation fails
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInvalidEvent(String invalidEvent) {
         this.invalidEvent = invalidEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the background color property: background color of the select.
+     *
+     * @param backgroundColor background color of the select
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border color property: border color of the select.
+     *
+     * @param borderColor border color of the select
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
+    /**
+     * Sets the border width property: border width of the select.
+     *
+     * @param borderWidth border width of the select
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the box shadow property: box shadow of the select.
+     *
+     * @param boxShadow box shadow of the select
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBoxShadow(String boxShadow) {
         this.boxShadow = boxShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the background color current property: background color when an option is selected.
+     *
+     * @param backgroundColorCurrent background color when an option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorCurrent(String backgroundColorCurrent) {
         this.backgroundColorCurrent = backgroundColorCurrent;
         return (J) this;
     }
 
+    /**
+     * Sets the background color hover property: background color when hovering over an option.
+     *
+     * @param backgroundColorHover background color when hovering over an option
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setBackgroundColorHover(String backgroundColorHover) {
         this.backgroundColorHover = backgroundColorHover;
         return (J) this;
     }
 
+    /**
+     * Sets the text color current property: text color when an option is selected.
+     *
+     * @param textColorCurrent text color when an option is selected
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextColorCurrent(String textColorCurrent) {
         this.textColorCurrent = textColorCurrent;
         return (J) this;
     }
 
+    /**
+     * Sets the text color hover property: text color when hovering over an option.
+     *
+     * @param textColorHover text color when hovering over an option
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTextColorHover(String textColorHover) {
         this.textColorHover = textColorHover;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: A space delimited list of values to set as the selected options.
+     *
+     * @param value A space delimited list of values to set as the selected options
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: whether the dropdown is open.
+     *
+     * @param open whether the dropdown is open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the with label property: whether to render the label slot.
+     *
+     * @param withLabel whether to render the label slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
+    /**
+     * Sets the with hint property: whether to render the hint slot.
+     *
+     * @param withHint whether to render the hint slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithHint(Boolean withHint) {
         this.withHint = withHint;

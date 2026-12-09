@@ -74,24 +74,48 @@ public class WaDivider<J extends WaDivider<J>> extends DivSimple<J>
     private String labelOffset;
     private IComponentHierarchyBase<?, ?> label;
 
+    /**
+     * Sets the color property: the color of the divider. Maps to --color CSS property.
+     *
+     * @param color the color of the divider. Maps to --color CSS property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setColor(String color) {
         this.color = color;
         return (J) this;
     }
 
+    /**
+     * Sets the width property: the thickness/width of the divider. Maps to --width CSS property.
+     *
+     * @param width the thickness/width of the divider. Maps to --width CSS property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWidth(String width) {
         this.width = width;
         return (J) this;
     }
 
+    /**
+     * Sets the spacing property: space around the divider. Maps to --spacing CSS property.
+     *
+     * @param spacing space around the divider. Maps to --spacing CSS property
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: sets the orientation of the divider. Options: 'vertical' or 'horizontal'. Default is 'horizontal'.
+     *
+     * @param orientation sets the orientation of the divider. Options: 'vertical' or 'horizontal'. Default is 'horizontal'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(String orientation) {
         this.orientation = orientation;

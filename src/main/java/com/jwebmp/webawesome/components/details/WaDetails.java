@@ -164,108 +164,216 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the summary slot property: HTML content for the summary slot.
+     *
+     * @param summarySlot HTML content for the summary slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSummarySlot(IComponentHierarchyBase<?, ?> summarySlot) {
         this.summarySlot = summarySlot;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: indicates whether the details container is disabled. If true, the container will have the 'disabled' attribute applied.
+     *
+     * @param disabled indicates whether the details container is disabled. If true, the container will have the 'disabled' attribute applied
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: controls the open state of the details section.
+     *
+     * @param open controls the open state of the details section
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: visual style for the component (filled, outlined, plain).
+     *
+     * @param appearance visual style for the component (filled, outlined, plain)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(DetailsAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance raw property: raw appearance string to allow multiple or custom values (e.g., "filled outlined"). If set via setAppearance(String), this value takes precedence when rendering.
+     *
+     * @param appearanceRaw raw appearance string to allow multiple or custom values (e.g., "filled outlined"). If set via setAppearance(String), this value takes precedence when rendering
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearanceRaw(String appearanceRaw) {
         this.appearanceRaw = appearanceRaw;
         return (J) this;
     }
 
+    /**
+     * Sets the expand icon property: an icon displayed when the container is in a collapsed state. Used to visually indicate that the container can be expanded.
+     *
+     * @param expandIcon an icon displayed when the container is in a collapsed state. Used to visually indicate that the container can be expanded
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setExpandIcon(WaIcon<?> expandIcon) {
         this.expandIcon = expandIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the collapse icon property: an icon displayed when the container is in an expanded state. Used to visually indicate that the container can be collapsed.
+     *
+     * @param collapseIcon an icon displayed when the container is in an expanded state. Used to visually indicate that the container can be collapsed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCollapseIcon(WaIcon<?> collapseIcon) {
         this.collapseIcon = collapseIcon;
         return (J) this;
     }
 
+    /**
+     * Sets the icon color property: color of the expand/collapse icon.
+     *
+     * @param iconColor color of the expand/collapse icon
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconColor(String iconColor) {
         this.iconColor = iconColor;
         return (J) this;
     }
 
+    /**
+     * Sets the spacing property: spacing between summary and content.
+     *
+     * @param spacing spacing between summary and content
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpacing(String spacing) {
         this.spacing = spacing;
         return (J) this;
     }
 
+    /**
+     * Sets the show duration property: expand animation duration.
+     *
+     * @param showDuration expand animation duration
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowDuration(String showDuration) {
         this.showDuration = showDuration;
         return (J) this;
     }
 
+    /**
+     * Sets the hide duration property: collapse animation duration.
+     *
+     * @param hideDuration collapse animation duration
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideDuration(String hideDuration) {
         this.hideDuration = hideDuration;
         return (J) this;
     }
 
+    /**
+     * Sets the display property: sets the display behavior.
+     *
+     * @param display sets the display behavior
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisplay(String display) {
         this.display = display;
         return (J) this;
     }
 
+    /**
+     * Sets the icon position property: position of the expand/collapse icon. Options: 'start' or 'end'. Default is 'end'.
+     *
+     * @param iconPosition position of the expand/collapse icon. Options: 'start' or 'end'. Default is 'end'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconPosition(IconPosition iconPosition) {
         this.iconPosition = iconPosition;
         return (J) this;
     }
 
+    /**
+     * Sets the icon placement property: placement of the expand/collapse icon. Options: 'start' or 'end'. Default is 'end'.
+     *
+     * @param iconPlacement placement of the expand/collapse icon. Options: 'start' or 'end'. Default is 'end'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconPlacement(IconPlacement iconPlacement) {
         this.iconPlacement = iconPlacement;
         return (J) this;
     }
 
+    /**
+     * Sets the show event property: event handler for when the details starts to open.
+     *
+     * @param showEvent event handler for when the details starts to open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after show event property: event handler for after the details has opened.
+     *
+     * @param afterShowEvent event handler for after the details has opened
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterShowEvent(String afterShowEvent) {
         this.afterShowEvent = afterShowEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the hide event property: event handler for when the details starts to close.
+     *
+     * @param hideEvent event handler for when the details starts to close
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the after hide event property: event handler for after the details has closed.
+     *
+     * @param afterHideEvent event handler for after the details has closed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAfterHideEvent(String afterHideEvent) {
         this.afterHideEvent = afterHideEvent;

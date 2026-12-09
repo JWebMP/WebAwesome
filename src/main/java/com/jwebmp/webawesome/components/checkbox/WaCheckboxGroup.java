@@ -136,12 +136,24 @@ public class WaCheckboxGroup<J extends WaCheckboxGroup<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the size applied to all child checkboxes/switches.
+     *
+     * @param size the size applied to all child checkboxes/switches
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the group is required. Visual indicator only; enforce on the individual checkboxes.
+     *
+     * @param required whether the group is required. Visual indicator only; enforce on the individual checkboxes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;

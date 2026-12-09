@@ -188,24 +188,48 @@ public class WaOtpInput<J extends WaOtpInput<J>> extends DivSimple<J>
         this.label = label;
     }
 
+    /**
+     * Sets the value property: the current value of the control.
+     *
+     * @param value the current value of the control
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the length property: the number of segments rendered.
+     *
+     * @param length the number of segments rendered
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLength(Integer length) {
         this.length = length;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the visual appearance of the segments.
+     *
+     * @param appearance the visual appearance of the segments
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(OtpAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the type property: the accepted character set.
+     *
+     * @param type the accepted character set
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setType(OtpType type) {
         this.type = type;
@@ -224,18 +248,36 @@ public class WaOtpInput<J extends WaOtpInput<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the component size.
+     *
+     * @param size the component size
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: the label text.
+     *
+     * @param label the label text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the hint property: the hint text.
+     *
+     * @param hint the hint text
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHint(String hint) {
         this.hint = hint;
@@ -254,54 +296,108 @@ public class WaOtpInput<J extends WaOtpInput<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the name property: the form control name submitted with the owning form.
+     *
+     * @param name the form control name submitted with the owning form
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setName(String name) {
         this.name = name;
         return (J) this;
     }
 
+    /**
+     * Sets the form property: the id of the form this control belongs to.
+     *
+     * @param form the id of the form this control belongs to
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
+    /**
+     * Sets the mask property: masks the entered characters.
+     *
+     * @param mask masks the entered characters
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMask(Boolean mask) {
         this.mask = mask;
         return (J) this;
     }
 
+    /**
+     * Sets the with mask property: renders the mask toggle button.
+     *
+     * @param withMask renders the mask toggle button
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithMask(Boolean withMask) {
         this.withMask = withMask;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether a value is required.
+     *
+     * @param required whether a value is required
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the readonly property: whether the control is read only.
+     *
+     * @param readonly whether the control is read only
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
+    /**
+     * Sets the autosubmit property: automatically submits the owning form once all segments are filled.
+     *
+     * @param autosubmit automatically submits the owning form once all segments are filled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutosubmit(Boolean autosubmit) {
         this.autosubmit = autosubmit;
         return (J) this;
     }
 
+    /**
+     * Sets the autofocus property: focuses the first segment on load.
+     *
+     * @param autofocus focuses the first segment on load
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutofocus(Boolean autofocus) {
         this.autofocus = autofocus;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the control is disabled.
+     *
+     * @param disabled whether the control is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;

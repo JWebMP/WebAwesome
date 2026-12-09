@@ -223,240 +223,480 @@ public class WaRange<J extends WaRange<J>> extends DivSimple<J>
      */
     private String tooltipFormatter;
 
+    /**
+     * Sets the hint property: hint text to display below the slider.
+     *
+     * @param hint hint text to display below the slider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: label text to display above the slider.
+     *
+     * @param label label text to display above the slider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the default value property: default value of the slider.
+     *
+     * @param defaultValue default value of the slider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDefaultValue(Number defaultValue) {
         this.defaultValue = defaultValue;
         return (J) this;
     }
 
+    /**
+     * Sets the value property: current value of the slider.
+     *
+     * @param value current value of the slider
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setValue(Number value) {
         this.value = value;
         return (J) this;
     }
 
+    /**
+     * Sets the disabled property: whether the slider is disabled.
+     *
+     * @param disabled whether the slider is disabled
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
+    /**
+     * Sets the readonly property: whether the slider is read-only.
+     *
+     * @param readonly whether the slider is read-only
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
+    /**
+     * Sets the required property: whether the slider is required.
+     *
+     * @param required whether the slider is required
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
+    /**
+     * Sets the form property: form association (by id).
+     *
+     * @param form form association (by id)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
+    /**
+     * Sets the with label property: SSR optimization for label slot.
+     *
+     * @param withLabel SSR optimization for label slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithLabel(Boolean withLabel) {
         this.withLabel = withLabel;
         return (J) this;
     }
 
+    /**
+     * Sets the with hint property: SSR optimization for hint slot.
+     *
+     * @param withHint SSR optimization for hint slot
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithHint(Boolean withHint) {
         this.withHint = withHint;
         return (J) this;
     }
 
+    /**
+     * Sets the range property: enables dual-thumb range selection.
+     *
+     * @param range enables dual-thumb range selection
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRange(Boolean range) {
         this.range = range;
         return (J) this;
     }
 
+    /**
+     * Sets the min value property: min value for range selection.
+     *
+     * @param minValue min value for range selection
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMinValue(Number minValue) {
         this.minValue = minValue;
         return (J) this;
     }
 
+    /**
+     * Sets the max value property: max value for range selection.
+     *
+     * @param maxValue max value for range selection
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaxValue(Number maxValue) {
         this.maxValue = maxValue;
         return (J) this;
     }
 
+    /**
+     * Sets the orientation property: slider orientation (horizontal or vertical).
+     *
+     * @param orientation slider orientation (horizontal or vertical)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(String orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: slider size (small, medium, large).
+     *
+     * @param size slider size (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(String size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the indicator offset property: starting value for the filled indicator.
+     *
+     * @param indicatorOffset starting value for the filled indicator
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndicatorOffset(Number indicatorOffset) {
         this.indicatorOffset = indicatorOffset;
         return (J) this;
     }
 
+    /**
+     * Sets the with markers property: shows markers at each step.
+     *
+     * @param withMarkers shows markers at each step
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithMarkers(Boolean withMarkers) {
         this.withMarkers = withMarkers;
         return (J) this;
     }
 
+    /**
+     * Sets the with tooltip property: shows tooltip with current value.
+     *
+     * @param withTooltip shows tooltip with current value
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithTooltip(Boolean withTooltip) {
         this.withTooltip = withTooltip;
         return (J) this;
     }
 
+    /**
+     * Sets the tooltip distance property: distance of tooltip from thumb.
+     *
+     * @param tooltipDistance distance of tooltip from thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTooltipDistance(Number tooltipDistance) {
         this.tooltipDistance = tooltipDistance;
         return (J) this;
     }
 
+    /**
+     * Sets the tooltip placement property: tooltip placement.
+     *
+     * @param tooltipPlacement tooltip placement
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTooltipPlacement(RangeTooltipPosition tooltipPlacement) {
         this.tooltipPlacement = tooltipPlacement;
         return (J) this;
     }
 
+    /**
+     * Sets the autofocus property: autofocus the slider when page loads.
+     *
+     * @param autofocus autofocus the slider when page loads
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutofocus(Boolean autofocus) {
         this.autofocus = autofocus;
         return (J) this;
     }
 
+    /**
+     * Sets the min property: minimum value allowed.
+     *
+     * @param min minimum value allowed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMin(Number min) {
         this.min = min;
         return (J) this;
     }
 
+    /**
+     * Sets the max property: maximum value allowed.
+     *
+     * @param max maximum value allowed
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMax(Number max) {
         this.max = max;
         return (J) this;
     }
 
+    /**
+     * Sets the step property: step size for value changes, measured from the minimum value.
+     *
+     * @param step step size for value changes, measured from the minimum value
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStep(Number step) {
         this.step = step;
         return (J) this;
     }
 
+    /**
+     * Sets the tooltip position property: position of the tooltip (Top, Bottom, None).
+     *
+     * @param tooltipPosition position of the tooltip (Top, Bottom, None)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTooltipPosition(RangeTooltipPosition tooltipPosition) {
         this.tooltipPosition = tooltipPosition;
         return (J) this;
     }
 
+    /**
+     * Sets the track colour active property: color of the active (filled) part of the track.
+     *
+     * @param trackColourActive color of the active (filled) part of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackColourActive(String trackColourActive) {
         this.trackColourActive = trackColourActive;
         return (J) this;
     }
 
+    /**
+     * Sets the track colour inactive property: color of the inactive (unfilled) part of the track.
+     *
+     * @param trackColourInactive color of the inactive (unfilled) part of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackColourInactive(String trackColourInactive) {
         this.trackColourInactive = trackColourInactive;
         return (J) this;
     }
 
+    /**
+     * Sets the track height property: height of the track.
+     *
+     * @param trackHeight height of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackHeight(String trackHeight) {
         this.trackHeight = trackHeight;
         return (J) this;
     }
 
+    /**
+     * Sets the track active offset property: offset of the active track.
+     *
+     * @param trackActiveOffset offset of the active track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackActiveOffset(Number trackActiveOffset) {
         this.trackActiveOffset = trackActiveOffset;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb color property: color of the thumb.
+     *
+     * @param thumbColor color of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbColor(String thumbColor) {
         this.thumbColor = thumbColor;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb size property: size of the thumb.
+     *
+     * @param thumbSize size of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbSize(String thumbSize) {
         this.thumbSize = thumbSize;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb shadow property: shadow effect for the thumb.
+     *
+     * @param thumbShadow shadow effect for the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbShadow(String thumbShadow) {
         this.thumbShadow = thumbShadow;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb gap property: gap around the thumb.
+     *
+     * @param thumbGap gap around the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbGap(String thumbGap) {
         this.thumbGap = thumbGap;
         return (J) this;
     }
 
+    /**
+     * Sets the tooltip offset property: offset of the tooltip from the thumb.
+     *
+     * @param tooltipOffset offset of the tooltip from the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTooltipOffset(String tooltipOffset) {
         this.tooltipOffset = tooltipOffset;
         return (J) this;
     }
 
+    /**
+     * Sets the track size property: width of the track.
+     *
+     * @param trackSize width of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackSize(String trackSize) {
         this.trackSize = trackSize;
         return (J) this;
     }
 
+    /**
+     * Sets the marker width property: width of the marker.
+     *
+     * @param markerWidth width of the marker
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMarkerWidth(String markerWidth) {
         this.markerWidth = markerWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the marker height property: height of the marker.
+     *
+     * @param markerHeight height of the marker
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMarkerHeight(String markerHeight) {
         this.markerHeight = markerHeight;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb width property: width of the thumb.
+     *
+     * @param thumbWidth width of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbWidth(String thumbWidth) {
         this.thumbWidth = thumbWidth;
         return (J) this;
     }
 
+    /**
+     * Sets the thumb height property: height of the thumb.
+     *
+     * @param thumbHeight height of the thumb
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbHeight(String thumbHeight) {
         this.thumbHeight = thumbHeight;
         return (J) this;
     }
 
+    /**
+     * Sets the tooltip formatter property: custom formatter for the tooltip value.
+     *
+     * @param tooltipFormatter custom formatter for the tooltip value
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTooltipFormatter(String tooltipFormatter) {
         this.tooltipFormatter = tooltipFormatter;

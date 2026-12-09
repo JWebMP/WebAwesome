@@ -1,6 +1,8 @@
 package com.jwebmp.webawesome.components.breadcrumb;
 
 import com.google.common.base.Strings;
+import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
+import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
 import com.jwebmp.core.base.html.DivSimple;
 import com.jwebmp.core.base.html.Paragraph;
 import com.jwebmp.core.base.interfaces.IComponentHierarchyBase;
@@ -32,6 +34,8 @@ import lombok.Getter;
  * </pre>
  */
 @Getter
+@NgImportReference(value = "WaBreadcrumbItemDirective", reference = "angular-awesome")
+@NgImportModule("WaBreadcrumbItemDirective")
 public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J> {
     /**
      * Icon or element before the label
@@ -72,30 +76,60 @@ public class WaBreadcrumbItem<J extends WaBreadcrumbItem<J>> extends DivSimple<J
         return (J) this;
     }
 
+    /**
+     * Sets the end property: icon or element after the label.
+     *
+     * @param end icon or element after the label
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
+    /**
+     * Sets the href property: link to navigate to when clicked.
+     *
+     * @param href link to navigate to when clicked
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setHref(String href) {
         this.href = href;
         return (J) this;
     }
 
+    /**
+     * Sets the target property: link target behavior.
+     *
+     * @param target link target behavior
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTarget(String target) {
         this.target = target;
         return (J) this;
     }
 
+    /**
+     * Sets the rel property: relationship for link behavior.
+     *
+     * @param rel relationship for link behavior
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRel(String rel) {
         this.rel = rel;
         return (J) this;
     }
 
+    /**
+     * Sets the separator property: optional per-item separator override.
+     *
+     * @param separator optional per-item separator override
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSeparator(IComponentHierarchyBase<?, ?> separator) {
         this.separator = separator;

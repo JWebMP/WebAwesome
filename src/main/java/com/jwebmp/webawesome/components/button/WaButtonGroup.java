@@ -41,12 +41,24 @@ public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J>
      */
     private Variant variant;
 
+    /**
+     * Sets the size property: the size of the button group (small, medium, large).
+     *
+     * @param size the size of the button group (small, medium, large)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: A label for the button group for accessibility.
+     *
+     * @param label A label for the button group for accessibility
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
@@ -56,12 +68,24 @@ public class WaButtonGroup<J extends WaButtonGroup<J>> extends DivSimple<J>
         return addAttribute("label", label);
     }
 
+    /**
+     * Sets the orientation property: the orientation of the button group (horizontal or vertical).
+     *
+     * @param orientation the orientation of the button group (horizontal or vertical)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOrientation(Orientation orientation) {
         this.orientation = orientation;
         return (J) this;
     }
 
+    /**
+     * Sets the variant property: the visual style variant of the button group.
+     *
+     * @param variant the visual style variant of the button group
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVariant(Variant variant) {
         this.variant = variant;

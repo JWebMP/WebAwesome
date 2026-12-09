@@ -93,78 +93,156 @@ public class WaAnimation<J extends WaAnimation<J>> extends DivSimple<J> implemen
         return (J) this;
     }
 
+    /**
+     * Sets the play property: whether the animation should play.
+     *
+     * @param play whether the animation should play
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlay(boolean play) {
         this.play = play;
         return (J) this;
     }
 
+    /**
+     * Sets the delay property: the delay before the animation starts (in milliseconds).
+     *
+     * @param delay the delay before the animation starts (in milliseconds)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDelay(int delay) {
         this.delay = delay;
         return (J) this;
     }
 
+    /**
+     * Sets the direction property: the direction of the animation playback.
+     *
+     * @param direction the direction of the animation playback
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDirection(PlaybackDirection direction) {
         this.direction = direction;
         return (J) this;
     }
 
+    /**
+     * Sets the duration property: the duration of the animation (in milliseconds).
+     *
+     * @param duration the duration of the animation (in milliseconds)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDuration(int duration) {
         this.duration = duration;
         return (J) this;
     }
 
+    /**
+     * Sets the end delay property: the delay after the animation ends (in milliseconds).
+     *
+     * @param endDelay the delay after the animation ends (in milliseconds)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEndDelay(int endDelay) {
         this.endDelay = endDelay;
         return (J) this;
     }
 
+    /**
+     * Sets the fill property: the fill mode of the animation.
+     *
+     * @param fill the fill mode of the animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFill(FillMode fill) {
         this.fill = fill;
         return (J) this;
     }
 
+    /**
+     * Sets the iterations property: the number of iterations the animation should run.
+     *
+     * @param iterations the number of iterations the animation should run
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIterations(String iterations) {
         this.iterations = iterations;
         return (J) this;
     }
 
+    /**
+     * Sets the iteration start property: the offset into the animation iteration at which to begin (between 0 and 1).
+     *
+     * @param iterationStart the offset into the animation iteration at which to begin (between 0 and 1)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIterationStart(double iterationStart) {
         this.iterationStart = iterationStart;
         return (J) this;
     }
 
+    /**
+     * Sets the keyframes property: custom keyframes for the animation.
+     *
+     * @param keyframes custom keyframes for the animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setKeyframes(Object keyframes) {
         this.keyframes = keyframes;
         return (J) this;
     }
 
+    /**
+     * Sets the playback rate property: the playback rate of the animation.
+     *
+     * @param playbackRate the playback rate of the animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlaybackRate(double playbackRate) {
         this.playbackRate = playbackRate;
         return (J) this;
     }
 
+    /**
+     * Sets the current time property: the current time of the animation.
+     *
+     * @param currentTime the current time of the animation
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCurrentTime(Object currentTime) {
         this.currentTime = currentTime;
         return (J) this;
     }
 
+    /**
+     * Sets the icon size property: the size of the control icons.
+     *
+     * @param iconSize the size of the control icons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconSize(String iconSize) {
         this.iconSize = iconSize;
         return (J) this;
     }
 
+    /**
+     * Sets the control box size property: the size of the control box.
+     *
+     * @param controlBoxSize the size of the control box
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setControlBoxSize(String controlBoxSize) {
         this.controlBoxSize = controlBoxSize;

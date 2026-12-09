@@ -62,36 +62,72 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J>
         return (J) this;
     }
 
+    /**
+     * Sets the placement property: position of tabs (top, bottom, start, end).
+     *
+     * @param placement position of tabs (top, bottom, start, end)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(TabPlacement placement) {
         this.placement = placement;
         return (J) this;
     }
 
+    /**
+     * Sets the activation property: keyboard activation behavior (auto, manual).
+     *
+     * @param activation keyboard activation behavior (auto, manual)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setActivation(TabActivation activation) {
         this.activation = activation;
         return (J) this;
     }
 
+    /**
+     * Sets the no scroll controls property: whether to disable scroll arrows.
+     *
+     * @param noScrollControls whether to disable scroll arrows
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setNoScrollControls(Boolean noScrollControls) {
         this.noScrollControls = noScrollControls;
         return (J) this;
     }
 
+    /**
+     * Sets the indicator color property: color of the active tab indicator.
+     *
+     * @param indicatorColor color of the active tab indicator
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIndicatorColor(String indicatorColor) {
         this.indicatorColor = indicatorColor;
         return (J) this;
     }
 
+    /**
+     * Sets the track color property: color of the track.
+     *
+     * @param trackColor color of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackColor(String trackColor) {
         this.trackColor = trackColor;
         return (J) this;
     }
 
+    /**
+     * Sets the track width property: width of the track.
+     *
+     * @param trackWidth width of the track
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTrackWidth(String trackWidth) {
         this.trackWidth = trackWidth;

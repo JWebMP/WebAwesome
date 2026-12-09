@@ -31,18 +31,36 @@ public class WaIntersectionObserver<J extends WaIntersectionObserver<J>> extends
      */
     private Boolean once;
 
+    /**
+     * Sets the root property: CSS selector for the root element to observe intersections against.
+     *
+     * @param root CSS selector for the root element to observe intersections against
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRoot(String root) {
         this.root = root;
         return (J) this;
     }
 
+    /**
+     * Sets the intersect class property: CSS class to apply when the element intersects.
+     *
+     * @param intersectClass CSS class to apply when the element intersects
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIntersectClass(String intersectClass) {
         this.intersectClass = intersectClass;
         return (J) this;
     }
 
+    /**
+     * Sets the once property: whether to observe only once and then stop.
+     *
+     * @param once whether to observe only once and then stop
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOnce(Boolean once) {
         this.once = once;

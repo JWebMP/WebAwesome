@@ -81,6 +81,12 @@ public class WaZoomableFrame<J extends WaZoomableFrame<J>> extends DivSimple<J> 
         return (J) this;
     }
 
+    /**
+     * Sets the with theme sync property: whether to sync the frame's theme with the parent page.
+     *
+     * @param withThemeSync whether to sync the frame's theme with the parent page
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithThemeSync(Boolean withThemeSync) {
         this.withThemeSync = withThemeSync;

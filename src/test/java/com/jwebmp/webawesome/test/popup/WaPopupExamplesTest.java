@@ -373,6 +373,14 @@ public class WaPopupExamplesTest {
         var combinedHtml = combinedPopup.toString(true);
         System.out.println("Combined Features Example: " + combinedHtml);
 
+        assertTrue(combinedHtml.startsWith("<wa-popup"), combinedHtml);
+        assertTrue(combinedHtml.contains("placement=\"bottom\""), combinedHtml);
+        assertTrue(combinedHtml.contains("distance=\"10\""), combinedHtml);
+        assertTrue(combinedHtml.contains("arrow"), combinedHtml);
+        assertTrue(combinedHtml.contains("flip"), combinedHtml);
+        assertTrue(combinedHtml.contains("shift"), combinedHtml);
+        assertTrue(combinedHtml.contains("auto-size=\"both\""), combinedHtml);
+        assertTrue(combinedHtml.contains("Fully-featured popup"), combinedHtml);
         // Note: In a real application, you would also be able to style the arrow with CSS
         // using custom properties like --arrow-color and --arrow-size
     }

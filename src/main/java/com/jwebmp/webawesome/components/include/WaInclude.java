@@ -42,12 +42,24 @@ public class WaInclude<J extends WaInclude<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the mode property: the CORS mode to use when fetching the content. Valid values: 'cors', 'no-cors', 'same-origin' Defaults to 'cors'.
+     *
+     * @param mode the CORS mode to use when fetching the content. Valid values: 'cors', 'no-cors', 'same-origin' Defaults to 'cors'
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMode(CorsMode mode) {
         this.mode = mode;
         return (J) this;
     }
 
+    /**
+     * Sets the allow scripts property: whether to allow embedded scripts to execute. Default is false. Be cautious with this setting as it can lead to XSS vulnerabilities.
+     *
+     * @param allowScripts whether to allow embedded scripts to execute. Default is false. Be cautious with this setting as it can lead to XSS vulnerabilities
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAllowScripts(Boolean allowScripts) {
         this.allowScripts = allowScripts;

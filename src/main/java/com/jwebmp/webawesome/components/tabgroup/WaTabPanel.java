@@ -39,6 +39,12 @@ public class WaTabPanel<J extends WaTabPanel<J>> extends DivSimple<J> implements
         return (J) this;
     }
 
+    /**
+     * Sets the padding property: padding of the panel.
+     *
+     * @param padding padding of the panel
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPadding(String padding) {
         this.padding = padding;
