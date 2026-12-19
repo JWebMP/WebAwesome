@@ -207,19 +207,34 @@ class WebAwesomeBrowserFixtureTest {
     // One element per public setter of every Wa* component, so the browser can check each attribute against the element
     // ---------------------------------------------------------------------------------------------------------------
 
+    private static String binaryName(String relativePath) {
+        return relativePath.substring(0, relativePath.length() - ".class".length())
+                .replace('/', '.').replace('\\', '.');
+    }
+
+    @Test
+    void componentPathsUseJavaBinaryNamesOnLinuxAndWindows() {
+        String path = "com/jwebmp/webawesome/components/timeline/WaTimeline.class";
+        String expected = "com.jwebmp.webawesome.components.timeline.WaTimeline";
+        assertEquals(expected, binaryName(path));
+        assertEquals(expected, binaryName(path.replace('/', '\\')));
+    }
+
     private static List<Class<?>> componentClasses() throws IOException {
-        Path root = Path.of("target", "classes", "com", "jwebmp", "webawesome", "components");
+        Path classes = Path.of("target", "classes");
+        Path root = classes.resolve("com/jwebmp/webawesome/components");
         List<Class<?>> found = new ArrayList<>();
         try (Stream<Path> files = Files.walk(root)) {
             for (Path file : files.filter(p -> p.getFileName().toString().matches("Wa[A-Za-z0-9]*\\.class")).sorted().toList()) {
-                String relative = Path.of("target", "classes").relativize(file).toString().replace('\\', '.');
-                String className = relative.substring(0, relative.length() - ".class".length());
+                String className = binaryName(classes.relativize(file).toString());
                 try {
                     Class<?> type = Class.forName(className);
                     if (DivSimple.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers())) {
                         found.add(type);
                     }
-                } catch (ReflectiveOperationException | LinkageError e) {
+                } catch (ClassNotFoundException e) {
+                    throw new IOException("Cannot load " + className + " from " + file, e);
+                } catch (LinkageError e) {
                     // not a loadable component
                 }
             }
