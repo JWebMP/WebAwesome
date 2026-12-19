@@ -1,5 +1,7 @@
 package com.jwebmp.webawesome.components.include;
 
+import com.jwebmp.webawesome.components.WaTemplate;
+
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
@@ -62,6 +64,8 @@ public class WaInclude<J extends WaInclude<J>> extends DivSimple<J> {
      */
     @SuppressWarnings("unchecked")
     public J setAllowScripts(Boolean allowScripts) {
+        removeAttribute("[allowScripts]");
+        removeAttribute("allow-scripts");
         this.allowScripts = allowScripts;
         return (J) this;
     }
@@ -91,8 +95,25 @@ public class WaInclude<J extends WaInclude<J>> extends DivSimple<J> {
             }
             if (allowScripts != null && allowScripts) {
                 addAttribute("allow-scripts", "");
+                WaTemplate.binding(this, "allowScripts", "true");
             }
         }
         super.init();
     }
+
+    /** Ignore a remote URL fragment. Local #id references still clone their target. */
+    public J setWithoutFragment(Boolean value) {
+        WaTemplate.attribute(this, "without-fragment", Boolean.TRUE.equals(value) ? "" : null);
+        return bindWithoutFragment(value == null ? null : value.toString());
+    }
+
+    public J bindWithoutFragment(String expression) { return WaTemplate.binding(this, "withoutFragment", expression); }
+    /** Dynamic permission replaces any earlier static opt-in. */
+    public J bindAllowScripts(String expression) {
+        setAllowScripts(null);
+        return WaTemplate.binding(this, "allowScripts", expression);
+    }
+    public J bindSrc(String expression) { return WaTemplate.binding(this, "src", expression); }
+    public J onLoad(String handler) { return WaTemplate.attribute(this, "(wa-load)", handler); }
+    public J onIncludeError(String handler) { return WaTemplate.attribute(this, "(wa-include-error)", handler); }
 }

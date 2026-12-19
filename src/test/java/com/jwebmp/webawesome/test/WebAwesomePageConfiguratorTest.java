@@ -85,7 +85,7 @@ class WebAwesomePageConfiguratorTest {
             var page = new com.jwebmp.core.Page<>();
             page.addAttribute("data-fa-family", "classic");
             var html = page.toString(true);
-            var base = "https://ka-f.webawesome.com/webawesome@3.15.0/";
+            var base = "https://ka-f.webawesome.com/webawesome@3.16.0/";
             Assertions.assertTrue(html.contains(base + "webawesome.loader.js\""), html);
             Assertions.assertTrue(html.contains(base + "styles/webawesome.css"), html);
             Assertions.assertTrue(

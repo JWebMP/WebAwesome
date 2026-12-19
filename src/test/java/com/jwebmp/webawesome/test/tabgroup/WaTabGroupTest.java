@@ -197,7 +197,7 @@ public class WaTabGroupTest {
         assertTrue(s.contains("[(ngModel)]=\"activeTab\""));
         assertTrue(s.contains("[placement]=\"tabPlacement\""));
         assertTrue(s.contains("[activation]=\"tabActivation\""));
-        assertTrue(s.contains("[no-scroll-controls]=\"disableScrollControls\""));
+        assertTrue(s.contains("[withoutScrollControls]=\"disableScrollControls\""));
         assertTrue(s.contains("[style.--indicator-color]=\"indicatorColorValue\""));
         assertTrue(s.contains("[style.--track-color]=\"trackColorValue\""));
         assertTrue(s.contains("[style.--track-width]=\"trackWidthValue\""));

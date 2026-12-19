@@ -63,4 +63,9 @@ public class WaLightboxItem<J extends WaLightboxItem<J>> extends WaElement<J> {
     public String focus(String optionsExpression) {
         return WaTemplate.call(this, "focus", optionsExpression);
     }
+
+    public String thumbnailElement() { return clientElement() + ".thumbnailElement"; }
+    public String thumbnailSrc() { return clientElement() + ".thumbnailSrc"; }
+    public String contentTemplate() { return clientElement() + ".contentTemplate"; }
+    public String resolvedAlt() { return clientElement() + ".resolvedAlt"; }
 }

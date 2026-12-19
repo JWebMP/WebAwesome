@@ -64,7 +64,7 @@ public class WaIncludeTest {
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-include allow-scripts src=\"templates/interactive-widget.html\"></wa-include>", s);
+        assertEquals("<wa-include [allowScripts]=\"true\" allow-scripts src=\"templates/interactive-widget.html\"></wa-include>", s);
     }
 
     @Test
@@ -88,7 +88,7 @@ public class WaIncludeTest {
         System.out.println(s);
 
         assertEquals(
-                "<wa-include allow-scripts mode=\"no-cors\" src=\"templates/interactive-widget.html\"></wa-include>",
+                "<wa-include [allowScripts]=\"true\" allow-scripts mode=\"no-cors\" src=\"templates/interactive-widget.html\"></wa-include>",
                 s);
     }
 }

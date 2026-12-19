@@ -394,7 +394,7 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J>
                 addAttribute("size", size.toString().toLowerCase());
             }
             if (!Strings.isNullOrEmpty(color)) {
-                addAttribute("color", color);
+                addStyle("--symbol-color-active", color);
             }
             if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("background-color", backgroundColor);
@@ -462,49 +462,49 @@ public class WaRating<J extends WaRating<J>> extends DivSimple<J>
     @Override
     @SuppressWarnings("unchecked")
     public J bind(String variableName) {
-        addAttribute("[attrs.value]", variableName);
+        addAttribute("[value]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindMax(String variableName) {
-        addAttribute("[attrs.max]", variableName);
+        addAttribute("[max]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindLabel(String variableName) {
-        addAttribute("[attrs.label]", variableName);
+        addAttribute("[label]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindPrecision(String variableName) {
-        addAttribute("[attrs.precision]", variableName);
+        addAttribute("[precision]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindReadonly(String variableName) {
-        addAttribute("[attrs.readonly]", variableName);
+        addAttribute("[readonly]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindDisabled(String variableName) {
-        addAttribute("[attrs.disabled]", variableName);
+        addAttribute("[disabled]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindSize(String variableName) {
-        addAttribute("[attrs.size]", variableName);
+        addAttribute("[size]", variableName);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindColor(String variableName) {
-        addAttribute("[attrs.color]", variableName);
+        addAttribute("[style.--symbol-color-active]", variableName);
         return (J) this;
     }
 

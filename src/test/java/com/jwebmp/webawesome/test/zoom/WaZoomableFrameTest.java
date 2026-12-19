@@ -46,11 +46,11 @@ public class WaZoomableFrameTest {
 
         assertTrue(html.startsWith("<wa-zoomable-frame"));
         assertTrue(html.contains("[zoom]=\"zoom\""));
-        assertTrue(html.contains("[minZoom]=\"minZ\""));
-        assertTrue(html.contains("[maxZoom]=\"maxZ\""));
-        assertTrue(html.contains("[panX]=\"x\""));
-        assertTrue(html.contains("[panY]=\"y\""));
-        assertTrue(html.contains("[disabled]=\"dis\""));
+        assertTrue(html.contains("[attr.min-zoom]=\"minZ\""));
+        assertTrue(html.contains("[attr.max-zoom]=\"maxZ\""));
+        assertTrue(html.contains("[attr.pan-x]=\"x\""));
+        assertTrue(html.contains("[attr.pan-y]=\"y\""));
+        assertTrue(html.contains("[withoutInteraction]=\"dis\""));
         assertTrue(html.contains("[style.width]=\"w\""));
         assertTrue(html.contains("[style.height]=\"h\""));
     }

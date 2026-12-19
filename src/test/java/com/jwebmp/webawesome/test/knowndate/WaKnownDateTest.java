@@ -59,8 +59,8 @@ class WaKnownDateTest {
         assertTrue(hasAttr(html, "required"));
         assertFalse(hasAttr(html, "readonly"));
         assertTrue(hasAttr(html, "pill"));
-        assertTrue(html.contains("change=\"onChange($event)\""));
-        assertTrue(html.contains("wa-invalid=\"onInvalid($event)\""));
+        assertTrue(html.contains("(change)=\"onChange($event)\""));
+        assertTrue(html.contains("(wa-invalid)=\"onInvalid($event)\""));
     }
 
     /**

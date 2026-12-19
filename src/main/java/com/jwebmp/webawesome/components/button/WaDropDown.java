@@ -52,9 +52,9 @@ import lombok.Getter;
  * <pre>
  * // Basic dropdown
  * WaButton button = new WaButton("Dropdown");
- * DivSimple<?> content = new DivSimple<>();
- * content.add(new Paragraph<>("Item 1"));
- * content.add(new Paragraph<>("Item 2"));
+ * DivSimple&lt;?&gt; content = new DivSimple&lt;&gt;();
+ * content.add(new Paragraph&lt;&gt;("Item 1"));
+ * content.add(new Paragraph&lt;&gt;("Item 2"));
  * WaDropDown dropdown = new WaDropDown()
  *     .setButton(button)
  *     .setContent(content);
@@ -463,19 +463,19 @@ public class WaDropDown<J extends WaDropDown<J>> extends DivSimple<J>
 
             // Add event handlers
             if (!Strings.isNullOrEmpty(showEvent)) {
-                addAttribute("wa-show", showEvent);
+                addAttribute("(wa-show)", showEvent);
             }
             if (!Strings.isNullOrEmpty(afterShowEvent)) {
-                addAttribute("wa-after-show", afterShowEvent);
+                addAttribute("(wa-after-show)", afterShowEvent);
             }
             if (!Strings.isNullOrEmpty(hideEvent)) {
-                addAttribute("wa-hide", hideEvent);
+                addAttribute("(wa-hide)", hideEvent);
             }
             if (!Strings.isNullOrEmpty(afterHideEvent)) {
-                addAttribute("wa-after-hide", afterHideEvent);
+                addAttribute("(wa-after-hide)", afterHideEvent);
             }
             if (!Strings.isNullOrEmpty(selectEvent)) {
-                addAttribute("wa-select", selectEvent);
+                addAttribute("(wa-select)", selectEvent);
             }
         }
         super.init();

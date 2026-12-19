@@ -111,6 +111,7 @@ public class WaPopover<J extends WaPopover<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J setForElement(String forElement) {
+        removeAttribute("[anchor]");
         this.forElement = forElement;
         return WaTemplate.attribute(this, "for", Strings.emptyToNull(forElement));
     }

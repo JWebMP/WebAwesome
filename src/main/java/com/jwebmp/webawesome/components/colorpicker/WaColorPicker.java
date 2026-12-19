@@ -536,6 +536,7 @@ public class WaColorPicker<J extends WaColorPicker<J>> extends DivSimple<J>
     @Override
     @SuppressWarnings("unchecked")
     public J bind(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }

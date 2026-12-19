@@ -22,11 +22,11 @@ public class WaCodeHighlighter<J extends WaCodeHighlighter<J>> extends WaElement
     }
 
     public J setWithoutCopy(Boolean value) {
-        return booleanAttribute("without-copy", value);
+        return reflectedInput("without-copy", "withoutCopy", value);
     }
 
     public J setWithoutDedent(Boolean value) {
-        return booleanAttribute("without-dedent", value);
+        return reflectedInput("without-dedent", "withoutDedent", value);
     }
 
     public J setWrap(Boolean value) {

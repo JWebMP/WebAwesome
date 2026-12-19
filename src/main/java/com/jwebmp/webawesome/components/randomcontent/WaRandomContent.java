@@ -274,7 +274,7 @@ public class WaRandomContent<J extends WaRandomContent<J>> extends DivSimple<J> 
                 addStyle("--animation-translate", animationTranslate);
             }
             if (!Strings.isNullOrEmpty(contentChangeEvent)) {
-                addAttribute(EVENT_CONTENT_CHANGE, contentChangeEvent);
+                addAttribute("(" + EVENT_CONTENT_CHANGE + ")", contentChangeEvent);
             }
         }
         super.init();

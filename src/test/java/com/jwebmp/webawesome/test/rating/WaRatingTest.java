@@ -158,7 +158,7 @@ public class WaRatingTest {
                 .toString(true);
         System.out.println(s2);
 
-        assertTrue(s2.contains("color=\"#ff6b6b\""));
+        assertTrue(s2.contains("--symbol-color-active:#ff6b6b"));
         assertTrue(s2.contains("style="));
         assertTrue(s2.contains("font-size:24px"));
         assertTrue(s2.contains("background-color:#f8f9fa"));

@@ -493,6 +493,7 @@ public class WaTimeInput<J extends WaTimeInput<J>> extends DivSimple<J>
 
     @Override
     public J bind(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         return addAttribute("[(ngModel)]", variableName);
     }
 
@@ -587,34 +588,34 @@ public class WaTimeInput<J extends WaTimeInput<J>> extends DivSimple<J>
 
             // Events
             if (!Strings.isNullOrEmpty(inputEvent)) {
-                addAttribute("input", inputEvent);
+                addAttribute("(input)", inputEvent);
             }
             if (!Strings.isNullOrEmpty(changeEvent)) {
-                addAttribute("change", changeEvent);
+                addAttribute("(change)", changeEvent);
             }
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("focus", focusEvent);
+                addAttribute("(focus)", focusEvent);
             }
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("blur", blurEvent);
+                addAttribute("(blur)", blurEvent);
             }
             if (!Strings.isNullOrEmpty(clearEvent)) {
-                addAttribute("wa-clear", clearEvent);
+                addAttribute("(wa-clear)", clearEvent);
             }
             if (!Strings.isNullOrEmpty(showEvent)) {
-                addAttribute("wa-show", showEvent);
+                addAttribute("(wa-show)", showEvent);
             }
             if (!Strings.isNullOrEmpty(afterShowEvent)) {
-                addAttribute("wa-after-show", afterShowEvent);
+                addAttribute("(wa-after-show)", afterShowEvent);
             }
             if (!Strings.isNullOrEmpty(hideEvent)) {
-                addAttribute("wa-hide", hideEvent);
+                addAttribute("(wa-hide)", hideEvent);
             }
             if (!Strings.isNullOrEmpty(afterHideEvent)) {
-                addAttribute("wa-after-hide", afterHideEvent);
+                addAttribute("(wa-after-hide)", afterHideEvent);
             }
             if (!Strings.isNullOrEmpty(invalidEvent)) {
-                addAttribute("wa-invalid", invalidEvent);
+                addAttribute("(wa-invalid)", invalidEvent);
             }
 
             // Slots

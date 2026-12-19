@@ -82,7 +82,7 @@ public class WaTooltipTest {
         System.out.println(s);
 
         assertEquals(
-                "<wa-tooltip for=\"tooltip-delays\" hide-delay=\"1000\" show-delay=\"500\">Custom show and hide delays</wa-tooltip>",
+                "<wa-tooltip [hideDelay]=\"1000\" [showDelay]=\"500\" for=\"tooltip-delays\" hide-delay=\"1000\" show-delay=\"500\">Custom show and hide delays</wa-tooltip>",
                 s);
     }
 
@@ -141,7 +141,7 @@ public class WaTooltipTest {
         System.out.println(s);
 
         assertEquals(
-                "<wa-tooltip (waAfterHide)=\"handleAfterHide($event)\" (waAfterShow)=\"handleAfterShow($event)\" (waHide)=\"handleHide($event)\" (waShow)=\"handleShow($event)\" [disabled]=\"isDisabled\" [distance]=\"tooltipDistance\" [for]=\"targetId\" [hide-delay]=\"hideDelayValue\" [open]=\"isTooltipOpen\" [placement]=\"tooltipPlacement\" [show-delay]=\"showDelayValue\" [skidding]=\"tooltipSkidding\" [style.--background-color]=\"bgColor\" [style.--border-radius]=\"borderRadius\" [style.--max-width]=\"maxWidth\" [style.--padding]=\"padding\" [trigger]=\"triggerMethod\">Tooltip with bindings</wa-tooltip>",
+                "<wa-tooltip (waAfterHide)=\"handleAfterHide($event)\" (waAfterShow)=\"handleAfterShow($event)\" (waHide)=\"handleHide($event)\" (waShow)=\"handleShow($event)\" [disabled]=\"isDisabled\" [distance]=\"tooltipDistance\" [for]=\"targetId\" [hideDelay]=\"hideDelayValue\" [open]=\"isTooltipOpen\" [placement]=\"tooltipPlacement\" [showDelay]=\"showDelayValue\" [skidding]=\"tooltipSkidding\" [style.--background-color]=\"bgColor\" [style.--border-radius]=\"borderRadius\" [style.--max-width]=\"maxWidth\" [style.--padding]=\"padding\" [trigger]=\"triggerMethod\">Tooltip with bindings</wa-tooltip>",
                 s);
     }
 }

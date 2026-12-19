@@ -27,7 +27,7 @@ import lombok.Getter;
  * - `caret`: Adds a caret indicator on the button for dropdowns.
  * - `disabled`: Marks the button as disabled, preventing user interaction.
  * - `loading`: Indicates a loading state on the button with a spinner.
- * - `prefix` & `suffix`: Components attached to the button as prefix or suffix, typically icons.
+ * - {@code prefix} and {@code suffix}: Components attached to the button as prefix or suffix, typically icons.
  * - `text`: Text content displayed on the button.
  * - `type`: HTML button type such as submit, reset, or button.
  * - `formId`: Links this button with a specific form by ID.
@@ -344,13 +344,13 @@ public class WaButton<J extends WaButton<J>> extends DivSimple<J>
 
             // Add event handlers if specified
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("wa-blur", blurEvent);
+                addAttribute("(wa-blur)", blurEvent);
             }
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("wa-focus", focusEvent);
+                addAttribute("(wa-focus)", focusEvent);
             }
             if (!Strings.isNullOrEmpty(invalidEvent)) {
-                addAttribute("wa-invalid", invalidEvent);
+                addAttribute("(wa-invalid)", invalidEvent);
             }
         }
         super.init();

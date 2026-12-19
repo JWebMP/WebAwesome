@@ -74,8 +74,8 @@ public class WaQRCodeTest {
 
         assertTrue(html.contains("<wa-qr-code"));
         assertTrue(html.contains("value=\"https://example.com\""));
-        assertTrue(html.contains("focus=\"onFocus()\""));
-        assertTrue(html.contains("blur=\"onBlur()\""));
+        assertTrue(html.contains("(focus)=\"onFocus()\""));
+        assertTrue(html.contains("(blur)=\"onBlur()\""));
     }
 
     @Test

@@ -81,8 +81,8 @@ public class WaProgressBarTest {
 
         assertTrue(html.contains("<wa-progress-bar"));
         assertTrue(html.contains("value=\"80\""));
-        assertTrue(html.contains("focus=\"onFocus()\""));
-        assertTrue(html.contains("blur=\"onBlur()\""));
+        assertTrue(html.contains("(focus)=\"onFocus()\""));
+        assertTrue(html.contains("(blur)=\"onBlur()\""));
     }
 
     @Test

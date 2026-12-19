@@ -241,10 +241,10 @@ public class WaProgressRing<J extends WaProgressRing<J>> extends DivSimple<J>
                 addStyle("--indicator-transition-duration", indicatorTransitionDuration);
             }
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("focus", focusEvent);
+                addAttribute("(focus)", focusEvent);
             }
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("blur", blurEvent);
+                addAttribute("(blur)", blurEvent);
             }
             if (prefix != null) {
                 prefix.asAttributeBase().addAttribute("slot", "prefix");

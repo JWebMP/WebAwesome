@@ -31,11 +31,11 @@ public class WaCounter<J extends WaCounter<J>> extends WaElement<J> {
     }
 
     public J setLargestUnit(CounterUnit value) {
-        return attribute("largest-unit", value);
+        return reflectedInput("largest-unit", "largestUnit", value);
     }
 
     public J setSmallestUnit(CounterUnit value) {
-        return attribute("smallest-unit", value);
+        return reflectedInput("smallest-unit", "smallestUnit", value);
     }
 
     public J setFormat(CounterFormat value) {
@@ -43,7 +43,7 @@ public class WaCounter<J extends WaCounter<J>> extends WaElement<J> {
     }
 
     public J setWithoutLabels(Boolean value) {
-        return booleanAttribute("without-labels", value);
+        return reflectedInput("without-labels", "withoutLabels", value);
     }
 
     public J setDelimiter(String value) {

@@ -33,9 +33,9 @@ public class WaImageCompareTest {
         System.out.println(html);
 
         assertTrue(html.contains("position=\"35\""));
-        assertTrue(html.contains("disabled"));
+        assertTrue(html.contains("inert"));
         assertTrue(html.contains("slot=\"handle\""));
         assertTrue(html.contains("[position]=\"pos\""));
-        assertTrue(html.contains("[disabled]=\"isDisabled\""));
+        assertTrue(html.contains("[attr.inert]=\"(isDisabled) ? '' : null\""));
     }
 }

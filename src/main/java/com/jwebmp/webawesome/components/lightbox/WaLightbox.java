@@ -27,19 +27,19 @@ public class WaLightbox<J extends WaLightbox<J>> extends WaElement<J> {
     }
 
     public J setWithThumbnails(Boolean value) {
-        return booleanAttribute("with-thumbnails", value);
+        return reflectedInput("with-thumbnails", "withThumbnails", value);
     }
 
     public J setWithoutNavigation(Boolean value) {
-        return booleanAttribute("without-navigation", value);
+        return reflectedInput("without-navigation", "withoutNavigation", value);
     }
 
     public J setWithoutCounter(Boolean value) {
-        return booleanAttribute("without-counter", value);
+        return reflectedInput("without-counter", "withoutCounter", value);
     }
 
     public J setWithoutZoom(Boolean value) {
-        return booleanAttribute("without-zoom", value);
+        return reflectedInput("without-zoom", "withoutZoom", value);
     }
 
     public J setOpen(Boolean value) {
@@ -170,4 +170,13 @@ public class WaLightbox<J extends WaLightbox<J>> extends WaElement<J> {
     public String currentItem() {
         return clientElement() + ".currentItem";
     }
+
+    public J bindTwoWayOpen(String model) { return attribute("[(open)]", model); }
+    public J bindTwoWayIndex(String model) { return attribute("[(index)]", model); }
+    public J onOpenChange(String handler) { return event("openChange", handler); }
+    public J onIndexChange(String handler) { return event("indexChange", handler); }
+
+    /** Use element references in the browser or project the IDs before sending to Java. */
+    public record ItemChange<T>(int index, int previousIndex, T item, T previousItem) {}
+    public record Hide<T>(T source) {}
 }

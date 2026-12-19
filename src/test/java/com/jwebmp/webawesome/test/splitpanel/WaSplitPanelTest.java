@@ -179,7 +179,7 @@ public class WaSplitPanelTest {
         assertTrue(s.contains("[vertical]=\"isVertical\""));
         assertTrue(s.contains("[primary]=\"primaryPanel\""));
         assertTrue(s.contains("[snap]=\"snapPositions\""));
-        assertTrue(s.contains("[snap-threshold]=\"threshold\""));
+        assertTrue(s.contains("[snapThreshold]=\"threshold\""));
         assertTrue(s.contains("[disabled]=\"isPanelDisabled\""));
         assertTrue(s.contains("[style.--divider-color]=\"dividerColorValue\""));
         assertTrue(s.contains("[style.--divider-width]=\"dividerWidthValue\""));

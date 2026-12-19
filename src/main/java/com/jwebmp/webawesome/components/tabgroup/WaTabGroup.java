@@ -227,6 +227,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindActive(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }
@@ -263,7 +264,7 @@ public class WaTabGroup<J extends WaTabGroup<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindNoScrollControls(String variableName) {
-        addAttribute("[no-scroll-controls]", variableName);
+        addAttribute("[withoutScrollControls]", variableName);
         return (J) this;
     }
 

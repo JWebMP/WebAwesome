@@ -11,31 +11,26 @@ const OPTIONS = { jwScript: false, extraRoutes: { '/favicon.ico': (req, res) => 
 test.after(closeBrowser);
 
 /**
- * Attributes a setter renders that the Web Awesome 3.15 element does not have (checked against the live element and the
+ * Attributes a setter renders that the Web Awesome 3.16 element does not have (checked against the live element and the
  * package's own custom-elements manifest). Each is a known gap in the wrapper, kept here so a NEW mismatch fails the build and
  * a fixed one has to be removed from the list. Format: "Component.setter attribute".
  */
 const KNOWN_STALE_ATTRIBUTES = [
-  'WaAccordionItem.<baseline> appearance', 'WaAccordionItem.<baseline> heading-level', 'WaAccordionItem.<baseline> icon-placement',
   'WaButtonGroup.setSize size', 'WaButtonGroup.setVariant variant',
   'WaCard.setSize size',
   'WaDialog.setDialogHeaderDenyClose dialog-deny-close', 'WaDialog.setScrolling scrolling',
   'WaDrawer.setDialogHeaderDenyClose drawer-deny-close', 'WaDrawer.setScrolling scrolling',
   'WaDropDown.setDisabled disabled', 'WaDropDown.setHoist hoist', 'WaDropDown.setStayOpenOnSelect stay-open-on-select',
   'WaDropDown.setSync sync', 'WaDropDown.setValue value',
-  'WaDropdownItem.<baseline> size', 'WaDropdownItem.setSubmenuOpen submenu-open',
-  'WaImageCompare.setDisabled disabled',
+  'WaDropdownItem.setSubmenuOpen submenu-open',
   'WaPagination.setSize size',
   'WaPopup.setStrategy strategy',
-  'WaProgressBar.setMax max',
   'WaRadio.setAsPill as-pill', 'WaRadio.setWithEnd with-end', 'WaRadio.setWithStart with-start',
   'WaRange.setRequired required',
-  'WaRating.setColor color',
   'WaSplitButton.setDisabled disabled', 'WaSplitButton.setHoist hoist', 'WaSplitButton.setStayOpenOnSelect stay-open-on-select',
   'WaSplitButton.setSync sync', 'WaSplitButton.setValue value',
-  'WaTagInput.setInputValue input-value',
   'WaTooltip.setHoist hoist',
-  'WaZoomableFrame.setDisabled disabled', 'WaZoomableFrame.setMaxZoom max-zoom', 'WaZoomableFrame.setMinZoom min-zoom',
+  'WaZoomableFrame.setMaxZoom max-zoom', 'WaZoomableFrame.setMinZoom min-zoom',
   'WaZoomableFrame.setPanX pan-x', 'WaZoomableFrame.setPanY pan-y',
 ].sort();
 
@@ -49,23 +44,26 @@ async function harvest(f) {
   }
   const tags = await f.page.evaluate(() => [...new Set([...document.querySelectorAll('[data-wa-setter]')].map((e) => e.localName))].filter((t) => t.includes('-')));
   await f.page.waitForFunction((ts) => ts.every((t) => customElements.get(t)), tags, { timeout: 30000 });
-  const rendered = await f.page.evaluate((byTag) => {
+  const { html } = readFixture(dir, 'webawesome-setters');
+  const rendered = await f.page.evaluate(({byTag, html}) => {
+    // Hydration reflects internal carousel state. Compare authored markup before that mutation.
+    const authored = new DOMParser().parseFromString(html, 'text/html');
     const GLOBAL = new Set(['id', 'class', 'style', 'slot', 'hidden', 'title', 'lang', 'dir', 'tabindex', 'role', 'part', 'draggable',
       'translate', 'contenteditable', 'inert', 'popover', 'autofocus', 'spellcheck', 'nonce', 'is']);
     const out = [];
-    for (const e of document.querySelectorAll('[data-wa-setter]')) {
+    for (const e of authored.querySelectorAll('[data-wa-setter]')) {
       if (!e.localName.includes('-')) continue; // Angular directive attributes on plain elements
       const C = customElements.get(e.localName); const m = byTag[e.localName];
       for (const a of e.getAttributeNames()) {
         if (a === 'data-wa-setter' || GLOBAL.has(a) || a.startsWith('data-') || a.startsWith('aria-') || /^[\[\(#*@]/.test(a)) continue;
         if (a === 'form' && C && C.formAssociated) continue; // form-associated custom elements take the form attribute
-        if (a === 'formcontrolname') continue; // Angular reactive forms directive
+        if (a === 'formcontrolname' || a === 'ngmodel') continue; // Angular reactive forms directive
         if (m && m.attrs.includes(a)) continue;
         out.push({ setter: e.dataset.waSetter, tag: e.localName, attr: a });
       }
     }
     return out;
-  }, byTag);
+  }, {byTag, html});
   // attributes a component renders by default are reported once, against its <baseline>, not against every setter
   const baselineAttrs = new Set(rendered.filter((r) => r.setter.endsWith('.<baseline>')).map((r) => r.setter.split('.')[0] + ' ' + r.attr));
   const reported = rendered.filter((r) => r.setter.endsWith('.<baseline>') || !baselineAttrs.has(r.setter.split('.')[0] + ' ' + r.attr));
@@ -85,7 +83,7 @@ test('every component the plugin wraps renders a tag that Web Awesome defines as
   } finally { await f.close(); }
 });
 
-test('the attributes every setter renders exist on the Web Awesome 3.15 element (known gaps are pinned)', async () => {
+test('the attributes every setter renders exist on the Web Awesome 3.16 element (known gaps are pinned)', async () => {
   const f = await openFixture(dir, 'webawesome-setters', OPTIONS);
   try {
     const { rendered } = await harvest(f);
@@ -115,17 +113,16 @@ test('the setters that were renamed for Web Awesome 3 render the attribute the e
     for (const [tag, attr] of [['wa-input', 'with-clear'], ['wa-select', 'with-clear'], ['wa-number-input', 'without-steppers'],
       ['wa-color-picker', 'without-format-toggle'], ['wa-tab-group', 'without-scroll-controls'], ['wa-card', 'with-media'],
       ['wa-badge', 'attention'], ['wa-divider', 'orientation']]) {
-      assert.ok(byTag[tag].attrs.includes(attr), `${tag} has no ${attr} attribute in Web Awesome 3.15`);
+      assert.ok(byTag[tag].attrs.includes(attr), `${tag} has no ${attr} attribute in Web Awesome 3.16`);
     }
   } finally { await f.close(); }
 });
 
-test('event setters render the event name as a plain attribute, which is not a binding (known gap, pinned)', async () => {
+test('event setters never render inert event attributes', async () => {
   const f = await openFixture(dir, 'webawesome-setters', OPTIONS);
   try {
     const { rendered } = await harvest(f);
     const events = [...new Set(rendered.filter((r) => isEventName(r.attr)).map((r) => r.setter))];
-    // plain attribute "wa-show=handler" does not subscribe to anything on the element: pin how many setters are affected
-    assert.equal(events.length, 59, 'the number of setters that render an event name as a plain attribute changed: ' + events.length);
+    assert.deepEqual(events, []);
   } finally { await f.close(); }
 });

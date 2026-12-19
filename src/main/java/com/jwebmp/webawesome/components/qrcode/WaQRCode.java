@@ -1,5 +1,7 @@
 package com.jwebmp.webawesome.components.qrcode;
 
+import com.jwebmp.webawesome.components.WaTemplate;
+
 import com.google.common.base.Strings;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
@@ -226,10 +228,10 @@ public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J> {
                 addAttribute("label", label);
             }
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("focus", focusEvent);
+                addAttribute("(focus)", focusEvent);
             }
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("blur", blurEvent);
+                addAttribute("(blur)", blurEvent);
             }
             if (prefix != null) {
                 prefix.asAttributeBase().addAttribute("slot", "prefix");
@@ -245,5 +247,35 @@ public class WaQRCode<J extends WaQRCode<J>> extends DivSimple<J> {
         addAttribute("[value]", variableName);
         addAttribute("(valueChange)", variableName + " = $event");
         return (J) this;
+    }
+
+    public J setImage(String value) {
+        WaTemplate.attribute(this, "image", value);
+        return bindImage(value == null ? null : WaTemplate.literal(value));
+    }
+
+    public J bindImage(String expression) {
+        return WaTemplate.binding(this, "image", expression);
+    }
+
+    public J setImageBackground(String value) {
+        WaTemplate.attribute(this, "image-background", value);
+        return bindImageBackground(value == null ? null : WaTemplate.literal(value));
+    }
+
+    public J bindImageBackground(String expression) {
+        return WaTemplate.binding(this, "imageBackground", expression);
+    }
+
+    public J setImageCoverage(Double value) {
+        if (value != null && (!Double.isFinite(value) || value < 0 || value > 1)) {
+            throw new IllegalArgumentException("Image coverage must be between 0 and 1");
+        }
+        WaTemplate.attribute(this, "image-coverage", value);
+        return bindImageCoverage(value == null ? null : value.toString());
+    }
+
+    public J bindImageCoverage(String expression) {
+        return WaTemplate.binding(this, "imageCoverage", expression);
     }
 }

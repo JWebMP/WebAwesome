@@ -68,7 +68,7 @@ public class WaImageCompare<J extends WaImageCompare<J>> extends DivSimple<J> {
                 addAttribute("position", position);
             }
             if (Boolean.TRUE.equals(disabled)) {
-                addAttribute("disabled", "");
+                addAttribute("inert", "");
             }
             if (before != null) {
                 before.asAttributeBase().addAttribute("slot", "before");
@@ -95,7 +95,7 @@ public class WaImageCompare<J extends WaImageCompare<J>> extends DivSimple<J> {
 
     @SuppressWarnings("unchecked")
     public J bindDisabled(String variable) {
-        addAttribute("[disabled]", variable);
+        addAttribute("[attr.inert]", "(" + variable + ") ? '' : null");
         return (J) this;
     }
 }

@@ -331,19 +331,19 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
 
             // Add event handlers if specified
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("blur", blurEvent);
+                addAttribute("(blur)", blurEvent);
             }
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("focus", focusEvent);
+                addAttribute("(focus)", focusEvent);
             }
             if (!Strings.isNullOrEmpty(inputEvent)) {
-                addAttribute("input", inputEvent);
+                addAttribute("(input)", inputEvent);
             }
             if (!Strings.isNullOrEmpty(changeEvent)) {
-                addAttribute("change", changeEvent);
+                addAttribute("(change)", changeEvent);
             }
             if (!Strings.isNullOrEmpty(invalidEvent)) {
-                addAttribute("wa-invalid", invalidEvent);
+                addAttribute("(wa-invalid)", invalidEvent);
             }
         }
         super.init();
@@ -359,6 +359,7 @@ public class WaRadioGroup<J extends WaRadioGroup<J>> extends DivSimple<J>
     @Override
     @SuppressWarnings("unchecked")
     public J bind(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }

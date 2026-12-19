@@ -204,10 +204,10 @@ public class WaDetailsTest {
 
         assertTrue(s.contains("<wa-details"));
         assertTrue(s.contains("summary=\"Summary Text\""));
-        assertTrue(s.contains("wa-show=\"onShow()\""));
-        assertTrue(s.contains("wa-after-show=\"onAfterShow()\""));
-        assertTrue(s.contains("wa-hide=\"onHide()\""));
-        assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
+        assertTrue(s.contains("(wa-show)=\"onShow()\""));
+        assertTrue(s.contains("(wa-after-show)=\"onAfterShow()\""));
+        assertTrue(s.contains("(wa-hide)=\"onHide()\""));
+        assertTrue(s.contains("(wa-after-hide)=\"onAfterHide()\""));
         assertTrue(s.contains("This is the content of the details element."));
     }
 
@@ -248,10 +248,10 @@ public class WaDetailsTest {
         assertTrue(s.contains("open"));
         assertTrue(s.contains("icon-placement=\"start\""));
         assertTrue(s.contains("name=\"group-1\""));
-        assertTrue(s.contains("wa-show=\"onShow()\""));
-        assertTrue(s.contains("wa-after-show=\"onAfterShow()\""));
-        assertTrue(s.contains("wa-hide=\"onHide()\""));
-        assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
+        assertTrue(s.contains("(wa-show)=\"onShow()\""));
+        assertTrue(s.contains("(wa-after-show)=\"onAfterShow()\""));
+        assertTrue(s.contains("(wa-hide)=\"onHide()\""));
+        assertTrue(s.contains("(wa-after-hide)=\"onAfterHide()\""));
         assertTrue(s.contains("style="));
         assertTrue(s.contains("--display:block"));
         assertTrue(s.contains("--hide-duration:200ms"));

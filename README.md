@@ -7,6 +7,8 @@ WebAwesome brings the polished `angular-awesome` web component collection into t
 - **Modular extensibility** – A single Maven module (`com.jwebmp.webawesome`) exports the component packages, registers `IPageConfigurator` services, and exposes `TypescriptIndexPageConfigurator` so other plugins can reuse the assets.
 - **Testable markup** – Java Micro Harness tests rely on `jwebmp-testlib` to assert rendered HTML and attributes, keeping the wrappers aligned with the WebAwesome semantics.
 
+[Read the 3.16 verification report](docs/verification-3.16.md)
+
 ## Getting started
 Add the plugin dependency inherited from the main JWebMP BOM and ship the assets via the `WebAwesomePageConfigurator`. Include the dependency in your build:
 
@@ -17,21 +19,23 @@ Add the plugin dependency inherited from the main JWebMP BOM and ship the assets
 </dependency>
 ```
 
-The configurator adds `angular-awesome@3.15.0` to generated Angular apps. Choose a Web Awesome 3.15.0 runtime for the browser.
+The configurator adds `angular-awesome@3.16.0` to generated Angular apps. Choose a Web Awesome 3.16.0 runtime for the browser.
 
 - **Public CDN** — call `WebAwesomePageConfigurator.setUseCdn(true)` to emit the versioned public loader and stylesheet.
-- **Self-hosted** — install or pack `@awesome.me/webawesome@3.15.0` and serve the full `dist-cdn/` contents. Set `WebAwesomePageConfigurator.setBasePath("/assets/webawesome/")`. Keep chunks, styles, and `assets/grammars/` with the loader. Set the theme and palette paths and body classes as needed, or link your app’s stylesheet separately.
+- **Self-hosted** — install or pack `@awesome.me/webawesome@3.16.0` and serve the full `dist-cdn/` contents. Set `WebAwesomePageConfigurator.setBasePath("/assets/webawesome/")`. Keep chunks, styles, and `assets/grammars/` with the loader. Set the theme and palette paths and body classes as needed, or link your app’s stylesheet separately.
 - **Web Awesome kit** — call `setWaKitCode` and select the runtime version in the kit configuration. Kits and explicit base paths take precedence over the public CDN. The default loader path remains relative to the page when no kit, base path, or public CDN is configured.
 
 Set application-wide Font Awesome defaults with `setFaFamily` and `setFaVariant`, or with `data-fa-family` and `data-fa-variant` on the page. [Web Awesome installation](https://webawesome.com/docs/)
 
-## Web Awesome 3.15 components
+## Web Awesome 3.16.0
+
+Use WaAmbiance to derive colours from an image and WaTimeline with WaTimelineItem to display an ordered history. See the [99-tag matrix](docs/compatibility-3.16.md) and [Java examples and migration notes](docs/webawesome-3.16-examples.md).
 
 Use `WaCodeHighlighter` for literal or model-bound source, `WaCounter` for elapsed time and countdowns, `WaLightbox` with `WaLightboxItem` for galleries, and `WaNumberTicker` for animated numbers. See the [Java examples](docs/webawesome-3.15-examples.md) and [migration rules](rules/generative/frontend/jwebmp/webawesome/webawesome-3.15.rules.md).
 
 ## Documentation
 - Architecture diagrams: `docs/architecture/README.md`
-- Change log: `CHANGELOG.md` (tracks Web Awesome **3.15.0**)
+- Change log: `CHANGELOG.md` (tracks Web Awesome **3.16.0**)
 
 ## Building & testing
 - Requires JDK 25+ and Maven.

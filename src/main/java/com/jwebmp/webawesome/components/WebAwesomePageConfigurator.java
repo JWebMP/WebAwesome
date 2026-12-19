@@ -34,7 +34,7 @@ import lombok.Setter;
 public class WebAwesomePageConfigurator
         implements IPageConfigurator<WebAwesomePageConfigurator>,
                 TypescriptIndexPageConfigurator<WebAwesomePageConfigurator> {
-    public static final String WEB_AWESOME_VERSION = "3.15.0";
+    public static final String WEB_AWESOME_VERSION = "3.16.0";
     private static final String CDN_BASE = "https://ka-f.webawesome.com/webawesome@" + WEB_AWESOME_VERSION + "/";
 
     /** Uses the versioned public CDN when no explicit asset path or Web Awesome kit is configured. */

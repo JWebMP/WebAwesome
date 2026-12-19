@@ -1,5 +1,7 @@
 package com.jwebmp.webawesome.components.tooltip;
 
+import com.jwebmp.webawesome.components.WaTemplate;
+
 import com.jwebmp.webawesome.components.BorderTokenCapable;
 import com.jwebmp.webawesome.components.ShadowTokenCapable;
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
@@ -107,7 +109,10 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J setForId(String forId) {
+        removeAttribute("[for]");
+        removeAttribute("for");
         this.forId = forId;
+        if (isInitialized()) return WaTemplate.attribute(this, "for", forId);
         return (J) this;
     }
 
@@ -303,6 +308,8 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
                 addAttribute("placement", placement.toString());
             }
             if (noArrow != null && noArrow) {
+                addAttribute("without-arrow", "");
+                addAttribute("[withoutArrow]", "true");
                 addStyle("--wa-tooltip-arrow-size", "0");
             }
             if (maxWidth != null) {
@@ -322,9 +329,11 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
             }
             if (showDelay != null) {
                 addAttribute("show-delay", showDelay.toString());
+                if (!getAttributes().containsKey("[showDelay]")) addAttribute("[showDelay]", showDelay.toString());
             }
             if (hideDelay != null) {
                 addAttribute("hide-delay", hideDelay.toString());
+                if (!getAttributes().containsKey("[hideDelay]")) addAttribute("[hideDelay]", hideDelay.toString());
             }
             if (disabled != null && disabled) {
                 addAttribute("disabled", "");
@@ -353,8 +362,8 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindForId(String variableName) {
-        addAttribute("[for]", variableName);
-        return (J) this;
+        setForId(null);
+        return WaTemplate.binding(this, "for", variableName);
     }
 
     /**
@@ -413,7 +422,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindShowDelay(String variableName) {
-        addAttribute("[show-delay]", variableName);
+        addAttribute("[showDelay]", variableName);
         return (J) this;
     }
 
@@ -425,7 +434,7 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindHideDelay(String variableName) {
-        addAttribute("[hide-delay]", variableName);
+        addAttribute("[hideDelay]", variableName);
         return (J) this;
     }
 
@@ -560,4 +569,12 @@ public class WaTooltip<J extends WaTooltip<J>> extends DivSimple<J>
         addAttribute("(waAfterHide)", handlerScript);
         return (J) this;
     }
+
+    /** Native tooltip anchors are Elements only. Use a popover for virtual coordinates. */
+    public String anchorExpression(String element) {
+        return WaTemplate.reference(this) + ".anchor = " + (element == null ? "null" : element);
+    }
+
+    public String showExpression() { return WaTemplate.call(this, "show"); }
+    public String hideExpression() { return WaTemplate.call(this, "hide"); }
 }

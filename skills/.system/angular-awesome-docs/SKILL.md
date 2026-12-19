@@ -92,7 +92,7 @@ This:
 
 Global badge in `docs/includes/template.html`:
 ```html
-<span class="version-badge">synced with Web Awesome 3.3.x</span>
+<span class="version-badge">synced with Web Awesome 3.16.0</span>
 ```
 Update when bumping the Web Awesome version alignment.
 

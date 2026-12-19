@@ -14,6 +14,7 @@ import com.jwebmp.webawesome.components.button.WaButton;
 import com.jwebmp.webawesome.components.icon.WaIcon;
 import lombok.Getter;
 import java.util.List;
+import com.jwebmp.core.base.angular.client.services.interfaces.AnnotationUtils;
 
 /**
  * The WaDialog component provides a modal dialog box.
@@ -314,9 +315,11 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
             }
             if (lightDismiss != null && lightDismiss) {
                 addAttribute("light-dismiss", "");
+                WaTemplate.binding(this, "lightDismiss", "true");
             }
             if (withoutHeader != null && withoutHeader) {
                 addAttribute("without-header", "");
+                WaTemplate.binding(this, "withoutHeader", "true");
             }
             if (scrolling != null && scrolling) {
                 addAttribute("scrolling", "");
@@ -327,9 +330,11 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
             }
             if (withFooterAttr != null && withFooterAttr) {
                 addAttribute("with-footer", "");
+                WaTemplate.binding(this, "withFooter", "true");
             }
             if (Boolean.TRUE.equals(withLabelAttr)) {
                 addAttribute("with-label", "");
+                WaTemplate.binding(this, "withLabel", "true");
             }
 
             // Apply CSS custom properties
@@ -420,6 +425,7 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
     public J withFooter(DivSimple<?> footer) {
         footer.addAttribute("slot", "footer");
         addAttribute("with-footer", "");
+        WaTemplate.binding(this, "withFooter", "true");
         addClass("dialog-footer");
         add(footer);
         return (J) this;
@@ -466,5 +472,24 @@ public class WaDialog<J extends WaDialog<J>> extends DivSimple<J>
     /** Binds the directive's backdropColor input to an Angular expression. */
     public J bindBackdropColor(String expression) {
         return WaTemplate.binding(this, "backdropColor", expression);
+    }
+
+    public J bindTwoWayOpen(String model) { return WaTemplate.attribute(this, "[(open)]", model); }
+    public J onShow(String handler) { return WaTemplate.attribute(this, "(waShow)", handler); }
+    public J onAfterShow(String handler) { return WaTemplate.attribute(this, "(waAfterShow)", handler); }
+    public J onHide(String handler) { return WaTemplate.attribute(this, "(waHide)", handler); }
+    public J onAfterHide(String handler) { return WaTemplate.attribute(this, "(waAfterHide)", handler); }
+
+    /** Instantiate this template only while the dialog is visible. */
+    public J addLazyContent(DivSimple<?> content) {
+        addConfiguration(AnnotationUtils.getNgImportReference("WaDialogContent", "angular-awesome"));
+        addConfiguration(AnnotationUtils.getNgImportModule("WaDialogContent"));
+        var template = new DivSimple<>().setTag("ng-template").addAttribute("waDialogContent", "");
+        template.add(content);
+        return add(template);
+    }
+
+    public J setBackdropFilter(String value) {
+        return WaTemplate.binding(this, "style.--backdrop-filter", value == null ? null : WaTemplate.literal(value));
     }
 }

@@ -135,7 +135,7 @@ class WebAwesome314Test {
     void configuratorOwnsAngularDependency() {
         var dependency = WebAwesomePageConfigurator.class.getAnnotation(TsDependency.class);
         assertEquals("angular-awesome", dependency.value());
-        assertEquals("3.15.0", dependency.version());
+        assertEquals("3.16.0", dependency.version());
     }
 
     private static void assertImport(Class<?> type, String expected) {

@@ -61,7 +61,7 @@ public class WaSkeletonTest {
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("[attrs.effect]=\"selectedEffect\""));
+        assertTrue(s.contains("[effect]=\"selectedEffect\""));
         assertTrue(s.contains("[style.--color]=\"skeletonColor\""));
         assertTrue(s.contains("[style.--sheen-color]=\"sheenColor\""));
         assertTrue(s.contains("[style.--border-radius]=\"borderRadiusValue + 'px'\""));

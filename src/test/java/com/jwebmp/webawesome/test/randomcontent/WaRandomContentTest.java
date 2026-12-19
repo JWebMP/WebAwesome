@@ -101,7 +101,7 @@ public class WaRandomContentTest {
                 .toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-random-content wa-content-change=\"onContentChange()\"></wa-random-content>", s);
+        assertEquals("<wa-random-content (wa-content-change)=\"onContentChange()\"></wa-random-content>", s);
         assertEquals("wa-content-change", WaRandomContent.EVENT_CONTENT_CHANGE);
     }
 

@@ -536,16 +536,16 @@ public class WaDetails<J extends WaDetails<J>> extends DivSimple<J>
             }
             // Add event handlers
             if (!Strings.isNullOrEmpty(showEvent)) {
-                addAttribute("wa-show", showEvent);
+                addAttribute("(wa-show)", showEvent);
             }
             if (!Strings.isNullOrEmpty(afterShowEvent)) {
-                addAttribute("wa-after-show", afterShowEvent);
+                addAttribute("(wa-after-show)", afterShowEvent);
             }
             if (!Strings.isNullOrEmpty(hideEvent)) {
-                addAttribute("wa-hide", hideEvent);
+                addAttribute("(wa-hide)", hideEvent);
             }
             if (!Strings.isNullOrEmpty(afterHideEvent)) {
-                addAttribute("wa-after-hide", afterHideEvent);
+                addAttribute("(wa-after-hide)", afterHideEvent);
             }
         }
         super.init();

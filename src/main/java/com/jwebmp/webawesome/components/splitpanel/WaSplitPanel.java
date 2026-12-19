@@ -391,7 +391,7 @@ public class WaSplitPanel<J extends WaSplitPanel<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindPositionInPixels(String variableName) {
-        addAttribute("[position-in-pixels]", variableName);
+        addAttribute("[positionInPixels]", variableName);
         return (J) this;
     }
 
@@ -441,7 +441,7 @@ public class WaSplitPanel<J extends WaSplitPanel<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindSnapThreshold(String variableName) {
-        addAttribute("[snap-threshold]", variableName);
+        addAttribute("[snapThreshold]", variableName);
         return (J) this;
     }
 

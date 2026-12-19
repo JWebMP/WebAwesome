@@ -214,13 +214,13 @@ class WaPageTest {
 
         // Verify attributes are set correctly
         assertEquals(
-                "breakpointVar", waPage.getAttributes().get("[mobile-breakpoint]"), "Mobile breakpoint binding failed");
-        assertEquals("navOpenVar", waPage.getAttributes().get("[nav-open]"), "Nav open binding failed");
+                "breakpointVar", waPage.getAttributes().get("[mobileBreakpoint]"), "Mobile breakpoint binding failed");
+        assertEquals("navOpenVar", waPage.getAttributes().get("[navOpen]"), "Nav open binding failed");
         assertEquals(
                 "disableStickyVar", waPage.getAttributes().get("[disableSticky]"), "Disable sticky binding failed");
         assertEquals(
                 "placementVar",
-                waPage.getAttributes().get("[navigation-placement]"),
+                waPage.getAttributes().get("[navigationPlacement]"),
                 "Navigation placement binding failed");
 
         // Verify style bindings are set correctly
@@ -244,14 +244,14 @@ class WaPageTest {
         // Verify the HTML output contains all the binding attributes
         String html = waPage.toString(true);
         assertTrue(
-                html.contains("[mobile-breakpoint]=\"breakpointVar\""),
+                html.contains("[mobileBreakpoint]=\"breakpointVar\""),
                 "HTML should contain the mobile-breakpoint binding");
-        assertTrue(html.contains("[nav-open]=\"navOpenVar\""), "HTML should contain the nav-open binding");
+        assertTrue(html.contains("[navOpen]=\"navOpenVar\""), "HTML should contain the nav-open binding");
         assertTrue(
                 html.contains("[disableSticky]=\"disableStickyVar\""),
                 "HTML should contain the disable-sticky binding");
         assertTrue(
-                html.contains("[navigation-placement]=\"placementVar\""),
+                html.contains("[navigationPlacement]=\"placementVar\""),
                 "HTML should contain the navigation-placement binding");
 
         // Verify style bindings in HTML
@@ -285,21 +285,21 @@ class WaPageTest {
         // Test showNavigation method
         waPage.showNavigation();
         assertTrue(waPage.isNavOpen(), "Nav should be open after showNavigation");
-        assertEquals("true", waPage.getAttributes().get("nav-open"), "nav-open attribute should be true");
+        assertEquals(true, waPage.getAttributes().containsKey("nav-open"));
 
         // Test hideNavigation method
         waPage.hideNavigation();
         assertFalse(waPage.isNavOpen(), "Nav should be closed after hideNavigation");
-        assertEquals("false", waPage.getAttributes().get("nav-open"), "nav-open attribute should be false");
+        assertEquals(false, waPage.getAttributes().containsKey("nav-open"));
 
         // Test toggleNavigation method
         waPage.toggleNavigation();
         assertTrue(waPage.isNavOpen(), "Nav should be open after first toggle");
-        assertEquals("true", waPage.getAttributes().get("nav-open"), "nav-open attribute should be true");
+        assertEquals(true, waPage.getAttributes().containsKey("nav-open"));
 
         waPage.toggleNavigation();
         assertFalse(waPage.isNavOpen(), "Nav should be closed after second toggle");
-        assertEquals("false", waPage.getAttributes().get("nav-open"), "nav-open attribute should be false");
+        assertEquals(false, waPage.getAttributes().containsKey("nav-open"));
     }
 
     @Test

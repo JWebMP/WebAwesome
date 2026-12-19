@@ -290,16 +290,16 @@ public class WaSelectTest {
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("input=\"onInput($event)\""));
-        assertTrue(s.contains("change=\"onChange($event)\""));
-        assertTrue(s.contains("focus=\"onFocus()\""));
-        assertTrue(s.contains("blur=\"onBlur()\""));
-        assertTrue(s.contains("wa-clear=\"onClear()\""));
-        assertTrue(s.contains("wa-show=\"onShow()\""));
-        assertTrue(s.contains("wa-after-show=\"onAfterShow()\""));
-        assertTrue(s.contains("wa-hide=\"onHide()\""));
-        assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
-        assertTrue(s.contains("wa-invalid=\"onInvalid($event)\""));
+        assertTrue(s.contains("(input)=\"onInput($event)\""));
+        assertTrue(s.contains("(change)=\"onChange($event)\""));
+        assertTrue(s.contains("(focus)=\"onFocus()\""));
+        assertTrue(s.contains("(blur)=\"onBlur()\""));
+        assertTrue(s.contains("(wa-clear)=\"onClear()\""));
+        assertTrue(s.contains("(wa-show)=\"onShow()\""));
+        assertTrue(s.contains("(wa-after-show)=\"onAfterShow()\""));
+        assertTrue(s.contains("(wa-hide)=\"onHide()\""));
+        assertTrue(s.contains("(wa-after-hide)=\"onAfterHide()\""));
+        assertTrue(s.contains("(wa-invalid)=\"onInvalid($event)\""));
     }
 
     @Test

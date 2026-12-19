@@ -1,6 +1,7 @@
 package com.jwebmp.webawesome.components;
 
 import com.jwebmp.core.base.html.DivSimple;
+import com.jwebmp.core.base.angular.client.services.interfaces.AnnotationUtils;
 
 import java.nio.charset.StandardCharsets;
 import java.util.HexFormat;
@@ -60,5 +61,11 @@ public final class WaTemplate {
                 .replace("'", "&#39;")
                 .replace("<", "&lt;")
                 .replace(">", "&gt;");
+    }
+
+    /** Contribute forms imports only when an application actually uses ngModel. */
+    public static void forms(DivSimple<?> component) {
+        component.addConfiguration(AnnotationUtils.getNgImportReference("FormsModule", "@angular/forms"));
+        component.addConfiguration(AnnotationUtils.getNgImportModule("FormsModule"));
     }
 }

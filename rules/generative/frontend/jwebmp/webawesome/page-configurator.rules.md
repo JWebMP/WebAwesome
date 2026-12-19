@@ -21,6 +21,6 @@
 
 Implements `BreakpointCapable` for responsive layout.
 
-## Web Awesome 3.15.0 assets
+## Web Awesome 3.16.0 assets
 
-The generated Angular project requests `angular-awesome@3.15.0`. Enable `setUseCdn(true)` to use the versioned public loader and stylesheet when no base path or kit is set. For self-hosting, point `setBasePath` at the published 3.15.0 browser distribution and keep its chunks, styles, and assets together. Preserve the application’s theme and palette paths and body classes. With a Web Awesome kit, select the runtime version in the kit’s configuration. See [Web Awesome installation](https://webawesome.com/docs/).
+The generated Angular project requests `angular-awesome@3.16.0`. Enable `setUseCdn(true)` to use the versioned public loader and stylesheet when no base path or kit is set. For self-hosting, point `setBasePath` at the published 3.16.0 browser distribution and keep its chunks, styles, and assets together. Preserve the application’s theme and palette paths and body classes. With a Web Awesome kit, select the runtime version in the kit’s configuration. See [Web Awesome installation](https://webawesome.com/docs/).

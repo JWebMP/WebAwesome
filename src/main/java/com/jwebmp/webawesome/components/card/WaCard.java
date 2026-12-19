@@ -59,7 +59,7 @@ import lombok.Getter;
  * card.withImage(new Image("cat.jpg"));
  * card.withHeader("Cute Cat");
  * card.withText("This is a very adorable kitten that likes being inside cards.");
- * DivSimple<?> footer = new DivSimple<>();
+ * DivSimple&lt;?&gt; footer = new DivSimple&lt;&gt;();
  * footer.add(new WaButton("Adopt", Variant.Brand));
  * card.withFooter(footer);
  * </pre>

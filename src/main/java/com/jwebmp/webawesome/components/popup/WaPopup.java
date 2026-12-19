@@ -286,7 +286,7 @@ public class WaPopup<J extends WaPopup<J>> extends DivSimple<J>
                 addAttribute("sync", sync.toString());
             }
             if (!Strings.isNullOrEmpty(repositionEvent)) {
-                addAttribute("wa-reposition", repositionEvent);
+                addAttribute("(wa-reposition)", repositionEvent);
             }
             if (!Strings.isNullOrEmpty(strategy)) {
                 addAttribute("strategy", strategy);

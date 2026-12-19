@@ -7,7 +7,7 @@ import lombok.Getter;
 /**
  * Wrapper for a zoomable/pannable frame as referenced in docs.
  *
- * Tag: <wa-zoomable-frame>
+ * Renders {@code <wa-zoomable-frame>}. Use zoom levels for the built-in zoom controls.
  *
  * Props:
  * - zoom: current zoom level (e.g., 1, 1.5, 2)
@@ -146,10 +146,12 @@ public class WaZoomableFrame<J extends WaZoomableFrame<J>> extends DivSimple<J> 
                 addAttribute("pan-y", panY);
             }
             if (Boolean.TRUE.equals(disabled)) {
-                addAttribute("disabled", "");
+                addAttribute("without-interaction", "");
+                addAttribute("[withoutInteraction]", "true");
             }
             if (Boolean.TRUE.equals(withThemeSync)) {
                 addAttribute("with-theme-sync", "");
+                addAttribute("[withThemeSync]", "true");
             }
             if (allow != null) {
                 addAttribute("allow", allow);
@@ -179,31 +181,31 @@ public class WaZoomableFrame<J extends WaZoomableFrame<J>> extends DivSimple<J> 
 
     @SuppressWarnings("unchecked")
     public J bindMinZoom(String var) {
-        addAttribute("[minZoom]", var);
+        addAttribute("[attr.min-zoom]", var);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindMaxZoom(String var) {
-        addAttribute("[maxZoom]", var);
+        addAttribute("[attr.max-zoom]", var);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindPanX(String var) {
-        addAttribute("[panX]", var);
+        addAttribute("[attr.pan-x]", var);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindPanY(String var) {
-        addAttribute("[panY]", var);
+        addAttribute("[attr.pan-y]", var);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
     public J bindDisabled(String var) {
-        addAttribute("[disabled]", var);
+        addAttribute("[withoutInteraction]", var);
         return (J) this;
     }
 
@@ -218,4 +220,13 @@ public class WaZoomableFrame<J extends WaZoomableFrame<J>> extends DivSimple<J> 
         addAttribute("[style.height]", var);
         return (J) this;
     }
+
+    public J setZoomLevels(String levels) {
+        com.jwebmp.webawesome.components.WaTemplate.attribute(this, "zoom-levels", levels);
+        return com.jwebmp.webawesome.components.WaTemplate.binding(this, "zoomLevels",
+                levels == null ? null : com.jwebmp.webawesome.components.WaTemplate.literal(levels));
+    }
+
+    public String zoomIn() { return com.jwebmp.webawesome.components.WaTemplate.call(this, "zoomIn"); }
+    public String zoomOut() { return com.jwebmp.webawesome.components.WaTemplate.call(this, "zoomOut"); }
 }

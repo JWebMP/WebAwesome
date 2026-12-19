@@ -11,7 +11,7 @@ public class WaRelativeTimeTest {
         var s = new WaRelativeTime<>().setDate("2023-01-01T12:00:00Z").toString(true);
         System.out.println(s);
 
-        assertEquals("<wa-relative-time date=\"2023-01-01T12:00:00Z\"></wa-relative-time>", s);
+        assertTrue(s.contains("date=\"2023-01-01T12:00:00Z\""), s);
     }
 
     @Test
@@ -111,11 +111,11 @@ public class WaRelativeTimeTest {
                 .toString(true);
         System.out.println(s);
 
-        assertTrue(s.contains("[attrs.date]=\"myDate\""));
-        assertTrue(s.contains("[attrs.format]=\"myFormat\""));
-        assertTrue(s.contains("[attrs.numeric]=\"myNumeric\""));
-        assertTrue(s.contains("[attrs.lang]=\"myLang\""));
-        assertTrue(s.contains("[attrs.sync]=\"mySync\""));
+        assertTrue(s.contains("[date]=\"myDate\""));
+        assertTrue(s.contains("[format]=\"myFormat\""));
+        assertTrue(s.contains("[numeric]=\"myNumeric\""));
+        assertTrue(s.contains("[lang]=\"myLang\""));
+        assertTrue(s.contains("[sync]=\"mySync\""));
         assertTrue(s.contains("[display]=\"myDisplay\""));
     }
 }

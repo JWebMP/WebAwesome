@@ -200,11 +200,9 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J>
     protected void init() {
         if (!isInitialized()) {
             if (value != null) {
-                addAttribute("value", String.valueOf(value));
-            }
-
-            if (max != null) {
-                addAttribute("max", String.valueOf(max));
+                // Web Awesome consumes a percentage, even for a custom Java range.
+                addAttribute("value", max == null || max <= 0 || max == 100
+                        ? String.valueOf(value) : Double.toString(100.0 * value / max));
             }
 
             if (!Strings.isNullOrEmpty(label)) {
@@ -216,11 +214,11 @@ public class WaProgressBar<J extends WaProgressBar<J>> extends DivSimple<J>
             }
 
             if (!Strings.isNullOrEmpty(focusEvent)) {
-                addAttribute("focus", focusEvent);
+                addAttribute("(focus)", focusEvent);
             }
 
             if (!Strings.isNullOrEmpty(blurEvent)) {
-                addAttribute("blur", blurEvent);
+                addAttribute("(blur)", blurEvent);
             }
 
             if (!Strings.isNullOrEmpty(indicatorColor)) {

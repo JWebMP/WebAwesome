@@ -18,7 +18,7 @@ public class WaNumberTicker<J extends WaNumberTicker<J>> extends WaElement<J> {
     }
 
     public J setStartValue(Number value) {
-        return attribute("start-value", value);
+        return reflectedInput("start-value", "startValue", value);
     }
 
     public J setDuration(Number value) {
@@ -42,7 +42,7 @@ public class WaNumberTicker<J extends WaNumberTicker<J>> extends WaElement<J> {
     }
 
     public J setWithoutGrouping(Boolean value) {
-        return booleanAttribute("without-grouping", value);
+        return reflectedInput("without-grouping", "withoutGrouping", value);
     }
 
     public J setCurrency(String value) {
@@ -50,27 +50,27 @@ public class WaNumberTicker<J extends WaNumberTicker<J>> extends WaElement<J> {
     }
 
     public J setCurrencyDisplay(CurrencyDisplay value) {
-        return attribute("currency-display", value);
+        return reflectedInput("currency-display", "currencyDisplay", value);
     }
 
     public J setMinimumIntegerDigits(Integer value) {
-        return attribute("minimum-integer-digits", value);
+        return reflectedInput("minimum-integer-digits", "minimumIntegerDigits", value);
     }
 
     public J setMinimumFractionDigits(Integer value) {
-        return attribute("minimum-fraction-digits", value);
+        return reflectedInput("minimum-fraction-digits", "minimumFractionDigits", value);
     }
 
     public J setMaximumFractionDigits(Integer value) {
-        return attribute("maximum-fraction-digits", value);
+        return reflectedInput("maximum-fraction-digits", "maximumFractionDigits", value);
     }
 
     public J setMinimumSignificantDigits(Integer value) {
-        return attribute("minimum-significant-digits", value);
+        return reflectedInput("minimum-significant-digits", "minimumSignificantDigits", value);
     }
 
     public J setMaximumSignificantDigits(Integer value) {
-        return attribute("maximum-significant-digits", value);
+        return reflectedInput("maximum-significant-digits", "maximumSignificantDigits", value);
     }
 
     public J setLang(String value) {

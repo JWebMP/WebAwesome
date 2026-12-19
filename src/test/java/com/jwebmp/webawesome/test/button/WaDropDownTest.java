@@ -259,11 +259,11 @@ public class WaDropDownTest {
         System.out.println(s);
 
         assertTrue(s.contains("<wa-dropdown"));
-        assertTrue(s.contains("wa-show=\"onShow()\""));
-        assertTrue(s.contains("wa-after-show=\"onAfterShow()\""));
-        assertTrue(s.contains("wa-hide=\"onHide()\""));
-        assertTrue(s.contains("wa-after-hide=\"onAfterHide()\""));
-        assertTrue(s.contains("wa-select=\"onSelect($event)\""));
+        assertTrue(s.contains("(wa-show)=\"onShow()\""));
+        assertTrue(s.contains("(wa-after-show)=\"onAfterShow()\""));
+        assertTrue(s.contains("(wa-hide)=\"onHide()\""));
+        assertTrue(s.contains("(wa-after-hide)=\"onAfterHide()\""));
+        assertTrue(s.contains("(wa-select)=\"onSelect($event)\""));
         assertTrue(s.contains("caret"));
         assertTrue(s.contains("slot=\"trigger\""));
         assertTrue(s.contains("Events"));

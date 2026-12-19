@@ -199,7 +199,18 @@ public enum WaColorToken {
     /** Text color on normal danger fill. */
     DangerOnNormal("--wa-color-danger-on-normal"),
     /** Text color on loud danger fill. */
-    DangerOnLoud("--wa-color-danger-on-loud");
+    DangerOnLoud("--wa-color-danger-on-loud"),
+    OverlayMedia("--wa-color-overlay-media"),
+    Scheme("--wa-color-scheme"),
+    BorderQuiet("--wa-color-border-quiet"),
+    BorderNormal("--wa-color-border-normal"),
+    BorderLoud("--wa-color-border-loud"),
+    FillQuiet("--wa-color-fill-quiet"),
+    FillNormal("--wa-color-fill-normal"),
+    FillLoud("--wa-color-fill-loud"),
+    OnQuiet("--wa-color-on-quiet"),
+    OnNormal("--wa-color-on-normal"),
+    OnLoud("--wa-color-on-loud");
 
     private final String token;
 
@@ -220,18 +231,18 @@ public enum WaColorToken {
     }
 
     /**
-     * Returns a palette tint token for a given hue and tint number (10–100, step 10).
+     * Returns a palette tint token for a given hue and tint number (05, 10 through 90, or 95).
      * E.g. {@code WaColorToken.paletteTint("red", 50)} returns {@code "--wa-color-red-50"}.
      */
     public static String paletteTint(String hue, int tint) {
-        return "--wa-color-" + hue + "-" + tint;
+        return "--wa-color-" + hue + "-" + (tint == 5 ? "05" : tint);
     }
 
     /**
      * Returns a palette tint token wrapped as a CSS {@code var()} reference.
      */
     public static String paletteTintVar(String hue, int tint) {
-        return "var(--wa-color-" + hue + "-" + tint + ")";
+        return "var(" + paletteTint(hue, tint) + ")";
     }
 
     /**
@@ -239,13 +250,16 @@ public enum WaColorToken {
      * E.g. {@code WaColorToken.variantTint("brand", 50)} returns {@code "--wa-color-brand-50"}.
      */
     public static String variantTint(String variant, int tint) {
-        return "--wa-color-" + variant + "-" + tint;
+        return "--wa-color-" + variant + "-" + (tint == 5 ? "05" : tint);
     }
 
     /**
      * Returns a variant tint token wrapped as a CSS {@code var()} reference.
      */
     public static String variantTintVar(String variant, int tint) {
-        return "var(--wa-color-" + variant + "-" + tint + ")";
+        return "var(" + variantTint(variant, tint) + ")";
     }
+
+    public static String paletteKey(String hue) { return "--wa-color-" + hue + "-key"; }
+    public static String paletteContrast(String hue) { return "--wa-color-" + hue + "-gte-60"; }
 }

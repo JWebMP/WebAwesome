@@ -11,6 +11,7 @@
  *     <li>{@link com.jwebmp.webawesome.tokens.WaTransitionToken} — animation duration and easing</li>
  *     <li>{@link com.jwebmp.webawesome.tokens.WaTypographyToken} — font families, sizes, weights, and line heights</li>
  *     <li>{@link com.jwebmp.webawesome.tokens.WaComponentGroupToken} — form controls, panels, and tooltips</li>
+ *     <li>{@link com.jwebmp.webawesome.tokens.WaThemeToken} controls prose rhythm, links and button transforms</li>
  * </ul>
  * <p>
  * Use {@code toString()} to get the raw CSS custom property name (e.g. {@code --wa-space-m}),

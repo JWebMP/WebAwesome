@@ -590,7 +590,8 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindValue(String variableName) {
-        addAttribute("[value]", variableName);
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
+        addAttribute("[ngModel]", variableName);
         return (J) this;
     }
 
@@ -734,7 +735,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J onFocus(String handlerScript) {
-        addAttribute("(focusEvent)", handlerScript);
+        addAttribute("(waFocus)", handlerScript);
         return (J) this;
     }
 
@@ -746,7 +747,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J onBlur(String handlerScript) {
-        addAttribute("(blurEvent)", handlerScript);
+        addAttribute("(waBlur)", handlerScript);
         return (J) this;
     }
 
@@ -758,7 +759,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J onInput(String handlerScript) {
-        addAttribute("(inputEvent)", handlerScript);
+        addAttribute("(waInput)", handlerScript);
         return (J) this;
     }
 
@@ -770,7 +771,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J onChange(String handlerScript) {
-        addAttribute("(changeEvent)", handlerScript);
+        addAttribute("(waChange)", handlerScript);
         return (J) this;
     }
 
@@ -782,7 +783,7 @@ public class WaTextArea<J extends WaTextArea<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J onInvalid(String handlerScript) {
-        addAttribute("(invalid)", handlerScript);
+        addAttribute("(waInvalid)", handlerScript);
         return (J) this;
     }
 

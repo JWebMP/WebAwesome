@@ -341,7 +341,7 @@ public class WaTagInput<J extends WaTagInput<J>> extends DivSimple<J> {
     protected void init() {
         if (!isInitialized()) {
             attribute("value", defaultValue);
-            attribute("input-value", inputValue);
+            if (inputValue != null) bindInputValue(com.jwebmp.webawesome.components.WaTemplate.literal(inputValue));
             if (delimiter != null && delimiter.isEmpty()) {
                 addAttribute("[delimiter]", "''");
             } else {

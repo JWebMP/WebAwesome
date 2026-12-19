@@ -613,6 +613,7 @@ public class WaInput<J extends WaInput<J>> extends DivSimple<J>
 
     @Override
     public J bind(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         return addAttribute("[(ngModel)]", variableName);
     }
 }

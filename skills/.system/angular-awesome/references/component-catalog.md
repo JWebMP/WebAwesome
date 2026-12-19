@@ -1,6 +1,6 @@
 # Angular Awesome — Component Catalog
 
-Quick reference for all exported directives/components, their selectors, and primary inputs.
+Use the [3.16 matrix](../../../../../docs/compatibility-3.16.md) for all 99 tags, inputs and outputs. WaAmbianceDirective, WaTimelineDirective and WaTimelineItemDirective are standard. WaRichTextEditorDirective requires Pro. The tables below are selected examples.
 
 ## Form Controls
 | Component | Selector | Key Inputs | CVA |

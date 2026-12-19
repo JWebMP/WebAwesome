@@ -494,6 +494,7 @@ public class WaOtpInput<J extends WaOtpInput<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindNgModel(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         addAttribute("[(ngModel)]", variableName);
         return (J) this;
     }

@@ -693,7 +693,8 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
     @SuppressWarnings("unchecked")
     public J setNavOpen(boolean navOpen) {
         this.navOpen = navOpen;
-        addAttribute("nav-open", Boolean.toString(navOpen));
+        WaTemplate.attribute(this, "nav-open", navOpen ? "" : null);
+        bindNavOpen(Boolean.toString(navOpen));
         return (J) this;
     }
 
@@ -719,8 +720,9 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
     @SuppressWarnings("unchecked")
     public J setDisableSticky(String disableSticky) {
         this.disableSticky = disableSticky;
-        return WaTemplate.attribute(
-                this, "disable-sticky", disableSticky == null || disableSticky.isBlank() ? null : disableSticky);
+        String token = disableSticky == null || disableSticky.isBlank() ? null : disableSticky;
+        WaTemplate.attribute(this, "disable-sticky", token);
+        return bindDisableSticky(token == null ? null : WaTemplate.literal(token));
     }
 
     /**
@@ -733,7 +735,8 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
     @SuppressWarnings("unchecked")
     public J setNavigationPlacement(String navigationPlacement) {
         this.navigationPlacement = navigationPlacement;
-        addAttribute("navigation-placement", navigationPlacement);
+        WaTemplate.attribute(this, "navigation-placement", navigationPlacement);
+        bindNavigationPlacement(navigationPlacement == null ? null : WaTemplate.literal(navigationPlacement));
         return (J) this;
     }
 
@@ -850,7 +853,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindMobileBreakpoint(String variableName) {
-        addAttribute("[mobile-breakpoint]", variableName);
+        addAttribute("[mobileBreakpoint]", variableName);
         return (J) this;
     }
 
@@ -862,7 +865,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindNavOpen(String variableName) {
-        addAttribute("[nav-open]", variableName);
+        addAttribute("[navOpen]", variableName);
         return (J) this;
     }
 
@@ -885,7 +888,7 @@ public class WaPage<J extends WaPage<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindNavigationPlacement(String variableName) {
-        addAttribute("[navigation-placement]", variableName);
+        addAttribute("[navigationPlacement]", variableName);
         return (J) this;
     }
 

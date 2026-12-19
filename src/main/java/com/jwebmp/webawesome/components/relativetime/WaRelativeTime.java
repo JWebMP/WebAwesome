@@ -18,6 +18,8 @@ import java.time.format.DateTimeFormatter;
 @Getter
 @NgImportReference(value = "WaRelativeTimeDirective", reference = "angular-awesome")
 @NgImportModule("WaRelativeTimeDirective")
+@NgImportReference(value = "FormsModule", reference = "@angular/forms")
+@NgImportModule("FormsModule")
 public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
     /**
      * When true, updates the output automatically as time passes
@@ -111,6 +113,9 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
 
     public WaRelativeTime() {
         setTag("wa-relative-time");
+        // The published selector is wa-relative-time[ngModel].
+        addAttribute("[ngModel]", "undefined");
+        addAttribute("[ngModelOptions]", "{standalone: true}");
     }
 
     /**
@@ -145,6 +150,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
             }
             if (!Strings.isNullOrEmpty(date)) {
                 addAttribute("date", date);
+                com.jwebmp.webawesome.components.WaTemplate.binding(this, "ngModel", com.jwebmp.webawesome.components.WaTemplate.literal(date));
             }
             if (!Strings.isNullOrEmpty(format)) {
                 addAttribute("format", format);
@@ -165,7 +171,9 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
     @Override
     @SuppressWarnings("unchecked")
     public J bind(String variableName) {
-        addAttribute("[attrs.date]", variableName);
+        this.date = null;
+        addAttribute("[ngModel]", variableName);
+        addAttribute("[date]", variableName);
         return (J) this;
     }
 
@@ -177,7 +185,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
      */
     @SuppressWarnings("unchecked")
     public J bindFormat(String variableName) {
-        addAttribute("[attrs.format]", variableName);
+        addAttribute("[format]", variableName);
         return (J) this;
     }
 
@@ -189,7 +197,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
      */
     @SuppressWarnings("unchecked")
     public J bindNumeric(String variableName) {
-        addAttribute("[attrs.numeric]", variableName);
+        addAttribute("[numeric]", variableName);
         return (J) this;
     }
 
@@ -201,7 +209,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
      */
     @SuppressWarnings("unchecked")
     public J bindLang(String variableName) {
-        addAttribute("[attrs.lang]", variableName);
+        addAttribute("[lang]", variableName);
         return (J) this;
     }
 
@@ -213,7 +221,7 @@ public class WaRelativeTime<J extends WaRelativeTime<J>> extends DivSimple<J> {
      */
     @SuppressWarnings("unchecked")
     public J bindSync(String variableName) {
-        addAttribute("[attrs.sync]", variableName);
+        addAttribute("[sync]", variableName);
         return (J) this;
     }
 

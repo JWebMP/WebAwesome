@@ -110,7 +110,7 @@ public class WaTextAreaTest {
         System.out.println(s);
 
         assertEquals(
-                "<wa-textarea (blurEvent)=\"handleBlur($event)\" (changeEvent)=\"handleChange($event)\" (focusEvent)=\"handleFocus($event)\" (inputEvent)=\"handleInput($event)\" (invalid)=\"handleInvalid($event)\" [appearance]=\"textAppearance\" [disabled]=\"isDisabled\" [hint]=\"textHint\" [label]=\"textLabel\" [readonly]=\"isReadonly\" [required]=\"isRequired\" [resize]=\"resizeOption\" [rows]=\"numRows\" [size]=\"textSize\" [value]=\"textValue\"></wa-textarea>",
+                "<wa-textarea (waBlur)=\"handleBlur($event)\" (waChange)=\"handleChange($event)\" (waFocus)=\"handleFocus($event)\" (waInput)=\"handleInput($event)\" (waInvalid)=\"handleInvalid($event)\" [appearance]=\"textAppearance\" [disabled]=\"isDisabled\" [hint]=\"textHint\" [label]=\"textLabel\" [ngModel]=\"textValue\" [readonly]=\"isReadonly\" [required]=\"isRequired\" [resize]=\"resizeOption\" [rows]=\"numRows\" [size]=\"textSize\"></wa-textarea>",
                 s);
     }
 }

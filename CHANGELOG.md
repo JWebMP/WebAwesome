@@ -6,6 +6,10 @@
 
 ---
 
+## [3.16.0] - Unreleased
+
+Added ambiance and timeline wrappers. Updated includes, QR images, overlays, gallery bindings, theme tokens and form imports. Corrected inert event attributes and invalid Angular bindings. Both modules use angular-awesome@3.16.0. See the [migration guide](docs/webawesome-3.16-examples.md).
+
 ## [3.15.0]
 
 ### Added

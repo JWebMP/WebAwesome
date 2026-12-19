@@ -30,8 +30,8 @@ class WaAccordionTest {
         assertTrue(html.contains("icon-placement=\"start\""));
         assertTrue(html.contains("heading-level=\"2\""));
         assertTrue(html.contains("appearance=\"filled-outlined\""));
-        assertTrue(html.contains("wa-expand=\"onExpand($event)\""));
-        assertTrue(html.contains("wa-after-collapse=\"onAfterCollapse()\""));
+        assertTrue(html.contains("(wa-expand)=\"onExpand($event)\""));
+        assertTrue(html.contains("(wa-after-collapse)=\"onAfterCollapse()\""));
     }
 
     @Test

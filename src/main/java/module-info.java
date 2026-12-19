@@ -8,6 +8,8 @@ module com.jwebmp.webawesome {
     exports com.jwebmp.webawesome.components.codehighlighter;
     exports com.jwebmp.webawesome.components.counter;
     exports com.jwebmp.webawesome.components.lightbox;
+    exports com.jwebmp.webawesome.components.timeline;
+    exports com.jwebmp.webawesome.components.ambiance;
     exports com.jwebmp.webawesome.components.numberticker;
     exports com.jwebmp.webawesome.components;
     exports com.jwebmp.webawesome.components.accordion;
@@ -97,6 +99,16 @@ module com.jwebmp.webawesome {
             tools.jackson.databind,
             com.jwebmp.core.angular;
     opens com.jwebmp.webawesome.components.lightbox to
+            com.google.guice,
+            com.jwebmp.core,
+            tools.jackson.databind,
+            com.jwebmp.core.angular;
+    opens com.jwebmp.webawesome.components.timeline to
+            com.google.guice,
+            com.jwebmp.core,
+            tools.jackson.databind,
+            com.jwebmp.core.angular;
+    opens com.jwebmp.webawesome.components.ambiance to
             com.google.guice,
             com.jwebmp.core,
             tools.jackson.databind,

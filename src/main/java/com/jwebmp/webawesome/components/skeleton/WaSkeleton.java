@@ -115,7 +115,7 @@ public class WaSkeleton<J extends WaSkeleton<J>> extends DivSimple<J>
      */
     @SuppressWarnings("unchecked")
     public J bindEffect(String variableName) {
-        addAttribute("[attrs.effect]", variableName);
+        addAttribute("[effect]", variableName);
         return (J) this;
     }
 

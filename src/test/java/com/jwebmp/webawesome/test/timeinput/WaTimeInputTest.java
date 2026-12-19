@@ -90,10 +90,10 @@ class WaTimeInputTest {
                 .toString(true);
         System.out.println(html);
 
-        assertTrue(html.contains("change=\"onChange($event)\""));
-        assertTrue(html.contains("wa-clear=\"onClear()\""));
-        assertTrue(html.contains("wa-after-show=\"onAfterShow()\""));
-        assertTrue(html.contains("wa-invalid=\"onInvalid($event)\""));
+        assertTrue(html.contains("(change)=\"onChange($event)\""));
+        assertTrue(html.contains("(wa-clear)=\"onClear()\""));
+        assertTrue(html.contains("(wa-after-show)=\"onAfterShow()\""));
+        assertTrue(html.contains("(wa-invalid)=\"onInvalid($event)\""));
         assertTrue(html.contains("slot=\"start\""));
     }
 

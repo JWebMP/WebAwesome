@@ -64,7 +64,7 @@ public class WaDrawerTest {
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-drawer label=\"No Header Drawer\" without-header>"));
+        assertTrue(s.contains("<wa-drawer [withoutHeader]=\"true\" label=\"No Header Drawer\" without-header>"));
         assertTrue(s.contains("This drawer has no header."));
     }
 
@@ -78,7 +78,7 @@ public class WaDrawerTest {
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-drawer label=\"Light Dismiss Drawer\" light-dismiss>"));
+        assertTrue(s.contains("<wa-drawer [lightDismiss]=\"true\" label=\"Light Dismiss Drawer\" light-dismiss>"));
         assertTrue(s.contains("This drawer can be closed by clicking outside."));
     }
 
@@ -137,7 +137,7 @@ public class WaDrawerTest {
 
         System.out.println(s);
 
-        assertTrue(s.contains("<wa-drawer class=\"drawer-footer\" label=\"With Footer Drawer\" with-footer>"));
+        assertTrue(s.contains("<wa-drawer [withFooter]=\"true\" class=\"drawer-footer\" label=\"With Footer Drawer\" with-footer>"));
         assertTrue(s.contains("<div slot=\"footer\">Drawer Footer</div>"));
         assertTrue(s.contains("This drawer has a footer."));
     }
@@ -157,7 +157,7 @@ public class WaDrawerTest {
 
         System.out.println("[DEBUG_LOG] Rendered HTML: " + s);
 
-        boolean containsDrawerTag = s.contains("<wa-drawer class=\"drawer-footer\"");
+        boolean containsDrawerTag = s.contains("<wa-drawer [withFooter]=\"true\" class=\"drawer-footer\"");
         boolean containsLabel = s.contains("label=\"With Close Button Drawer\"");
         boolean containsWithFooter = s.contains("with-footer");
         System.out.println("[DEBUG_LOG] Contains drawer tag: " + containsDrawerTag);

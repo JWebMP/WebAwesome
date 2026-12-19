@@ -9,6 +9,7 @@ import com.jwebmp.webawesome.components.WebAwesomePageConfigurator;
 import com.jwebmp.webawesome.components.Size;
 import com.jwebmp.webawesome.components.button.Appearance;
 import com.jwebmp.webawesome.components.button.WaButton;
+import com.jwebmp.webawesome.components.page.WaPageContent;
 import com.jwebmp.webawesome.components.checkbox.WaCheckbox;
 import com.jwebmp.webawesome.components.details.WaDetails;
 import com.jwebmp.webawesome.components.dialog.WaDialog;
@@ -54,7 +55,8 @@ class WebAwesomeBrowserFixtureTest {
         for (TsDependency d : WebAwesomePageConfigurator.class.getAnnotationsByType(TsDependency.class)) {
             needed.put(d.value(), d.version());
         }
-        assertTrue(needed.containsKey("angular-awesome"), "the configurator declares angular-awesome");
+        assertEquals("3.16.0", needed.get("angular-awesome"));
+        assertEquals("3.16.0", WebAwesomePageConfigurator.WEB_AWESOME_VERSION);
         needed.put("@awesome.me/webawesome", WebAwesomePageConfigurator.WEB_AWESOME_VERSION);
         return needed;
     }
@@ -180,7 +182,10 @@ class WebAwesomeBrowserFixtureTest {
         // WaDrawer has no opener helper like WaDialog.withOpener: the attribute Web Awesome reads is written directly
         openDrawer.addAttribute("data-drawer", "open drawer");
 
-        String html = served(save, plain, off, busy, styled, name, locked, readonly, required, agree, ticked, frozen, toggle,
+        var timeline = new com.jwebmp.webawesome.components.timeline.WaTimeline<>()
+                .setMarkerPlacement(com.jwebmp.webawesome.components.timeline.WaTimeline.MarkerPlacement.Alternate)
+                .addItem(new com.jwebmp.webawesome.components.timeline.WaTimelineItem<>());
+        String html = served(timeline, save, plain, off, busy, styled, name, locked, readonly, required, agree, ticked, frozen, toggle,
                 details, lockedDetails, tabs, openDialog, dialog, openLight, light, openBare, bare, openDrawer, drawer);
         BrowserFixture.write("webawesome-components", html, dependencies());
     }
@@ -223,6 +228,9 @@ class WebAwesomeBrowserFixtureTest {
     }
 
     private static DivSimple<?> instantiate(Class<?> type) {
+        if (type == WaPageContent.class) {
+            return new WaPageContent<>("section" + COUNTER.incrementAndGet(), new DivSimple<>("Body"));
+        }
         try {
             for (Constructor<?> c : type.getConstructors()) {
                 if (c.getParameterCount() == 0) {
@@ -272,6 +280,7 @@ class WebAwesomeBrowserFixtureTest {
         for (Class<?> type : componentClasses()) {
             DivSimple<?> baseline = instantiate(type);
             if (baseline == null) {
+                System.out.println("No fixture constructor for " + type.getName());
                 skipped++;
                 continue;
             }
@@ -281,6 +290,7 @@ class WebAwesomeBrowserFixtureTest {
                 baseline.toTinyString();
                 elements.add(baseline);
             } catch (RuntimeException e) {
+                System.out.println("Cannot render " + type.getName() + ": " + e);
                 skipped++;
                 continue;
             }
@@ -302,12 +312,14 @@ class WebAwesomeBrowserFixtureTest {
                     elements.add(subject);
                     covered.add(type);
                 } catch (ReflectiveOperationException | RuntimeException e) {
+                    System.out.println("Cannot render " + method + ": " + e.getCause());
                     skipped++;
                 }
             }
         }
         System.out.println("webawesome setters fixture: " + elements.size() + " setter elements over " + covered.size()
                 + " components, " + skipped + " skipped");
+        assertEquals(0, skipped, "Every eligible fixture must render");
         assertTrue(elements.size() >= 300, "the harvest must cover the plugin's setters, got " + elements.size());
         assertTrue(covered.size() >= 60, "expected most components covered, got " + covered.size());
         BrowserFixture.write("webawesome-setters", served(elements.toArray(new DivSimple<?>[0])), dependencies());

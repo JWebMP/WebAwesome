@@ -8,7 +8,7 @@ import com.jwebmp.core.base.angular.client.services.interfaces.INgComponent;
 import com.jwebmp.core.base.html.DivSimple;
 import lombok.Getter;
 /**
- * Minimal wrapper for the <wa-scroller-wrapper> element as referenced in docs.
+ * Scroll container for {@code <wa-scroller>}.
  * It provides orientation and visual flags to control scrollbar and shadow visibility.
  */
 @Getter

@@ -288,6 +288,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
             }
             if (withoutHeader != null && withoutHeader) {
                 addAttribute("without-header", "");
+                WaTemplate.binding(this, "withoutHeader", "true");
             }
             if (scrolling != null && scrolling) {
                 addAttribute("scrolling", "");
@@ -295,15 +296,18 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
             }
             if (lightDismiss != null && lightDismiss) {
                 addAttribute("light-dismiss", "");
+                WaTemplate.binding(this, "lightDismiss", "true");
             }
             if (dialogHeaderDenyClose != null && dialogHeaderDenyClose) {
                 addAttribute("drawer-deny-close", "");
             }
             if (withFooterAttr != null && withFooterAttr) {
                 addAttribute("with-footer", "");
+                WaTemplate.binding(this, "withFooter", "true");
             }
             if (Boolean.TRUE.equals(withLabelAttr)) {
                 addAttribute("with-label", "");
+                WaTemplate.binding(this, "withLabel", "true");
             }
             if (placement != null) {
                 addAttribute("placement", placement.toString().toLowerCase());
@@ -382,6 +386,7 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
     public J withFooter(DivSimple<?> footer) {
         footer.addAttribute("slot", "footer");
         addAttribute("with-footer", "");
+        WaTemplate.binding(this, "withFooter", "true");
         addClass("drawer-footer");
         add(footer);
         return (J) this;
@@ -446,5 +451,28 @@ public class WaDrawer<J extends WaDrawer<J>> extends DivSimple<J>
     /** Binds the directive's backdropColor input to an Angular expression. */
     public J bindBackdropColor(String expression) {
         return WaTemplate.binding(this, "backdropColor", expression);
+    }
+
+    /**
+     * The drawer directive forwards bubbling child transitions. Read this host's
+     * actual state so closing a nested overlay cannot clear the parent's model.
+     */
+    public J bindTwoWayOpen(String model) {
+        WaTemplate.binding(this, "open", model);
+        return WaTemplate.attribute(this, "(openChange)",
+                model == null ? null : model + " = " + WaTemplate.reference(this) + ".open");
+    }
+    public J onShow(String handler) { return lifecycle("waShow", handler); }
+    public J onAfterShow(String handler) { return lifecycle("waAfterShow", handler); }
+    public J onHide(String handler) { return lifecycle("waHide", handler); }
+    public J onAfterHide(String handler) { return lifecycle("waAfterHide", handler); }
+
+    public J setBackdropFilter(String value) {
+        return WaTemplate.binding(this, "style.--backdrop-filter", value == null ? null : WaTemplate.literal(value));
+    }
+
+    private J lifecycle(String name, String handler) {
+        return WaTemplate.attribute(this, "(" + name + ")",
+                handler == null ? null : "$event.target === $event.currentTarget && (" + handler + ")");
     }
 }

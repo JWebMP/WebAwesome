@@ -320,11 +320,11 @@ public class WaRadioTest {
         assertTrue(html.contains("<wa-radio-group"));
         assertTrue(html.contains("value=\"option1\""));
         assertTrue(html.contains("name=\"options\""));
-        assertTrue(html.contains("blur=\"onBlur()\""));
-        assertTrue(html.contains("focus=\"onFocus()\""));
-        assertTrue(html.contains("input=\"onInput($event)\""));
-        assertTrue(html.contains("change=\"onChange($event)\""));
-        assertTrue(html.contains("wa-invalid=\"onInvalid($event)\""));
+        assertTrue(html.contains("(blur)=\"onBlur()\""));
+        assertTrue(html.contains("(focus)=\"onFocus()\""));
+        assertTrue(html.contains("(input)=\"onInput($event)\""));
+        assertTrue(html.contains("(change)=\"onChange($event)\""));
+        assertTrue(html.contains("(wa-invalid)=\"onInvalid($event)\""));
         assertTrue(html.contains("<wa-radio value=\"option1\"></wa-radio>"));
         assertTrue(html.contains("<wa-radio value=\"option2\"></wa-radio>"));
         assertTrue(html.contains("<wa-radio value=\"option3\"></wa-radio>"));

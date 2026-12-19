@@ -207,16 +207,16 @@ public class WaAccordion<J extends WaAccordion<J>> extends DivSimple<J>
                 addAttribute("appearance", appearance.toString());
             }
             if (!Strings.isNullOrEmpty(expandEvent)) {
-                addAttribute("wa-expand", expandEvent);
+                addAttribute("(wa-expand)", expandEvent);
             }
             if (!Strings.isNullOrEmpty(afterExpandEvent)) {
-                addAttribute("wa-after-expand", afterExpandEvent);
+                addAttribute("(wa-after-expand)", afterExpandEvent);
             }
             if (!Strings.isNullOrEmpty(collapseEvent)) {
-                addAttribute("wa-collapse", collapseEvent);
+                addAttribute("(wa-collapse)", collapseEvent);
             }
             if (!Strings.isNullOrEmpty(afterCollapseEvent)) {
-                addAttribute("wa-after-collapse", afterCollapseEvent);
+                addAttribute("(wa-after-collapse)", afterCollapseEvent);
             }
         }
         super.init();
