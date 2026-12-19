@@ -33,7 +33,7 @@ import java.io.Serial;
  *
  * <p>Use the autofocus global attribute to move focus to a specific form control when the popover opens.</p>
  *
- * <h3>CSS Custom Properties</h3>
+ * <h2>CSS Custom Properties</h2>
  * <ul>
  *   <li>--arrow-size: The size of the tiny arrow that points to the popover (set to zero to remove). Default: 0.375rem</li>
  *   <li>--max-width: The maximum width of the popover's body content. Default: 25rem</li>

@@ -10,8 +10,7 @@ import lombok.Getter;
 /**
  * A component for formatting and displaying numeric values in a web application.
  * The component supports various options for grouping, currency, language, and digit constraints.
- * <p>
- * Example usage:
+ * <p>Example usage</p>
  * <pre>{@code
  * FormatNumber formatNumber = new FormatNumber<>();
  * formatNumber.setValue(1234.567);
@@ -19,7 +18,6 @@ import lombok.Getter;
  * formatNumber.setMinFractionDigits(2);
  * formatNumber.setMaxFractionDigits(4);
  * }</pre>
- * </p>
  */
 @Getter
 @NgImportReference(value = "WaFormatNumberDirective", reference = "angular-awesome")

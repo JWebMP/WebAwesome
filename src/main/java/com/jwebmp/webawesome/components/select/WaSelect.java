@@ -135,7 +135,7 @@ public class WaSelect<J extends WaSelect<J>> extends DivSimple<J>
     private Boolean required;
 
     /**
-     * Form association when outside a <form>
+     * ID of the associated form when the select is outside a {@code <form>} element.
      */
     private String form;
 
